@@ -1,0 +1,53 @@
+# ---- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Virtualenv --------------------------------------------------------------
+# `.venv` is the one this project uses; see README.md → Install. Plain `venv/` is
+# listed too because a second one existed here once and must never come back.
+.venv/
+venv/
+env/
+
+# ---- Generated output --------------------------------------------------------
+# Everything under data/ is reproducible by re-running the pipeline. Nothing in
+# here is source. Listed per-subdirectory rather than as a bare `data/` so that
+# a future committed fixture under data/ stays possible without editing this.
+data/raw/
+data/processed/
+data/exports/
+data/database/
+data/checkpoints/
+data/clean/
+data/clean-vision/       # `clean --output-dir` runs used to compare extractors
+data/logs/               # CLI run logs (and the one-off .cmd wrappers beside them)
+data/ocr/images/
+data/ocr/text/
+data/llm/
+logs/
+
+# ---- Recon evidence ----------------------------------------------------------
+# Keeping the original split: the bulky rendered pages and binaries are dropped,
+# but the structured JSON/TXT captures stay tracked — recon/README.md cites them
+# as the evidence for each endpoint verdict, and Instagram will not serve those
+# same responses again, so they are not reproducible.
+recon/samples/*.html
+recon/samples/*.bin
+
+# ---- Editor / OS -------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Browser session of the operator's own account (auth.mode=cookie). Never commit.
+config/session.cookies.json
+config/session.cookies.txt
+config/cookies*.txt
+
+# API keys for the cleaning stage's LLM extractor (GROQ_API_KEY). Never commit.
+.env

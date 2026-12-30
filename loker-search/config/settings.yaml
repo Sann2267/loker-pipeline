@@ -1,0 +1,429 @@
+# =============================================================================
+# loker-search — main configuration
+# Every value here can be overridden on the command line; see `python scraper.py --help`.
+# =============================================================================
+
+scraper:
+  # ---- Date range -----------------------------------------------------------
+  # ABSOLUTE dates only. "2026-08-07" means 2026-08-07 00:00:00 in `timezone`,
+  # NOT "3 days ago". Re-running next week with this value still starts at Aug 7.
+  start_date: "2026-08-07"
+  # null / "now" => current local time in `timezone` at the moment the run starts.
+  end_date: null
+  # All input dates are interpreted in this zone and all output timestamps are
+  # emitted BOTH as UTC ISO-8601 (`published_at`) and local (`published_at_local`).
+  timezone: "Asia/Jakarta"
+
+  # ---- Scope ----------------------------------------------------------------
+  # "all" => every province in config/locations.json.
+  # Otherwise a list of exact province names as spelled in locations.json.
+  provinces:
+    - "Jawa Barat"
+  # Optional narrowing inside the selected provinces. Empty => all cities.
+  cities: []
+
+  # ---- Volume limits --------------------------------------------------------
+  max_posts_per_account: 300      # hard stop per account, after date filtering
+  max_accounts_per_province: 12   # protects against a runaway snowball
+  max_pages_per_account: 40       # 12 posts/page => 480 posts ceiling
+  page_size: 12                   # server caps at 12 regardless; kept for clarity
+
+  # ---- Politeness -----------------------------------------------------------
+  # MEASURED, not guessed (2026-08-17). When Instagram throttles this IP it does
+  # not answer slowly — it accepts the connection and sends nothing at all. All
+  # 172 timeouts in that day's 3h52m run landed between 30000ms and 30029ms, i.e.
+  # every single one burned the full ceiling and none ever arrived late. Raising
+  # or removing this timeout therefore cannot rescue a single request; it only
+  # makes each dead one cost more. Meanwhile the slowest *successful* response
+  # measured across feed API + an 828KB profile page was 0.92s, so 8s keeps
+  # ~9x headroom over real traffic while cutting each dead attempt by 73%.
+  request_timeout: 8
+  # Same evidence: retrying a blackholed connection on the same IP never once
+  # succeeded. 1 retry covers a genuine one-off blip; more just multiplies the
+  # wait. (Recovery comes from TIME, not from retrying — the exact endpoints
+  # that failed all day returned HTTP 200 in 0.3-0.9s once ~2h had passed.)
+  max_retries: 1
+  backoff_base_seconds: 2.0       # exponential: base * 2**attempt (+ jitter)
+  backoff_max_seconds: 60.0
+  # Seconds between API requests. Measured 2026-08-26: the run made 8,454
+  # requests in 5h41m, and 96% of them SUCCEEDED — the wall-clock was this
+  # pacing, not Instagram refusing. The slowest successful response all day was
+  # 0.92s, so 2.5s was roughly 3x more caution than the evidence supported.
+  # 1.2s is the floor; adaptive_pacing raises it whenever that turns out to be
+  # too fast, which is the part that actually protects the run.
+  delay_between_requests: 1.2
+  # Back off on a refusal (429/5xx/transport failure), recover after 20 clean
+  # responses. A fixed delay has to be set for the worst moment of the run and
+  # then pays that price for all of it; this one only pays it while it matters.
+  adaptive_pacing: true
+  max_delay_seconds: 8.0
+  # Post images come from a CDN (fbcdn / cdninstagram), which does not share
+  # the API's rate limit — a browser opens six at once. They were being paced
+  # at the API rate anyway, which cost 2h20m of the 5h41m run on its own. 0
+  # disables pacing for media entirely; raise it only if the CDN starts
+  # refusing, which it did not once in 3,359 downloads.
+  media_delay: 0.0
+  # Route every request through this proxy, e.g.
+  # "http://user:pass@gate.provider.com:7000". Empty = direct connection.
+  # This is the only lever that raises the per-IP ceiling; everything else here
+  # just stops wasting the headroom already available.
+  proxy: ""
+  # Extra pause when moving to the next account, on top of the per-request
+  # pacing above. At 12 accounts/province x 38 provinces that is ~450 switches,
+  # so 5.0 spent 38 minutes a run on a gap that is already covered by
+  # delay_between_requests plus adaptive_pacing.
+  delay_between_accounts: 2.0
+  # After this many CONSECUTIVE accounts fail with a transport-level timeout
+  # (connection made, no response — curl error 28, 0 bytes), stop the province.
+  # The run then exits 4 and the batch runner re-queues that province for a
+  # deferred pass at the END, by which point enough time has passed for the
+  # throttle to clear. Failed accounts are left off the checkpoint so that pass
+  # retries them. 0 disables the breaker.
+  #
+  # Was 1 until 2026-09-08, when job 31 showed what that costs on the profile
+  # surface: ONE account (@lokerparepare) whose 2nd and 3rd post pages were
+  # blackholed abandoned Sulawesi Selatan with 8 of 12 accounts never tried —
+  # and the two provinces crawled immediately afterwards (Sulawesi Tengah,
+  # Tenggara) both completed normally. The blackholes come in waves, not as
+  # the permanent per-run block the old value assumed, so 2 consecutive
+  # accounts plus the probe below is the evidence bar now.
+  consecutive_transient_failures_before_stop: 2
+  # When the breaker trips, the run probes instagram.com/ on the same session.
+  # If the homepage answers, this IP is NOT blocked — the failures were a wave,
+  # and abandoning the province would throw away the accounts still untried
+  # (and then re-fetch the whole province in a deferred pass, adding load to an
+  # IP that is already being rationed). That verdict buys the province one more
+  # try, this many times; after that it stops regardless. 0 = never continue.
+  transport_block_reprieves: 2
+  # Consecutive post pages inside ONE account that may be blackholed before the
+  # account is given up. Measured 2026-09-08: @loker_makassar had 2 stalled
+  # pages and still returned 10 good posts, while @lokerparepare was cut off
+  # after 1 record because two stalls landed together. Each post page is ~800KB
+  # of SSR HTML, so a stall here is far more likely than on the old feed JSON.
+  post_page_timeouts_before_stop: 4
+  # Where posts are read from.
+  #   auto     feed/user first; when it answers with the require_login wall
+  #            (rolled out to feed/user on 2026-09-04) switch this run to the
+  #            profile surface: the 12 newest posts embedded in the signed-out
+  #            profile page, each read in full from its own post page.
+  #   profile  skip the doomed feed call and use the profile surface directly.
+  #   feed     feed/user only, no fallback (the pre-2026-09-04 behaviour).
+  # The profile surface has no pagination for a signed-out session, so an
+  # account that posted more than 12 times since the last run is only partly
+  # covered (14% of posts in the corpus so far); run more often to close it.
+  post_surface: "auto"
+  # TLS impersonation profile for curl_cffi, paired with a matching User-Agent
+  # (src/scraper/browser_profiles.py — a mismatched TLS/UA pair is itself a bot
+  # signal). "auto" picks a random profile from the pool each run instead of
+  # always presenting the same one — every run since 2026-08-11 used chrome124,
+  # and chrome131 is separately known to be "widely blocklisted in 2026", i.e.
+  # Instagram blocklists by impersonation signature at some level, not just by
+  # behaviour (recon/README.md §7). This is a cheap, UNPROVEN mitigation, not a fix —
+  # see the module docstring for what it does and doesn't address. Set an exact
+  # name (e.g. "chrome124") to pin one profile instead of rotating.
+  impersonate: "auto"
+
+# =============================================================================
+# Legal / compliance
+# =============================================================================
+compliance:
+  # instagram.com/robots.txt says `User-agent: * / Disallow: /` and states that
+  # automated collection is prohibited without written permission from Instagram.
+  #   warn    - log the notice on every run and proceed  (default)
+  #   enforce - honour robots.txt; the run becomes a no-op
+  #   ignore  - proceed silently (not recommended: you lose the audit trail)
+  robots_txt: "warn"
+  # Printed into every run's log header so the operator is on the record.
+  operator_note: "Public content. Signed-out by default; auth.mode=cookie attaches the session of an account the operator owns. No CAPTCHA, checkpoint or access-control circumvention."
+
+# =============================================================================
+# Discovery — which accounts get crawled
+# =============================================================================
+discovery:
+  use_seeds: true          # config/accounts.json -> seeds
+  use_snowball: true       # expand via edge_related_profiles
+  use_templates: false     # probe generated usernames (slow, noisy; opt-in)
+  min_followers: 1000      # skip tiny/abandoned accounts
+  skip_private: true
+  verify_before_crawl: true
+  # Template probing costs one request per guess and most guesses are misses.
+  # Caps the guesses tried per province so a low-hit-rate region (few accounts
+  # actually follow the "loker<city>" naming pattern) can't turn into an
+  # unbounded scan. 0 = no cap.
+  max_candidates_tried: 80
+
+# =============================================================================
+# Job-post classification
+# =============================================================================
+classification:
+  enabled: true
+  # Posts scoring below this are stored with is_job_post=false (they are NOT
+  # discarded — set storage.store_non_job_posts=false to drop them instead).
+  minimum_confidence: 0.60
+  # Feed OCR text into the classifier as well as the caption. Costs an OCR pass
+  # on posts that might turn out not to be vacancies.
+  include_ocr_text: true
+  # Logistic squash: confidence = 1 / (1 + exp(-(raw_score - midpoint) / steepness))
+  score_midpoint: 3.0
+  score_steepness: 1.6
+
+# =============================================================================
+# Province / city detection
+# =============================================================================
+location_detection:
+  # Weight of each evidence source when voting on the province.
+  weights:
+    caption_province: 3.0
+    caption_city: 2.5
+    hashtag_province: 2.5
+    hashtag_city: 2.0
+    ocr_province: 2.0
+    ocr_city: 1.75
+    ig_geotag: 1.5          # location.name on the post (the POSTER's geotag)
+    account_province: 1.0   # the province the account is registered under
+  # Aliases listed in locations.json -> ambiguous_aliases score at this fraction
+  # unless preceded by a geo prefix ("kota Batu") or found inside a hashtag.
+  ambiguous_penalty: 0.35
+  # Below this total score the province is left null rather than guessed.
+  min_province_score: 1.0
+  # Keep a post whose detected province differs from the account's province?
+  # true  = trust the text (an account can post cross-province vacancies)
+  # false = drop posts that do not resolve to the province being crawled
+  allow_cross_province: true
+
+# =============================================================================
+# OCR — job flyers put the real content inside the image
+# =============================================================================
+ocr:
+  enabled: true
+  # rapidocr  - ONNX, pip-only, no system packages           (default)
+  # tesseract - needs `apt install tesseract-ocr tesseract-ocr-ind` + pytesseract
+  # none      - skip OCR entirely
+  engine: "rapidocr"
+  languages: ["ind", "eng"]      # tesseract only; rapidocr is script-based
+  # OCR every post, not just ones the caption classifier already flagged.
+  # Was true by default (cheaper on CPU), but that meant a post with an empty
+  # or generic caption ("info lengkap di gambar") and its whole vacancy in the
+  # flyer image was never OCR'd at all — undercounting, not a bad OCR read.
+  # This trades more CPU time per run for not missing those posts.
+  only_job_posts: false
+  max_images_per_post: 10        # carousels: every slide (IG max 10); was 3 until 2026-12-07 (a 6-flyer post lost 3 roles)
+  # Worker PROCESSES that read images. Keep this at 1 unless you have
+  # measured otherwise on YOUR hardware. It reads like an obvious win and
+  # is not: one RapidOCR inference already spreads itself over ~13.5 cores
+  # (measured 2026-08-26 as 184.8s of CPU inside 13.7s of wall-clock), so
+  # extra processes only make them fight. On this 16-core box 1 worker read
+  # 11 images in 33.6s and 5 workers took 49.3s for the same 11 — a 0.7x
+  # speedup. Each worker also holds its own ~514MB of ONNX models.
+  workers: 1
+  # Cache recognised text keyed on the image BYTES, not its URL. Aggregator
+  # accounts repost the same flyer and every repost carries its own CDN URL,
+  # so a URL-keyed cache never sees the repeat. Measured over 21,144 cached
+  # images: 42% were byte-identical copies of one already present, and a
+  # single flyer appeared 162 times. The key includes a fingerprint of the
+  # engine settings below, so retuning them invalidates the cache rather
+  # than silently reusing text produced under the old ones.
+  cache_text: true
+  min_image_bytes: 2048          # smaller => treat as corrupt/placeholder
+  timeout_seconds: 120
+  cache_images: true             # keep downloaded bytes under data/ocr/images/
+  # Raw OCR output is ALWAYS preserved in `image_ocr_text` even when the parsed
+  # fields below are filled. Parsing never overwrites the raw text.
+  parse_structured_fields: true
+
+  # ---- rapidocr quality tuning ------------------------------------------
+  # Diagnosed against 742 real flyers (see recon/README.md OCR section):
+  # ~88% had glued-together words and ~12% had columns read in the wrong
+  # order, both from running on stock defaults. These settings, plus the
+  # column-aware box sort in src/ocr/boxsort.py and the vocabulary-based
+  # re-spacing in src/utils/wordsplit.py, address that. Defaults below are
+  # the tuned values, not RapidOCR's own defaults — see src/ocr/processor.py
+  # DEFAULT_ENGINE_PARAMS for exactly what each replaces and why.
+  #
+  # Below this per-box confidence score, a detected box is dropped before it
+  # ever reaches image_ocr_text — stray reads of logos/watermarks/decorative
+  # numerals score low. RapidOCR's own internal default is 0.5; this is a
+  # second, independently tunable gate.
+  min_box_score: 0.5
+  # Recognition model language. "en" = PP-OCRv4 English recognizer, which
+  # keeps the spaces between Latin-script words. The package default ("ch",
+  # Chinese+English) glued Indonesian words together ("Menjagakeamanan,
+  # ketertiban,dankenyamanan") on most flyers, and the vocabulary re-spacing
+  # could only partly undo it -- measured 2026-09-07 on real flyers, "en"
+  # read the same lines word-perfect. Needs the `rapidocr` (v3) package;
+  # with only the legacy rapidocr-onnxruntime installed this is ignored.
+  # Changing it changes the OCR text cache key, so old text is not reused.
+  rec_lang: "en"
+  # Short side of the image, in px, below which it is upscaled before OCR.
+  # Instagram serves at ~1080px, so the old floor of 800 rarely fired — the
+  # part of the pipeline meant to help dense flyer text was mostly inactive.
+  upscale_min_side: 1400
+  # Grayscale + autocontrast before OCR. Off by default: it helps low-contrast
+  # flyers (light text on a light gradient) but can hurt flyers that already
+  # have strong color contrast, so it is opt-in pending a broader before/after
+  # comparison — run `python -m src.ocr.main --dir data/ocr/images
+  # --compare-config` to evaluate it on real images before turning it on.
+  preprocess: false
+  # Passed straight to the RapidOCR() constructor, merged OVER the tuned
+  # defaults in src/ocr/processor.py DEFAULT_ENGINE_PARAMS (text_score,
+  # det_limit_side_len, det_box_thresh). Left empty here deliberately — the
+  # tuned values live in one place, not copied into two files that could
+  # drift. Uncomment to override further, e.g.:
+  # engine_params:
+  #   det_limit_side_len: 2000
+
+# =============================================================================
+# Cleaning stage (python -m src clean)
+# =============================================================================
+cleaning:
+  # A vacancy nobody can WhatsApp is not worth entering: rows without a
+  # mobile number go to review.txt instead of clean.txt. This cannot be
+  # applied before scraping -- whether a post has a number is only known
+  # after its caption and flyer have been read.
+  require_phone: true
+
+  # LLM extractor (src/cleaning/llm.py). Reads caption + OCR text and returns
+  # the roles, employer, contacts, lists and category as structured JSON;
+  # everything it returns is checked against the source text (a phone number
+  # or e-mail that does not occur in the post is dropped). Unavailable model
+  # -> the regex extractors handle that post, so this never blocks a run.
+  llm:
+    enabled: true
+    provider: groq
+    # Read from the environment first, then from <project>/.env (gitignored).
+    api_key_env: GROQ_API_KEY
+    # Tried in order; a 429 cools that model down and the next one answers.
+    models:
+      - openai/gpt-oss-120b
+      - qwen/qwen3.8-27b
+      - openai/gpt-oss-20b
+      # Free OpenRouter models (OPENROUTER_API_KEY), last resort when Groq is spent.
+      - openrouter/nvidia/nemotron-3-ultra-550b-a55b:free
+      - openrouter/google/gemma-4-31b-it:free
+    # Only posts with a mobile number are sent (require_phone makes the rest
+    # review rows anyway) -- roughly 60% of job posts, which keeps a day's
+    # cleaning inside the free tier.
+    only_with_phone: true
+    max_chars: 7000          # caption + OCR text sent per post
+    max_tokens: 1800         # answer budget (multi-role flyers need ~600-1200)
+    # Across every provider. The vision path costs ~1,100-1,600 tokens per
+    # image on Gemini, so a full day (~600 posts) needs well over the old
+    # 700k; all providers here are free tiers, this only stops a runaway.
+    daily_token_budget: 2500000
+    # 2026-12-07 (owner's rule): a model scoring below this on the gold set is never used.
+    # Scores: config/model_scores.json, measured by scripts/eval_extraction.py --per-model.
+    # When only such models are left, clean stops reading and the autopilot waits for the
+    # quota reset (MODEL KUAT HABIS) instead of a weak pass that is thrown away later.
+    min_score: 50
+    timeout_seconds: 90
+    # Posts read at the same time. One at a time, a 45 s timeout on one
+    # model stalls the whole run (job 41: 3.5 posts/min); three in flight
+    # keep it moving, and the rotation's cooldowns spread the load.
+    workers: 3
+    max_wait_seconds: 90     # longest total pause per post when every model is rate limited
+    prefer_wait_seconds: 20  # wait this long for a better model before using the last one
+    cache: true
+    cache_dir: data/llm      # answers keyed by source text; re-cleaning is free
+
+    # Vision (src/cleaning/vision.py): the flyer IMAGE goes to a multimodal
+    # model together with the caption and the OCR text as a hint, before the
+    # text models above. The image carries what the OCR loses: which block
+    # belongs to which role, the employer in a logo, a number in a decorative
+    # font. Keys: GEMINI_API_KEY, ZAI_API_KEY, GROQ_API_KEY (env or .env);
+    # a model whose provider has no key is skipped. Images come from the
+    # OCR cache only (no downloads); a post without cached images goes the
+    # text way. `python -m src clean --vision/--no-vision` overrides enabled.
+    # Measured 2026-09-07 (323 posts): defects 28% -> 17%, missing employer
+    # 69 -> 31 rows, and the text models' habit of paraphrasing requirements
+    # into duties is gone (the flyers had no duties; Gemini returned none).
+    vision:
+      enabled: true
+      # Each Gemini model has its own free-tier DAILY quota (flash-lite: 500
+      # requests/day, seen 2026-09-10); an exhausted one is skipped until
+      # midnight Pacific and the next takes over. Groq has no vision model.
+      # Seen 2026-09-10: flash-lite 500/day, gemini-3.5-flash only 20/day
+      # (not worth listing), Z.ai fastest in the evening when Gemini is busy.
+      models:
+        - gemini/gemini-3.5-flash-lite                  # Google AI Studio free tier
+        - zai/glm-4.6v-flash                            # Z.ai free Flash model
+        - gemini/gemini-3.1-flash-lite
+        - gemini/gemini-3.6-flash
+        - gemini/gemini-3.7-flash
+        - gemini/gemini-3.8-flash
+        - openrouter/google/gemma-4-31b-it:free        # OpenRouter free; last resort
+      timeout_seconds: 30      # per vision call; Gemini answers in 2-10 s, a stuck call hands the post on
+      max_images: 10           # carousel slides sent, in order (all; was 3 until 2026-12-07)
+      max_side: 1280           # resized JPEG; flyers are 1080 wide
+      jpeg_quality: 85
+      max_tokens: 4000         # multi-role flyers run long; a reply cut mid-string is lost whole
+      # Also send posts whose OCR found no number: the image may carry it.
+      also_without_phone: true
+      # A number the OCR never produced is kept only when a second vision
+      # model reads it off the image too (one extra small call per such post).
+      confirm_numbers: true
+      image_cache_dir: data/ocr/images
+
+# =============================================================================
+# Storage
+# =============================================================================
+storage:
+  base_dir: "data"
+  raw: true                  # data/raw/YYYY-MM-DD/<account>_<page>.json
+  jsonl: true                # data/exports/jobs.jsonl
+  json: true                 # data/processed/YYYY-MM-DD/<province>.json
+  csv: true                  # data/exports/jobs.csv
+  sqlite: true               # data/database/instagram_jobs.db
+  sqlite_path: "data/database/instagram_jobs.db"
+  store_non_job_posts: true  # keep is_job_post=false rows for auditing/tuning
+  # Resume a partially-completed run instead of re-fetching from page 1.
+  checkpoint: true
+  checkpoint_path: "data/checkpoints/state.json"
+
+# =============================================================================
+# Deduplication
+# =============================================================================
+dedup:
+  # Order matters: first available key wins.
+  #   post_id       - Instagram's numeric media pk (authoritative)
+  #   post_url      - canonicalised https://www.instagram.com/p/<code>/
+  #   content_hash  - sha256 of (username|published_at|normalized caption)
+  strategy: ["post_id", "post_url", "content_hash"]
+  # Also dedupe against rows already in SQLite from previous runs.
+  cross_run: true
+
+# =============================================================================
+# Logging
+# =============================================================================
+logging:
+  config_file: "config/logging.yaml"
+  level: "INFO"
+  file: "logs/scraper.log"
+  json_lines: false     # true => machine-readable log for shipping to ELK
+
+# =============================================================================
+# Session (opt-in). The default is signed-out, which is what every section
+# above describes. Cookie mode attaches the browser session of a dedicated
+# account the operator owns; the scraper still never solves a CAPTCHA or
+# checkpoint -- a revoked session ends the run with exit 2 and a message.
+# =============================================================================
+auth:
+  # public  - signed-out (default). This is the mode that reads posts today.
+  # cookie  - carry the cookies in cookie_file on every instagram.com request.
+  #           Measured 2026-09-06: Instagram serves a logged-in web session the
+  #           app shell (no embedded posts) and redirects feed/user, so cookie
+  #           mode currently reads NOTHING and stops with exit 2 saying so. It
+  #           stays available for the day a logged-in REST surface exists, and
+  #           the dashboard lets you pick either mode per job (--auth).
+  mode: "public"
+  # JSON array as exported by Cookie-Editor / EditThisCookie, or a Netscape
+  # cookies.txt. Gitignored. Never paste cookie values into this file.
+  cookie_file: "config/session.cookies.json"
+  # User-Agent of the browser the cookies came from (blank = the impersonation
+  # profile's UA). A session seen from a different browser than the one that
+  # created it is a checkpoint trigger, so paste it when you have it.
+  user_agent: ""
+  # Brakes. A logged-in account is limited per ACCOUNT, not per IP, and a
+  # checkpoint costs the whole session: cap the requests one province run may
+  # send (0 = no cap) and floor the per-request pacing while a session is on.
+  max_requests_per_run: 1500
+  min_delay_seconds: 3.0

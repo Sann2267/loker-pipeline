@@ -1,0 +1,120 @@
+{
+ "scores": {
+  "text:openai/gpt-oss-120b": {
+   "score": 99.2,
+   "answered": 20,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 21,
+   "rincian": 95.3,
+   "note": "pengukuran 2026-12-07 hanya menjawab 20/24"
+  },
+  "text:openai/gpt-oss-20b": {
+   "score": 94.4,
+   "answered": 24,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 20,
+   "rincian": 92.2
+  },
+  "text:qwen/qwen3.8-27b": {
+   "score": 99.2,
+   "answered": 24,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 23,
+   "rincian": 95.3
+  },
+  "vision:gemini/gemini-3.5-flash-lite": {
+   "score": 100.0,
+   "answered": 24,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 24,
+   "rincian": 98.1
+  },
+  "vision:zai/glm-4.6v-flash": {
+   "score": null,
+   "answered": 2,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 5,
+   "rincian": 78.0,
+   "note": "pengukuran 2026-12-07 hanya menjawab 2/24"
+  },
+  "vision:gemini/gemini-3.1-flash-lite": {
+   "score": 100.0,
+   "answered": 24,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 24,
+   "rincian": 91.4
+  },
+  "vision:gemini/gemini-3.6-flash": {
+   "score": null,
+   "answered": 0,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 5,
+   "rincian": 76.3,
+   "note": "pengukuran 2026-12-07 hanya menjawab 0/24"
+  },
+  "vision:gemini/gemini-3.7-flash": {
+   "score": null,
+   "answered": 0,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 5,
+   "rincian": 76.3,
+   "note": "pengukuran 2026-12-07 hanya menjawab 0/24"
+  },
+  "vision:gemini/gemini-3.8-flash": {
+   "score": null,
+   "answered": 0,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 5,
+   "rincian": 76.3,
+   "note": "pengukuran 2026-12-07 hanya menjawab 0/24"
+  },
+  "vision:openrouter/google/gemma-4-31b-it:free": {
+   "score": null,
+   "answered": 3,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 8,
+   "rincian": 78.8,
+   "note": "pengukuran 2026-12-07 hanya menjawab 3/24"
+  },
+  "text:openrouter/nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "score": 73.8,
+   "answered": 24,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 10,
+   "rincian": 79.7
+  },
+  "text:openrouter/google/gemma-4-31b-it:free": {
+   "score": null,
+   "answered": 0,
+   "posts": 24,
+   "measured": "2026-12-07",
+   "gold": "gold-2026-09-06.json",
+   "fully_correct": 5,
+   "rincian": 76.3,
+   "note": "pengukuran 2026-12-07 hanya menjawab 0/24"
+  }
+ },
+ "about": "score = mean of title recall, title precision, company, phone, category on the gold set (scripts/eval_extraction.py --per-model); below cleaning.llm.min_score a model is not used"
+}

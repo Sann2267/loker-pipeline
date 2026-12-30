@@ -1,0 +1,39 @@
+{
+  "compliance": {
+    "robots_txt": "warn",
+    "_comment": "instagram.com/robots.txt disallows automated collection for all user-agents. This tool only reads content Instagram serves publicly/anonymously (no login, no CAPTCHA solving, no access-control bypass) -- see README.md. 'warn' logs the notice and proceeds; 'enforce' makes every run a no-op."
+  },
+  "http": {
+    "impersonate": "chrome124",
+    "timeout_seconds": 15,
+    "max_retries": 2,
+    "delay_between_requests_seconds": 3.0,
+    "_comment": "chrome124 verified live against Instagram's public API 2026-08-11. TLS-fingerprint-first per .ai/CLAUDE.md. timeout=15s because a HEALTHY web_profile_info completes in <1s (measured: dns 0.03-0.11s, tls 0.38s, total 0.63-0.77s) -- the old 30s only produced long-lived hanging sockets during a throttle event, which is what escalated an Instagram rate-limit into an apparent WSL DNS failure. See .ai/skills/instagram-volume-throttle/SKILL.md."
+  },
+  "discovery": {
+    "min_followers": 300,
+    "max_template_candidates_per_regency": 60,
+    "snowball_max_depth": 2,
+    "snowball_max_candidates_per_seed": 9,
+    "throttle_breaker_consecutive_failures": 3,
+    "max_requests_per_run": 400,
+    "_comment": "min_followers is a QUALITY signal, not a verification requirement -- accounts below it are still recorded as VERIFIED (they demonstrably exist) but flagged low_reach:true so downstream consumers can filter. Nothing found live is silently discarded. max_requests_per_run keeps a single run under the measured throttle onset (~400-600 web_profile_info calls per IP per hour); throttle_breaker_consecutive_failures stops the run cleanly instead of grinding for 40min once the tarpit starts."
+  },
+  "scoring": {
+    "weights": {
+      "profile_identifies_region": 30,
+      "multiple_regional_job_posts": 25,
+      "recent_relevant_job_post": 20,
+      "consistent_regional_hashtags": 10,
+      "independent_corroboration": 10,
+      "active_account": 5
+    },
+    "thresholds": {
+      "verified_high": 90,
+      "verified": 75,
+      "possible": 50
+    },
+    "recent_days": 30,
+    "_comment": "Deterministic, transparent scoring per PHASE 12. Every point is traceable to a specific evidence record (see evidence table). Below 'possible' threshold = UNVERIFIED/REJECT, never included in the main verified dataset."
+  }
+}

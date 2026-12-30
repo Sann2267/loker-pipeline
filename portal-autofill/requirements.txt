@@ -1,0 +1,4 @@
+# Same HTTP stack as the sibling loker-search project: curl_cffi presents a
+# real browser TLS fingerprint, which plain requests cannot.
+curl_cffi>=0.7.0
+pytest>=8.0.0

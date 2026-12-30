@@ -1,0 +1,4583 @@
+{
+  "version": "1.0.0",
+  "country": "Indonesia",
+  "default_timezone": "Asia/Jakarta",
+  "_comment": "Geographic keyword dataset. Kept OUT of scraper logic on purpose - edit this file to change province/city coverage without touching Python. 'aliases' are matched case-insensitively on word boundaries over normalized text (punctuation stripped, hashtags split). Aliases listed in 'ambiguous_aliases' are down-weighted unless they appear after a geo prefix or inside a hashtag.",
+  "geo_prefixes": [
+    "kota",
+    "kab",
+    "kabupaten",
+    "kotamadya",
+    "di",
+    "area",
+    "wilayah",
+    "daerah",
+    "lokasi",
+    "penempatan",
+    "lokasi kerja",
+    "domisili",
+    "wilayah kerja",
+    "cabang",
+    "kantor",
+    "outlet",
+    "toko",
+    "store",
+    "gerai",
+    "unit",
+    "region"
+  ],
+  "ambiguous_aliases": [
+    "batu",
+    "solo",
+    "banjar",
+    "pati",
+    "bone",
+    "buru",
+    "malang",
+    "metro",
+    "kuningan",
+    "tanjung",
+    "raya",
+    "sabu",
+    "puncak",
+    "muna",
+    "agam",
+    "barru",
+    "sigi",
+    "maba",
+    "tual",
+    "asahan",
+    "toba",
+    "muara",
+    "selatan",
+    "utara",
+    "timur",
+    "barat"
+  ],
+  "provinces": [
+    {
+      "name": "Aceh",
+      "aliases": [
+        "aceh",
+        "nad",
+        "nanggroe aceh darussalam",
+        "serambi mekkah",
+        "d.i. aceh"
+      ],
+      "cities": [
+        {
+          "name": "Banda Aceh",
+          "type": "kota",
+          "aliases": [
+            "banda aceh",
+            "bandaaceh"
+          ]
+        },
+        {
+          "name": "Lhokseumawe",
+          "type": "kota",
+          "aliases": [
+            "lhokseumawe"
+          ]
+        },
+        {
+          "name": "Langsa",
+          "type": "kota",
+          "aliases": [
+            "langsa"
+          ]
+        },
+        {
+          "name": "Sabang",
+          "type": "kota",
+          "aliases": [
+            "sabang"
+          ]
+        },
+        {
+          "name": "Subulussalam",
+          "type": "kota",
+          "aliases": [
+            "subulussalam"
+          ]
+        },
+        {
+          "name": "Aceh Besar",
+          "type": "kabupaten",
+          "aliases": [
+            "aceh besar",
+            "jantho"
+          ]
+        },
+        {
+          "name": "Aceh Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "aceh utara",
+            "lhoksukon"
+          ]
+        },
+        {
+          "name": "Aceh Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "aceh timur",
+            "idi rayeuk"
+          ]
+        },
+        {
+          "name": "Aceh Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "aceh selatan",
+            "tapaktuan"
+          ]
+        },
+        {
+          "name": "Aceh Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "aceh barat",
+            "meulaboh"
+          ]
+        },
+        {
+          "name": "Aceh Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "aceh tengah",
+            "takengon"
+          ]
+        },
+        {
+          "name": "Bireuen",
+          "type": "kabupaten",
+          "aliases": [
+            "bireuen"
+          ]
+        },
+        {
+          "name": "Pidie",
+          "type": "kabupaten",
+          "aliases": [
+            "pidie",
+            "sigli"
+          ]
+        },
+        {
+          "name": "Nagan Raya",
+          "type": "kabupaten",
+          "aliases": [
+            "nagan raya",
+            "suka makmue"
+          ]
+        },
+        {
+          "name": "Bener Meriah",
+          "type": "kabupaten",
+          "aliases": [
+            "bener meriah",
+            "redelong"
+          ]
+        },
+        {
+          "name": "Simeulue",
+          "type": "kabupaten",
+          "aliases": [
+            "simeulue",
+            "sinabang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bali",
+      "aliases": [
+        "bali",
+        "pulau dewata"
+      ],
+      "cities": [
+        {
+          "name": "Denpasar",
+          "type": "kota",
+          "aliases": [
+            "denpasar",
+            "dps",
+            "renon",
+            "sanur"
+          ]
+        },
+        {
+          "name": "Badung",
+          "type": "kabupaten",
+          "aliases": [
+            "badung",
+            "kuta",
+            "seminyak",
+            "canggu",
+            "nusa dua",
+            "jimbaran",
+            "legian",
+            "mengwi",
+            "uluwatu"
+          ]
+        },
+        {
+          "name": "Gianyar",
+          "type": "kabupaten",
+          "aliases": [
+            "gianyar",
+            "ubud",
+            "sukawati"
+          ]
+        },
+        {
+          "name": "Tabanan",
+          "type": "kabupaten",
+          "aliases": [
+            "tabanan"
+          ]
+        },
+        {
+          "name": "Buleleng",
+          "type": "kabupaten",
+          "aliases": [
+            "buleleng",
+            "singaraja",
+            "lovina"
+          ]
+        },
+        {
+          "name": "Klungkung",
+          "type": "kabupaten",
+          "aliases": [
+            "klungkung",
+            "semarapura",
+            "nusa penida"
+          ]
+        },
+        {
+          "name": "Bangli",
+          "type": "kabupaten",
+          "aliases": [
+            "bangli",
+            "kintamani"
+          ]
+        },
+        {
+          "name": "Karangasem",
+          "type": "kabupaten",
+          "aliases": [
+            "karangasem",
+            "amlapura",
+            "candidasa"
+          ]
+        },
+        {
+          "name": "Jembrana",
+          "type": "kabupaten",
+          "aliases": [
+            "jembrana",
+            "negara bali"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Banten",
+      "aliases": [
+        "banten"
+      ],
+      "cities": [
+        {
+          "name": "Tangerang",
+          "type": "kota",
+          "aliases": [
+            "tangerang",
+            "tng",
+            "kota tangerang",
+            "cikokol",
+            "karawaci"
+          ]
+        },
+        {
+          "name": "Tangerang Selatan",
+          "type": "kota",
+          "aliases": [
+            "tangerang selatan",
+            "tangsel",
+            "bsd",
+            "bsd city",
+            "serpong",
+            "bintaro",
+            "ciputat",
+            "pamulang",
+            "alam sutera",
+            "gading serpong"
+          ]
+        },
+        {
+          "name": "Kabupaten Tangerang",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten tangerang",
+            "balaraja",
+            "cikupa",
+            "tigaraksa",
+            "pasar kemis",
+            "curug tangerang"
+          ]
+        },
+        {
+          "name": "Serang",
+          "type": "kota",
+          "aliases": [
+            "serang",
+            "kota serang"
+          ]
+        },
+        {
+          "name": "Cilegon",
+          "type": "kota",
+          "aliases": [
+            "cilegon",
+            "merak"
+          ]
+        },
+        {
+          "name": "Pandeglang",
+          "type": "kabupaten",
+          "aliases": [
+            "pandeglang",
+            "labuan banten"
+          ]
+        },
+        {
+          "name": "Lebak",
+          "type": "kabupaten",
+          "aliases": [
+            "lebak",
+            "rangkasbitung"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bengkulu",
+      "aliases": [
+        "bengkulu"
+      ],
+      "cities": [
+        {
+          "name": "Bengkulu",
+          "type": "kota",
+          "aliases": [
+            "kota bengkulu"
+          ]
+        },
+        {
+          "name": "Rejang Lebong",
+          "type": "kabupaten",
+          "aliases": [
+            "rejang lebong",
+            "curup"
+          ]
+        },
+        {
+          "name": "Bengkulu Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "bengkulu utara",
+            "arga makmur"
+          ]
+        },
+        {
+          "name": "Bengkulu Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "bengkulu selatan",
+            "manna"
+          ]
+        },
+        {
+          "name": "Bengkulu Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "bengkulu tengah",
+            "karang tinggi"
+          ]
+        },
+        {
+          "name": "Mukomuko",
+          "type": "kabupaten",
+          "aliases": [
+            "mukomuko",
+            "muko muko"
+          ]
+        },
+        {
+          "name": "Kepahiang",
+          "type": "kabupaten",
+          "aliases": [
+            "kepahiang"
+          ]
+        },
+        {
+          "name": "Seluma",
+          "type": "kabupaten",
+          "aliases": [
+            "seluma",
+            "tais"
+          ]
+        },
+        {
+          "name": "Kaur",
+          "type": "kabupaten",
+          "aliases": [
+            "kaur",
+            "bintuhan"
+          ]
+        },
+        {
+          "name": "Lebong",
+          "type": "kabupaten",
+          "aliases": [
+            "lebong",
+            "muara aman"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DI Yogyakarta",
+      "aliases": [
+        "di yogyakarta",
+        "d.i. yogyakarta",
+        "daerah istimewa yogyakarta",
+        "diy",
+        "yogyakarta",
+        "jogja",
+        "jogjakarta",
+        "yogya",
+        "yogyakarta istimewa"
+      ],
+      "cities": [
+        {
+          "name": "Yogyakarta",
+          "type": "kota",
+          "aliases": [
+            "kota yogyakarta",
+            "kota jogja",
+            "malioboro",
+            "kotabaru jogja"
+          ]
+        },
+        {
+          "name": "Sleman",
+          "type": "kabupaten",
+          "aliases": [
+            "sleman",
+            "depok sleman",
+            "condongcatur",
+            "seturan",
+            "maguwoharjo",
+            "kaliurang"
+          ]
+        },
+        {
+          "name": "Bantul",
+          "type": "kabupaten",
+          "aliases": [
+            "bantul",
+            "kasihan",
+            "banguntapan",
+            "sewon"
+          ]
+        },
+        {
+          "name": "Kulon Progo",
+          "type": "kabupaten",
+          "aliases": [
+            "kulon progo",
+            "kulonprogo",
+            "wates"
+          ]
+        },
+        {
+          "name": "Gunungkidul",
+          "type": "kabupaten",
+          "aliases": [
+            "gunungkidul",
+            "gunung kidul",
+            "wonosari"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DKI Jakarta",
+      "aliases": [
+        "dki jakarta",
+        "dki",
+        "jakarta",
+        "jkt",
+        "batavia",
+        "jabodetabek",
+        "jadetabek"
+      ],
+      "cities": [
+        {
+          "name": "Jakarta Pusat",
+          "type": "kota",
+          "aliases": [
+            "jakarta pusat",
+            "jakpus",
+            "menteng",
+            "cempaka putih",
+            "senen",
+            "tanah abang",
+            "gambir",
+            "kemayoran",
+            "sudirman",
+            "thamrin",
+            "kuningan jakarta",
+            "scbd",
+            "sarinah"
+          ]
+        },
+        {
+          "name": "Jakarta Utara",
+          "type": "kota",
+          "aliases": [
+            "jakarta utara",
+            "jakut",
+            "kelapa gading",
+            "pluit",
+            "sunter",
+            "tanjung priok",
+            "ancol",
+            "penjaringan",
+            "pademangan",
+            "cilincing",
+            "pantai indah kapuk",
+            "pik"
+          ]
+        },
+        {
+          "name": "Jakarta Barat",
+          "type": "kota",
+          "aliases": [
+            "jakarta barat",
+            "jakbar",
+            "grogol",
+            "kebon jeruk",
+            "puri indah",
+            "cengkareng",
+            "kalideres",
+            "tambora",
+            "palmerah",
+            "slipi",
+            "taman sari jakarta"
+          ]
+        },
+        {
+          "name": "Jakarta Selatan",
+          "type": "kota",
+          "aliases": [
+            "jakarta selatan",
+            "jaksel",
+            "kebayoran",
+            "kebayoran baru",
+            "kebayoran lama",
+            "blok m",
+            "pondok indah",
+            "cilandak",
+            "tebet",
+            "pancoran",
+            "mampang",
+            "senayan",
+            "gandaria",
+            "fatmawati",
+            "lebak bulus",
+            "pasar minggu",
+            "jagakarsa"
+          ]
+        },
+        {
+          "name": "Jakarta Timur",
+          "type": "kota",
+          "aliases": [
+            "jakarta timur",
+            "jaktim",
+            "cakung",
+            "pulogadung",
+            "rawamangun",
+            "jatinegara",
+            "cawang",
+            "kramat jati",
+            "duren sawit",
+            "cipayung",
+            "ciracas",
+            "pasar rebo",
+            "matraman"
+          ]
+        },
+        {
+          "name": "Kepulauan Seribu",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan seribu",
+            "pulau seribu"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gorontalo",
+      "aliases": [
+        "gorontalo"
+      ],
+      "cities": [
+        {
+          "name": "Gorontalo",
+          "type": "kota",
+          "aliases": [
+            "kota gorontalo"
+          ]
+        },
+        {
+          "name": "Kabupaten Gorontalo",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten gorontalo",
+            "limboto"
+          ]
+        },
+        {
+          "name": "Boalemo",
+          "type": "kabupaten",
+          "aliases": [
+            "boalemo",
+            "tilamuta"
+          ]
+        },
+        {
+          "name": "Pohuwato",
+          "type": "kabupaten",
+          "aliases": [
+            "pohuwato",
+            "marisa"
+          ]
+        },
+        {
+          "name": "Bone Bolango",
+          "type": "kabupaten",
+          "aliases": [
+            "bone bolango",
+            "suwawa"
+          ]
+        },
+        {
+          "name": "Gorontalo Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "gorontalo utara",
+            "kwandang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jambi",
+      "aliases": [
+        "jambi"
+      ],
+      "cities": [
+        {
+          "name": "Jambi",
+          "type": "kota",
+          "aliases": [
+            "kota jambi"
+          ]
+        },
+        {
+          "name": "Sungai Penuh",
+          "type": "kota",
+          "aliases": [
+            "sungai penuh"
+          ]
+        },
+        {
+          "name": "Muaro Jambi",
+          "type": "kabupaten",
+          "aliases": [
+            "muaro jambi",
+            "sengeti"
+          ]
+        },
+        {
+          "name": "Batanghari",
+          "type": "kabupaten",
+          "aliases": [
+            "batanghari",
+            "muara bulian"
+          ]
+        },
+        {
+          "name": "Bungo",
+          "type": "kabupaten",
+          "aliases": [
+            "bungo",
+            "muara bungo"
+          ]
+        },
+        {
+          "name": "Tebo",
+          "type": "kabupaten",
+          "aliases": [
+            "tebo",
+            "muara tebo"
+          ]
+        },
+        {
+          "name": "Sarolangun",
+          "type": "kabupaten",
+          "aliases": [
+            "sarolangun"
+          ]
+        },
+        {
+          "name": "Merangin",
+          "type": "kabupaten",
+          "aliases": [
+            "merangin",
+            "bangko"
+          ]
+        },
+        {
+          "name": "Kerinci",
+          "type": "kabupaten",
+          "aliases": [
+            "kerinci",
+            "siulak"
+          ]
+        },
+        {
+          "name": "Tanjung Jabung Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "tanjung jabung barat",
+            "tanjab barat",
+            "kuala tungkal"
+          ]
+        },
+        {
+          "name": "Tanjung Jabung Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "tanjung jabung timur",
+            "tanjab timur",
+            "muara sabak"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jawa Barat",
+      "aliases": [
+        "jawa barat",
+        "jabar",
+        "west java",
+        "jawabarat",
+        "pasundan",
+        "priangan"
+      ],
+      "cities": [
+        {
+          "name": "Bandung",
+          "type": "kota",
+          "aliases": [
+            "bandung",
+            "bdg",
+            "kota bandung",
+            "bandung raya",
+            "dago",
+            "buah batu",
+            "antapani",
+            "cibaduyut",
+            "kiaracondong",
+            "pasteur",
+            "setiabudi bandung"
+          ]
+        },
+        {
+          "name": "Bandung Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "bandung barat",
+            "kbb",
+            "padalarang",
+            "lembang",
+            "cisarua bandung",
+            "batujajar",
+            "ngamprah"
+          ]
+        },
+        {
+          "name": "Kabupaten Bandung",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten bandung",
+            "soreang",
+            "banjaran",
+            "majalaya",
+            "baleendah",
+            "dayeuhkolot",
+            "ciwidey",
+            "rancaekek",
+            "cileunyi"
+          ]
+        },
+        {
+          "name": "Bekasi",
+          "type": "kota",
+          "aliases": [
+            "bekasi",
+            "kota bekasi",
+            "harapan indah",
+            "pekayon",
+            "bekasi barat",
+            "bekasi timur",
+            "jatiasih",
+            "pondok gede",
+            "summarecon bekasi"
+          ]
+        },
+        {
+          "name": "Kabupaten Bekasi",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten bekasi",
+            "cikarang",
+            "cibitung",
+            "tambun",
+            "delta mas",
+            "jababeka",
+            "ejip",
+            "mm2100",
+            "lippo cikarang",
+            "setu bekasi"
+          ]
+        },
+        {
+          "name": "Bogor",
+          "type": "kota",
+          "aliases": [
+            "bogor",
+            "kota bogor",
+            "sentul",
+            "cibinong",
+            "dramaga",
+            "tajur"
+          ]
+        },
+        {
+          "name": "Kabupaten Bogor",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten bogor",
+            "cileungsi",
+            "gunung putri",
+            "citeureup",
+            "parung",
+            "ciawi",
+            "cisarua bogor",
+            "jonggol",
+            "leuwiliang"
+          ]
+        },
+        {
+          "name": "Depok",
+          "type": "kota",
+          "aliases": [
+            "depok",
+            "margonda",
+            "cimanggis",
+            "sawangan",
+            "beji depok",
+            "cinere",
+            "tapos"
+          ]
+        },
+        {
+          "name": "Cimahi",
+          "type": "kota",
+          "aliases": [
+            "cimahi",
+            "melong",
+            "cibeureum cimahi",
+            "cimahi selatan",
+            "cimahi utara",
+            "cimahi tengah"
+          ]
+        },
+        {
+          "name": "Sukabumi",
+          "type": "kota",
+          "aliases": [
+            "sukabumi",
+            "cibadak",
+            "pelabuhan ratu",
+            "palabuhanratu",
+            "cicurug",
+            "parungkuda"
+          ]
+        },
+        {
+          "name": "Tasikmalaya",
+          "type": "kota",
+          "aliases": [
+            "tasikmalaya",
+            "tasik",
+            "singaparna"
+          ]
+        },
+        {
+          "name": "Cirebon",
+          "type": "kota",
+          "aliases": [
+            "cirebon",
+            "kota cirebon",
+            "sumber cirebon",
+            "plered cirebon",
+            "kedawung"
+          ]
+        },
+        {
+          "name": "Karawang",
+          "type": "kabupaten",
+          "aliases": [
+            "karawang",
+            "kiic",
+            "surya cipta",
+            "cikampek",
+            "rengasdengklok",
+            "telukjambe"
+          ]
+        },
+        {
+          "name": "Garut",
+          "type": "kabupaten",
+          "aliases": [
+            "garut",
+            "tarogong",
+            "leles"
+          ]
+        },
+        {
+          "name": "Banjar",
+          "type": "kota",
+          "aliases": [
+            "kota banjar",
+            "banjar patroman"
+          ]
+        },
+        {
+          "name": "Purwakarta",
+          "type": "kabupaten",
+          "aliases": [
+            "purwakarta",
+            "bukit indah purwakarta",
+            "campaka purwakarta"
+          ]
+        },
+        {
+          "name": "Subang",
+          "type": "kabupaten",
+          "aliases": [
+            "subang",
+            "pamanukan",
+            "pagaden"
+          ]
+        },
+        {
+          "name": "Sumedang",
+          "type": "kabupaten",
+          "aliases": [
+            "sumedang",
+            "jatinangor",
+            "tanjungsari sumedang"
+          ]
+        },
+        {
+          "name": "Majalengka",
+          "type": "kabupaten",
+          "aliases": [
+            "majalengka",
+            "kadipaten majalengka",
+            "kertajati"
+          ]
+        },
+        {
+          "name": "Kabupaten Kuningan",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten kuningan",
+            "kuningan jawa barat",
+            "kuningan jabar",
+            "kuningan"
+          ]
+        },
+        {
+          "name": "Indramayu",
+          "type": "kabupaten",
+          "aliases": [
+            "indramayu",
+            "jatibarang indramayu",
+            "haurgeulis"
+          ]
+        },
+        {
+          "name": "Ciamis",
+          "type": "kabupaten",
+          "aliases": [
+            "ciamis"
+          ]
+        },
+        {
+          "name": "Pangandaran",
+          "type": "kabupaten",
+          "aliases": [
+            "pangandaran",
+            "parigi pangandaran"
+          ]
+        },
+        {
+          "name": "Cianjur",
+          "type": "kabupaten",
+          "aliases": [
+            "cianjur",
+            "cipanas cianjur",
+            "sukaresmi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jawa Tengah",
+      "aliases": [
+        "jawa tengah",
+        "jateng",
+        "central java",
+        "jawatengah"
+      ],
+      "cities": [
+        {
+          "name": "Semarang",
+          "type": "kota",
+          "aliases": [
+            "semarang",
+            "smg",
+            "kota semarang",
+            "tembalang",
+            "banyumanik",
+            "simpang lima",
+            "candisari",
+            "genuk",
+            "ngaliyan"
+          ]
+        },
+        {
+          "name": "Kabupaten Semarang",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten semarang",
+            "ungaran",
+            "ambarawa",
+            "bawen",
+            "salatiga raya"
+          ]
+        },
+        {
+          "name": "Surakarta",
+          "type": "kota",
+          "aliases": [
+            "surakarta",
+            "kota solo",
+            "solo jawa tengah",
+            "laweyan",
+            "jebres",
+            "banjarsari solo",
+            "solo"
+          ]
+        },
+        {
+          "name": "Salatiga",
+          "type": "kota",
+          "aliases": [
+            "salatiga"
+          ]
+        },
+        {
+          "name": "Magelang",
+          "type": "kota",
+          "aliases": [
+            "magelang",
+            "mungkid",
+            "borobudur",
+            "muntilan",
+            "secang"
+          ]
+        },
+        {
+          "name": "Pekalongan",
+          "type": "kota",
+          "aliases": [
+            "pekalongan",
+            "kajen",
+            "kedungwuni"
+          ]
+        },
+        {
+          "name": "Tegal",
+          "type": "kota",
+          "aliases": [
+            "tegal",
+            "slawi",
+            "adiwerna",
+            "kramat tegal"
+          ]
+        },
+        {
+          "name": "Kudus",
+          "type": "kabupaten",
+          "aliases": [
+            "kudus",
+            "jekulo",
+            "gebog"
+          ]
+        },
+        {
+          "name": "Jepara",
+          "type": "kabupaten",
+          "aliases": [
+            "jepara",
+            "mlonggo",
+            "tahunan jepara"
+          ]
+        },
+        {
+          "name": "Demak",
+          "type": "kabupaten",
+          "aliases": [
+            "demak",
+            "sayung",
+            "mranggen"
+          ]
+        },
+        {
+          "name": "Kendal",
+          "type": "kabupaten",
+          "aliases": [
+            "kendal",
+            "kaliwungu",
+            "weleri",
+            "boja"
+          ]
+        },
+        {
+          "name": "Batang",
+          "type": "kabupaten",
+          "aliases": [
+            "batang",
+            "limpung"
+          ]
+        },
+        {
+          "name": "Pemalang",
+          "type": "kabupaten",
+          "aliases": [
+            "pemalang",
+            "comal",
+            "petarukan"
+          ]
+        },
+        {
+          "name": "Brebes",
+          "type": "kabupaten",
+          "aliases": [
+            "brebes",
+            "bumiayu",
+            "ketanggungan"
+          ]
+        },
+        {
+          "name": "Banyumas",
+          "type": "kabupaten",
+          "aliases": [
+            "banyumas",
+            "purwokerto",
+            "sokaraja",
+            "ajibarang"
+          ]
+        },
+        {
+          "name": "Cilacap",
+          "type": "kabupaten",
+          "aliases": [
+            "cilacap",
+            "majenang",
+            "kroya"
+          ]
+        },
+        {
+          "name": "Kebumen",
+          "type": "kabupaten",
+          "aliases": [
+            "kebumen",
+            "gombong",
+            "karanganyar kebumen"
+          ]
+        },
+        {
+          "name": "Purworejo",
+          "type": "kabupaten",
+          "aliases": [
+            "purworejo",
+            "kutoarjo"
+          ]
+        },
+        {
+          "name": "Wonosobo",
+          "type": "kabupaten",
+          "aliases": [
+            "wonosobo",
+            "kertek"
+          ]
+        },
+        {
+          "name": "Temanggung",
+          "type": "kabupaten",
+          "aliases": [
+            "temanggung",
+            "parakan"
+          ]
+        },
+        {
+          "name": "Klaten",
+          "type": "kabupaten",
+          "aliases": [
+            "klaten",
+            "delanggu",
+            "pedan",
+            "ceper"
+          ]
+        },
+        {
+          "name": "Boyolali",
+          "type": "kabupaten",
+          "aliases": [
+            "boyolali",
+            "ampel boyolali",
+            "banyudono"
+          ]
+        },
+        {
+          "name": "Sukoharjo",
+          "type": "kabupaten",
+          "aliases": [
+            "sukoharjo",
+            "kartasura",
+            "grogol sukoharjo",
+            "baki"
+          ]
+        },
+        {
+          "name": "Karanganyar",
+          "type": "kabupaten",
+          "aliases": [
+            "karanganyar",
+            "jaten",
+            "tawangmangu",
+            "palur"
+          ]
+        },
+        {
+          "name": "Sragen",
+          "type": "kabupaten",
+          "aliases": [
+            "sragen",
+            "gemolong"
+          ]
+        },
+        {
+          "name": "Wonogiri",
+          "type": "kabupaten",
+          "aliases": [
+            "wonogiri",
+            "purwantoro"
+          ]
+        },
+        {
+          "name": "Purbalingga",
+          "type": "kabupaten",
+          "aliases": [
+            "purbalingga",
+            "bobotsari"
+          ]
+        },
+        {
+          "name": "Banjarnegara",
+          "type": "kabupaten",
+          "aliases": [
+            "banjarnegara",
+            "wanadadi"
+          ]
+        },
+        {
+          "name": "Rembang",
+          "type": "kabupaten",
+          "aliases": [
+            "rembang",
+            "lasem"
+          ]
+        },
+        {
+          "name": "Blora",
+          "type": "kabupaten",
+          "aliases": [
+            "blora",
+            "cepu",
+            "randublatung"
+          ]
+        },
+        {
+          "name": "Kabupaten Pati",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten pati",
+            "pati jawa tengah",
+            "juwana",
+            "tayu",
+            "pati"
+          ]
+        },
+        {
+          "name": "Grobogan",
+          "type": "kabupaten",
+          "aliases": [
+            "grobogan",
+            "purwodadi grobogan",
+            "godong"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jawa Timur",
+      "aliases": [
+        "jawa timur",
+        "jatim",
+        "east java",
+        "jawatimur",
+        "gerbangkertosusila"
+      ],
+      "cities": [
+        {
+          "name": "Surabaya",
+          "type": "kota",
+          "aliases": [
+            "surabaya",
+            "sby",
+            "kota surabaya",
+            "rungkut",
+            "wiyung",
+            "tandes",
+            "kenjeran",
+            "gubeng",
+            "wonokromo",
+            "tunjungan",
+            "darmo",
+            "manyar surabaya"
+          ]
+        },
+        {
+          "name": "Kota Malang",
+          "type": "kota",
+          "aliases": [
+            "kota malang",
+            "malang kota",
+            "blimbing",
+            "sukun malang",
+            "lowokwaru",
+            "klojen",
+            "kedungkandang",
+            "malang"
+          ]
+        },
+        {
+          "name": "Kabupaten Malang",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten malang",
+            "kepanjen",
+            "singosari",
+            "lawang",
+            "pakis malang",
+            "turen"
+          ]
+        },
+        {
+          "name": "Sidoarjo",
+          "type": "kabupaten",
+          "aliases": [
+            "sidoarjo",
+            "waru sidoarjo",
+            "taman sidoarjo",
+            "krian",
+            "candi sidoarjo",
+            "gedangan",
+            "buduran"
+          ]
+        },
+        {
+          "name": "Gresik",
+          "type": "kabupaten",
+          "aliases": [
+            "gresik",
+            "manyar gresik",
+            "driyorejo",
+            "kebomas"
+          ]
+        },
+        {
+          "name": "Mojokerto",
+          "type": "kota",
+          "aliases": [
+            "mojokerto",
+            "mojosari",
+            "ngoro mojokerto",
+            "trowulan"
+          ]
+        },
+        {
+          "name": "Pasuruan",
+          "type": "kota",
+          "aliases": [
+            "pasuruan",
+            "bangil",
+            "pandaan",
+            "rembang pasuruan",
+            "grati"
+          ]
+        },
+        {
+          "name": "Probolinggo",
+          "type": "kota",
+          "aliases": [
+            "probolinggo",
+            "kraksaan",
+            "paiton"
+          ]
+        },
+        {
+          "name": "Kediri",
+          "type": "kota",
+          "aliases": [
+            "kediri",
+            "pare kediri",
+            "ngasem kediri"
+          ]
+        },
+        {
+          "name": "Blitar",
+          "type": "kota",
+          "aliases": [
+            "blitar",
+            "wlingi",
+            "kanigoro"
+          ]
+        },
+        {
+          "name": "Madiun",
+          "type": "kota",
+          "aliases": [
+            "madiun",
+            "caruban"
+          ]
+        },
+        {
+          "name": "Kota Batu",
+          "type": "kota",
+          "aliases": [
+            "kota batu",
+            "batu malang",
+            "junrejo",
+            "bumiaji",
+            "batu"
+          ]
+        },
+        {
+          "name": "Jember",
+          "type": "kabupaten",
+          "aliases": [
+            "jember",
+            "kaliwates",
+            "sumbersari jember",
+            "ambulu"
+          ]
+        },
+        {
+          "name": "Banyuwangi",
+          "type": "kabupaten",
+          "aliases": [
+            "banyuwangi",
+            "genteng banyuwangi",
+            "rogojampi"
+          ]
+        },
+        {
+          "name": "Lumajang",
+          "type": "kabupaten",
+          "aliases": [
+            "lumajang",
+            "klakah"
+          ]
+        },
+        {
+          "name": "Bondowoso",
+          "type": "kabupaten",
+          "aliases": [
+            "bondowoso"
+          ]
+        },
+        {
+          "name": "Situbondo",
+          "type": "kabupaten",
+          "aliases": [
+            "situbondo",
+            "besuki situbondo"
+          ]
+        },
+        {
+          "name": "Jombang",
+          "type": "kabupaten",
+          "aliases": [
+            "jombang",
+            "mojoagung",
+            "ploso jombang"
+          ]
+        },
+        {
+          "name": "Nganjuk",
+          "type": "kabupaten",
+          "aliases": [
+            "nganjuk",
+            "kertosono",
+            "warujayeng"
+          ]
+        },
+        {
+          "name": "Tulungagung",
+          "type": "kabupaten",
+          "aliases": [
+            "tulungagung",
+            "ngunut"
+          ]
+        },
+        {
+          "name": "Trenggalek",
+          "type": "kabupaten",
+          "aliases": [
+            "trenggalek",
+            "durenan"
+          ]
+        },
+        {
+          "name": "Ponorogo",
+          "type": "kabupaten",
+          "aliases": [
+            "ponorogo",
+            "babadan ponorogo"
+          ]
+        },
+        {
+          "name": "Pacitan",
+          "type": "kabupaten",
+          "aliases": [
+            "pacitan"
+          ]
+        },
+        {
+          "name": "Magetan",
+          "type": "kabupaten",
+          "aliases": [
+            "magetan",
+            "maospati"
+          ]
+        },
+        {
+          "name": "Ngawi",
+          "type": "kabupaten",
+          "aliases": [
+            "ngawi",
+            "paron ngawi"
+          ]
+        },
+        {
+          "name": "Bojonegoro",
+          "type": "kabupaten",
+          "aliases": [
+            "bojonegoro",
+            "padangan"
+          ]
+        },
+        {
+          "name": "Tuban",
+          "type": "kabupaten",
+          "aliases": [
+            "tuban",
+            "jenu",
+            "merakurak"
+          ]
+        },
+        {
+          "name": "Lamongan",
+          "type": "kabupaten",
+          "aliases": [
+            "lamongan",
+            "babat lamongan",
+            "paciran"
+          ]
+        },
+        {
+          "name": "Bangkalan",
+          "type": "kabupaten",
+          "aliases": [
+            "bangkalan",
+            "kamal madura"
+          ]
+        },
+        {
+          "name": "Sampang",
+          "type": "kabupaten",
+          "aliases": [
+            "sampang"
+          ]
+        },
+        {
+          "name": "Pamekasan",
+          "type": "kabupaten",
+          "aliases": [
+            "pamekasan"
+          ]
+        },
+        {
+          "name": "Sumenep",
+          "type": "kabupaten",
+          "aliases": [
+            "sumenep"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Barat",
+      "aliases": [
+        "kalimantan barat",
+        "kalbar",
+        "west kalimantan"
+      ],
+      "cities": [
+        {
+          "name": "Pontianak",
+          "type": "kota",
+          "aliases": [
+            "pontianak",
+            "ptk",
+            "sungai raya pontianak"
+          ]
+        },
+        {
+          "name": "Singkawang",
+          "type": "kota",
+          "aliases": [
+            "singkawang"
+          ]
+        },
+        {
+          "name": "Kubu Raya",
+          "type": "kabupaten",
+          "aliases": [
+            "kubu raya",
+            "sungai raya kubu raya"
+          ]
+        },
+        {
+          "name": "Sambas",
+          "type": "kabupaten",
+          "aliases": [
+            "sambas",
+            "pemangkat"
+          ]
+        },
+        {
+          "name": "Mempawah",
+          "type": "kabupaten",
+          "aliases": [
+            "mempawah"
+          ]
+        },
+        {
+          "name": "Sanggau",
+          "type": "kabupaten",
+          "aliases": [
+            "sanggau"
+          ]
+        },
+        {
+          "name": "Sintang",
+          "type": "kabupaten",
+          "aliases": [
+            "sintang"
+          ]
+        },
+        {
+          "name": "Ketapang",
+          "type": "kabupaten",
+          "aliases": [
+            "ketapang"
+          ]
+        },
+        {
+          "name": "Kapuas Hulu",
+          "type": "kabupaten",
+          "aliases": [
+            "kapuas hulu",
+            "putussibau"
+          ]
+        },
+        {
+          "name": "Landak",
+          "type": "kabupaten",
+          "aliases": [
+            "landak",
+            "ngabang"
+          ]
+        },
+        {
+          "name": "Bengkayang",
+          "type": "kabupaten",
+          "aliases": [
+            "bengkayang"
+          ]
+        },
+        {
+          "name": "Sekadau",
+          "type": "kabupaten",
+          "aliases": [
+            "sekadau"
+          ]
+        },
+        {
+          "name": "Melawi",
+          "type": "kabupaten",
+          "aliases": [
+            "melawi",
+            "nanga pinoh"
+          ]
+        },
+        {
+          "name": "Kayong Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "kayong utara",
+            "sukadana kalbar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Selatan",
+      "aliases": [
+        "kalimantan selatan",
+        "kalsel",
+        "south kalimantan"
+      ],
+      "cities": [
+        {
+          "name": "Banjarmasin",
+          "type": "kota",
+          "aliases": [
+            "banjarmasin",
+            "bjm"
+          ]
+        },
+        {
+          "name": "Banjarbaru",
+          "type": "kota",
+          "aliases": [
+            "banjarbaru"
+          ]
+        },
+        {
+          "name": "Banjar",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten banjar",
+            "martapura kalsel",
+            "gambut"
+          ]
+        },
+        {
+          "name": "Barito Kuala",
+          "type": "kabupaten",
+          "aliases": [
+            "barito kuala",
+            "batola",
+            "marabahan"
+          ]
+        },
+        {
+          "name": "Tanah Laut",
+          "type": "kabupaten",
+          "aliases": [
+            "tanah laut",
+            "pelaihari"
+          ]
+        },
+        {
+          "name": "Tanah Bumbu",
+          "type": "kabupaten",
+          "aliases": [
+            "tanah bumbu",
+            "batulicin"
+          ]
+        },
+        {
+          "name": "Kotabaru",
+          "type": "kabupaten",
+          "aliases": [
+            "kotabaru kalsel"
+          ]
+        },
+        {
+          "name": "Tabalong",
+          "type": "kabupaten",
+          "aliases": [
+            "tabalong",
+            "tanjung tabalong"
+          ]
+        },
+        {
+          "name": "Balangan",
+          "type": "kabupaten",
+          "aliases": [
+            "balangan",
+            "paringin"
+          ]
+        },
+        {
+          "name": "Hulu Sungai Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "hulu sungai utara",
+            "hsu",
+            "amuntai"
+          ]
+        },
+        {
+          "name": "Hulu Sungai Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "hulu sungai tengah",
+            "hst",
+            "barabai"
+          ]
+        },
+        {
+          "name": "Hulu Sungai Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "hulu sungai selatan",
+            "hss",
+            "kandangan kalsel"
+          ]
+        },
+        {
+          "name": "Tapin",
+          "type": "kabupaten",
+          "aliases": [
+            "tapin",
+            "rantau kalsel"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Tengah",
+      "aliases": [
+        "kalimantan tengah",
+        "kalteng",
+        "central kalimantan"
+      ],
+      "cities": [
+        {
+          "name": "Palangka Raya",
+          "type": "kota",
+          "aliases": [
+            "palangka raya",
+            "palangkaraya"
+          ]
+        },
+        {
+          "name": "Kotawaringin Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "kotawaringin timur",
+            "kotim",
+            "sampit"
+          ]
+        },
+        {
+          "name": "Kotawaringin Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "kotawaringin barat",
+            "kobar",
+            "pangkalan bun"
+          ]
+        },
+        {
+          "name": "Kapuas",
+          "type": "kabupaten",
+          "aliases": [
+            "kapuas",
+            "kuala kapuas"
+          ]
+        },
+        {
+          "name": "Barito Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "barito selatan",
+            "buntok"
+          ]
+        },
+        {
+          "name": "Barito Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "barito utara",
+            "muara teweh"
+          ]
+        },
+        {
+          "name": "Barito Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "barito timur",
+            "tamiang layang"
+          ]
+        },
+        {
+          "name": "Katingan",
+          "type": "kabupaten",
+          "aliases": [
+            "katingan",
+            "kasongan"
+          ]
+        },
+        {
+          "name": "Seruyan",
+          "type": "kabupaten",
+          "aliases": [
+            "seruyan",
+            "kuala pembuang"
+          ]
+        },
+        {
+          "name": "Sukamara",
+          "type": "kabupaten",
+          "aliases": [
+            "sukamara"
+          ]
+        },
+        {
+          "name": "Lamandau",
+          "type": "kabupaten",
+          "aliases": [
+            "lamandau",
+            "nanga bulik"
+          ]
+        },
+        {
+          "name": "Gunung Mas",
+          "type": "kabupaten",
+          "aliases": [
+            "gunung mas",
+            "kuala kurun"
+          ]
+        },
+        {
+          "name": "Pulang Pisau",
+          "type": "kabupaten",
+          "aliases": [
+            "pulang pisau"
+          ]
+        },
+        {
+          "name": "Murung Raya",
+          "type": "kabupaten",
+          "aliases": [
+            "murung raya",
+            "puruk cahu"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Timur",
+      "aliases": [
+        "kalimantan timur",
+        "kaltim",
+        "east kalimantan"
+      ],
+      "cities": [
+        {
+          "name": "Samarinda",
+          "type": "kota",
+          "aliases": [
+            "samarinda",
+            "smd"
+          ]
+        },
+        {
+          "name": "Balikpapan",
+          "type": "kota",
+          "aliases": [
+            "balikpapan",
+            "bpp"
+          ]
+        },
+        {
+          "name": "Bontang",
+          "type": "kota",
+          "aliases": [
+            "bontang"
+          ]
+        },
+        {
+          "name": "Kutai Kartanegara",
+          "type": "kabupaten",
+          "aliases": [
+            "kutai kartanegara",
+            "kukar",
+            "tenggarong"
+          ]
+        },
+        {
+          "name": "Kutai Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "kutai timur",
+            "kutim",
+            "sangatta"
+          ]
+        },
+        {
+          "name": "Kutai Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "kutai barat",
+            "kubar",
+            "sendawar"
+          ]
+        },
+        {
+          "name": "Berau",
+          "type": "kabupaten",
+          "aliases": [
+            "berau",
+            "tanjung redeb"
+          ]
+        },
+        {
+          "name": "Paser",
+          "type": "kabupaten",
+          "aliases": [
+            "paser",
+            "tana paser",
+            "tanah grogot"
+          ]
+        },
+        {
+          "name": "Penajam Paser Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "penajam paser utara",
+            "ppu",
+            "penajam",
+            "ikn",
+            "ibu kota nusantara",
+            "nusantara ikn"
+          ]
+        },
+        {
+          "name": "Mahakam Ulu",
+          "type": "kabupaten",
+          "aliases": [
+            "mahakam ulu",
+            "ujoh bilang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Utara",
+      "aliases": [
+        "kalimantan utara",
+        "kaltara",
+        "north kalimantan"
+      ],
+      "cities": [
+        {
+          "name": "Tarakan",
+          "type": "kota",
+          "aliases": [
+            "tarakan"
+          ]
+        },
+        {
+          "name": "Bulungan",
+          "type": "kabupaten",
+          "aliases": [
+            "bulungan",
+            "tanjung selor"
+          ]
+        },
+        {
+          "name": "Nunukan",
+          "type": "kabupaten",
+          "aliases": [
+            "nunukan",
+            "sebatik"
+          ]
+        },
+        {
+          "name": "Malinau",
+          "type": "kabupaten",
+          "aliases": [
+            "malinau"
+          ]
+        },
+        {
+          "name": "Tana Tidung",
+          "type": "kabupaten",
+          "aliases": [
+            "tana tidung",
+            "tideng pale"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kepulauan Bangka Belitung",
+      "aliases": [
+        "kepulauan bangka belitung",
+        "bangka belitung",
+        "babel",
+        "kep bangka belitung"
+      ],
+      "cities": [
+        {
+          "name": "Pangkalpinang",
+          "type": "kota",
+          "aliases": [
+            "pangkalpinang",
+            "pangkal pinang"
+          ]
+        },
+        {
+          "name": "Bangka",
+          "type": "kabupaten",
+          "aliases": [
+            "bangka",
+            "sungailiat",
+            "sungai liat"
+          ]
+        },
+        {
+          "name": "Bangka Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "bangka barat",
+            "muntok",
+            "mentok"
+          ]
+        },
+        {
+          "name": "Bangka Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "bangka tengah",
+            "koba"
+          ]
+        },
+        {
+          "name": "Bangka Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "bangka selatan",
+            "toboali"
+          ]
+        },
+        {
+          "name": "Belitung",
+          "type": "kabupaten",
+          "aliases": [
+            "belitung",
+            "tanjung pandan",
+            "tanjungpandan"
+          ]
+        },
+        {
+          "name": "Belitung Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "belitung timur",
+            "manggar belitung"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kepulauan Riau",
+      "aliases": [
+        "kepulauan riau",
+        "kepri",
+        "kep riau",
+        "riau islands"
+      ],
+      "cities": [
+        {
+          "name": "Batam",
+          "type": "kota",
+          "aliases": [
+            "batam",
+            "batamindo",
+            "nagoya batam",
+            "muka kuning",
+            "sekupang",
+            "batu aji",
+            "tanjung uncang"
+          ]
+        },
+        {
+          "name": "Tanjungpinang",
+          "type": "kota",
+          "aliases": [
+            "tanjungpinang",
+            "tanjung pinang"
+          ]
+        },
+        {
+          "name": "Bintan",
+          "type": "kabupaten",
+          "aliases": [
+            "bintan",
+            "lagoi",
+            "kijang bintan"
+          ]
+        },
+        {
+          "name": "Karimun",
+          "type": "kabupaten",
+          "aliases": [
+            "karimun",
+            "tanjung balai karimun"
+          ]
+        },
+        {
+          "name": "Lingga",
+          "type": "kabupaten",
+          "aliases": [
+            "lingga",
+            "daik lingga"
+          ]
+        },
+        {
+          "name": "Natuna",
+          "type": "kabupaten",
+          "aliases": [
+            "natuna",
+            "ranai"
+          ]
+        },
+        {
+          "name": "Kepulauan Anambas",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan anambas",
+            "anambas",
+            "tarempa"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lampung",
+      "aliases": [
+        "lampung"
+      ],
+      "cities": [
+        {
+          "name": "Bandar Lampung",
+          "type": "kota",
+          "aliases": [
+            "bandar lampung",
+            "bandarlampung",
+            "tanjung karang",
+            "teluk betung"
+          ]
+        },
+        {
+          "name": "Kota Metro",
+          "type": "kota",
+          "aliases": [
+            "kota metro",
+            "metro lampung",
+            "metro"
+          ]
+        },
+        {
+          "name": "Lampung Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "lampung selatan",
+            "lamsel",
+            "kalianda",
+            "natar",
+            "bakauheni"
+          ]
+        },
+        {
+          "name": "Lampung Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "lampung tengah",
+            "lamteng",
+            "gunung sugih",
+            "bandar jaya"
+          ]
+        },
+        {
+          "name": "Lampung Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "lampung utara",
+            "lampura",
+            "kotabumi"
+          ]
+        },
+        {
+          "name": "Lampung Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "lampung timur",
+            "lamtim",
+            "sukadana lampung"
+          ]
+        },
+        {
+          "name": "Lampung Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "lampung barat",
+            "liwa"
+          ]
+        },
+        {
+          "name": "Tanggamus",
+          "type": "kabupaten",
+          "aliases": [
+            "tanggamus",
+            "kota agung"
+          ]
+        },
+        {
+          "name": "Tulang Bawang",
+          "type": "kabupaten",
+          "aliases": [
+            "tulang bawang",
+            "menggala"
+          ]
+        },
+        {
+          "name": "Tulang Bawang Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "tulang bawang barat",
+            "tubaba",
+            "panaragan"
+          ]
+        },
+        {
+          "name": "Way Kanan",
+          "type": "kabupaten",
+          "aliases": [
+            "way kanan",
+            "blambangan umpu"
+          ]
+        },
+        {
+          "name": "Pesawaran",
+          "type": "kabupaten",
+          "aliases": [
+            "pesawaran",
+            "gedong tataan"
+          ]
+        },
+        {
+          "name": "Pringsewu",
+          "type": "kabupaten",
+          "aliases": [
+            "pringsewu"
+          ]
+        },
+        {
+          "name": "Mesuji",
+          "type": "kabupaten",
+          "aliases": [
+            "mesuji"
+          ]
+        },
+        {
+          "name": "Pesisir Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "pesisir barat",
+            "krui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maluku",
+      "aliases": [
+        "maluku",
+        "moluccas"
+      ],
+      "cities": [
+        {
+          "name": "Ambon",
+          "type": "kota",
+          "aliases": [
+            "ambon"
+          ]
+        },
+        {
+          "name": "Tual",
+          "type": "kota",
+          "aliases": [
+            "kota tual",
+            "tual"
+          ]
+        },
+        {
+          "name": "Maluku Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "maluku tengah",
+            "masohi"
+          ]
+        },
+        {
+          "name": "Seram Bagian Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "seram bagian barat",
+            "sbb",
+            "piru"
+          ]
+        },
+        {
+          "name": "Seram Bagian Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "seram bagian timur",
+            "sbt",
+            "bula"
+          ]
+        },
+        {
+          "name": "Buru",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten buru",
+            "namlea",
+            "buru"
+          ]
+        },
+        {
+          "name": "Buru Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "buru selatan",
+            "namrole"
+          ]
+        },
+        {
+          "name": "Kepulauan Aru",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan aru",
+            "dobo"
+          ]
+        },
+        {
+          "name": "Maluku Tenggara",
+          "type": "kabupaten",
+          "aliases": [
+            "maluku tenggara",
+            "langgur"
+          ]
+        },
+        {
+          "name": "Maluku Barat Daya",
+          "type": "kabupaten",
+          "aliases": [
+            "maluku barat daya",
+            "mbd",
+            "tiakur"
+          ]
+        },
+        {
+          "name": "Kepulauan Tanimbar",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan tanimbar",
+            "saumlaki"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maluku Utara",
+      "aliases": [
+        "maluku utara",
+        "malut",
+        "north maluku"
+      ],
+      "cities": [
+        {
+          "name": "Ternate",
+          "type": "kota",
+          "aliases": [
+            "ternate"
+          ]
+        },
+        {
+          "name": "Tidore Kepulauan",
+          "type": "kota",
+          "aliases": [
+            "tidore kepulauan",
+            "tidore",
+            "sofifi"
+          ]
+        },
+        {
+          "name": "Halmahera Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "halmahera barat",
+            "jailolo"
+          ]
+        },
+        {
+          "name": "Halmahera Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "halmahera tengah",
+            "weda"
+          ]
+        },
+        {
+          "name": "Halmahera Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "halmahera utara",
+            "tobelo"
+          ]
+        },
+        {
+          "name": "Halmahera Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "halmahera selatan",
+            "labuha"
+          ]
+        },
+        {
+          "name": "Halmahera Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "halmahera timur",
+            "maba halmahera",
+            "maba"
+          ]
+        },
+        {
+          "name": "Kepulauan Sula",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan sula",
+            "sanana"
+          ]
+        },
+        {
+          "name": "Pulau Morotai",
+          "type": "kabupaten",
+          "aliases": [
+            "pulau morotai",
+            "morotai",
+            "daruba"
+          ]
+        },
+        {
+          "name": "Pulau Taliabu",
+          "type": "kabupaten",
+          "aliases": [
+            "pulau taliabu",
+            "taliabu",
+            "bobong"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nusa Tenggara Barat",
+      "aliases": [
+        "nusa tenggara barat",
+        "ntb",
+        "west nusa tenggara"
+      ],
+      "cities": [
+        {
+          "name": "Mataram",
+          "type": "kota",
+          "aliases": [
+            "mataram",
+            "cakranegara",
+            "ampenan"
+          ]
+        },
+        {
+          "name": "Bima",
+          "type": "kota",
+          "aliases": [
+            "bima",
+            "raba bima"
+          ]
+        },
+        {
+          "name": "Lombok Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "lombok barat",
+            "gerung",
+            "senggigi",
+            "narmada"
+          ]
+        },
+        {
+          "name": "Lombok Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "lombok tengah",
+            "praya",
+            "mandalika",
+            "kuta mandalika"
+          ]
+        },
+        {
+          "name": "Lombok Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "lombok timur",
+            "selong lombok",
+            "masbagik"
+          ]
+        },
+        {
+          "name": "Lombok Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "lombok utara",
+            "klu",
+            "tanjung lombok",
+            "gili trawangan"
+          ]
+        },
+        {
+          "name": "Sumbawa",
+          "type": "kabupaten",
+          "aliases": [
+            "sumbawa",
+            "sumbawa besar"
+          ]
+        },
+        {
+          "name": "Sumbawa Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "sumbawa barat",
+            "ksb",
+            "taliwang",
+            "maluk"
+          ]
+        },
+        {
+          "name": "Dompu",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten dompu"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nusa Tenggara Timur",
+      "aliases": [
+        "nusa tenggara timur",
+        "ntt",
+        "east nusa tenggara",
+        "flobamora"
+      ],
+      "cities": [
+        {
+          "name": "Kupang",
+          "type": "kota",
+          "aliases": [
+            "kupang",
+            "oesapa"
+          ]
+        },
+        {
+          "name": "Ende",
+          "type": "kabupaten",
+          "aliases": [
+            "ende"
+          ]
+        },
+        {
+          "name": "Sikka",
+          "type": "kabupaten",
+          "aliases": [
+            "sikka",
+            "maumere"
+          ]
+        },
+        {
+          "name": "Manggarai",
+          "type": "kabupaten",
+          "aliases": [
+            "manggarai",
+            "ruteng"
+          ]
+        },
+        {
+          "name": "Manggarai Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "manggarai barat",
+            "labuan bajo",
+            "labuanbajo"
+          ]
+        },
+        {
+          "name": "Manggarai Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "manggarai timur",
+            "borong"
+          ]
+        },
+        {
+          "name": "Ngada",
+          "type": "kabupaten",
+          "aliases": [
+            "ngada",
+            "bajawa"
+          ]
+        },
+        {
+          "name": "Nagekeo",
+          "type": "kabupaten",
+          "aliases": [
+            "nagekeo",
+            "mbay"
+          ]
+        },
+        {
+          "name": "Sumba Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "sumba timur",
+            "waingapu"
+          ]
+        },
+        {
+          "name": "Sumba Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "sumba barat",
+            "waikabubak"
+          ]
+        },
+        {
+          "name": "Sumba Barat Daya",
+          "type": "kabupaten",
+          "aliases": [
+            "sumba barat daya",
+            "tambolaka"
+          ]
+        },
+        {
+          "name": "Sumba Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "sumba tengah",
+            "waibakul"
+          ]
+        },
+        {
+          "name": "Belu",
+          "type": "kabupaten",
+          "aliases": [
+            "belu",
+            "atambua"
+          ]
+        },
+        {
+          "name": "Malaka",
+          "type": "kabupaten",
+          "aliases": [
+            "malaka ntt",
+            "betun"
+          ]
+        },
+        {
+          "name": "Timor Tengah Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "timor tengah selatan",
+            "tts",
+            "soe"
+          ]
+        },
+        {
+          "name": "Timor Tengah Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "timor tengah utara",
+            "ttu",
+            "kefamenanu"
+          ]
+        },
+        {
+          "name": "Flores Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "flores timur",
+            "larantuka"
+          ]
+        },
+        {
+          "name": "Alor",
+          "type": "kabupaten",
+          "aliases": [
+            "alor",
+            "kalabahi"
+          ]
+        },
+        {
+          "name": "Lembata",
+          "type": "kabupaten",
+          "aliases": [
+            "lembata",
+            "lewoleba"
+          ]
+        },
+        {
+          "name": "Rote Ndao",
+          "type": "kabupaten",
+          "aliases": [
+            "rote ndao",
+            "rote",
+            "baa rote"
+          ]
+        },
+        {
+          "name": "Sabu Raijua",
+          "type": "kabupaten",
+          "aliases": [
+            "sabu raijua",
+            "seba",
+            "sabu"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua",
+      "aliases": [
+        "papua",
+        "provinsi papua"
+      ],
+      "cities": [
+        {
+          "name": "Jayapura",
+          "type": "kota",
+          "aliases": [
+            "jayapura",
+            "abepura",
+            "sentani"
+          ]
+        },
+        {
+          "name": "Keerom",
+          "type": "kabupaten",
+          "aliases": [
+            "keerom",
+            "arso"
+          ]
+        },
+        {
+          "name": "Sarmi",
+          "type": "kabupaten",
+          "aliases": [
+            "sarmi"
+          ]
+        },
+        {
+          "name": "Biak Numfor",
+          "type": "kabupaten",
+          "aliases": [
+            "biak numfor",
+            "biak"
+          ]
+        },
+        {
+          "name": "Kepulauan Yapen",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan yapen",
+            "serui"
+          ]
+        },
+        {
+          "name": "Waropen",
+          "type": "kabupaten",
+          "aliases": [
+            "waropen",
+            "botawa"
+          ]
+        },
+        {
+          "name": "Supiori",
+          "type": "kabupaten",
+          "aliases": [
+            "supiori",
+            "sorendiweri"
+          ]
+        },
+        {
+          "name": "Mamberamo Raya",
+          "type": "kabupaten",
+          "aliases": [
+            "mamberamo raya",
+            "burmeso"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Barat",
+      "aliases": [
+        "papua barat",
+        "pabar",
+        "west papua"
+      ],
+      "cities": [
+        {
+          "name": "Manokwari",
+          "type": "kabupaten",
+          "aliases": [
+            "manokwari"
+          ]
+        },
+        {
+          "name": "Manokwari Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "manokwari selatan",
+            "ransiki"
+          ]
+        },
+        {
+          "name": "Pegunungan Arfak",
+          "type": "kabupaten",
+          "aliases": [
+            "pegunungan arfak",
+            "anggi"
+          ]
+        },
+        {
+          "name": "Teluk Bintuni",
+          "type": "kabupaten",
+          "aliases": [
+            "teluk bintuni",
+            "bintuni"
+          ]
+        },
+        {
+          "name": "Teluk Wondama",
+          "type": "kabupaten",
+          "aliases": [
+            "teluk wondama",
+            "wasior"
+          ]
+        },
+        {
+          "name": "Fakfak",
+          "type": "kabupaten",
+          "aliases": [
+            "fakfak",
+            "fak fak"
+          ]
+        },
+        {
+          "name": "Kaimana",
+          "type": "kabupaten",
+          "aliases": [
+            "kaimana"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Barat Daya",
+      "aliases": [
+        "papua barat daya",
+        "pbd",
+        "southwest papua"
+      ],
+      "cities": [
+        {
+          "name": "Kota Sorong",
+          "type": "kota",
+          "aliases": [
+            "kota sorong",
+            "sorong"
+          ]
+        },
+        {
+          "name": "Sorong",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten sorong",
+            "aimas"
+          ]
+        },
+        {
+          "name": "Sorong Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "sorong selatan",
+            "teminabuan"
+          ]
+        },
+        {
+          "name": "Raja Ampat",
+          "type": "kabupaten",
+          "aliases": [
+            "raja ampat",
+            "waisai"
+          ]
+        },
+        {
+          "name": "Maybrat",
+          "type": "kabupaten",
+          "aliases": [
+            "maybrat",
+            "kumurkek"
+          ]
+        },
+        {
+          "name": "Tambrauw",
+          "type": "kabupaten",
+          "aliases": [
+            "tambrauw",
+            "fef"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Pegunungan",
+      "aliases": [
+        "papua pegunungan",
+        "highland papua",
+        "papua pegunungan tengah"
+      ],
+      "cities": [
+        {
+          "name": "Jayawijaya",
+          "type": "kabupaten",
+          "aliases": [
+            "jayawijaya",
+            "wamena"
+          ]
+        },
+        {
+          "name": "Lanny Jaya",
+          "type": "kabupaten",
+          "aliases": [
+            "lanny jaya",
+            "tiom"
+          ]
+        },
+        {
+          "name": "Tolikara",
+          "type": "kabupaten",
+          "aliases": [
+            "tolikara",
+            "karubaga"
+          ]
+        },
+        {
+          "name": "Yahukimo",
+          "type": "kabupaten",
+          "aliases": [
+            "yahukimo",
+            "dekai"
+          ]
+        },
+        {
+          "name": "Pegunungan Bintang",
+          "type": "kabupaten",
+          "aliases": [
+            "pegunungan bintang",
+            "oksibil"
+          ]
+        },
+        {
+          "name": "Nduga",
+          "type": "kabupaten",
+          "aliases": [
+            "nduga",
+            "kenyam"
+          ]
+        },
+        {
+          "name": "Mamberamo Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "mamberamo tengah",
+            "kobakma"
+          ]
+        },
+        {
+          "name": "Yalimo",
+          "type": "kabupaten",
+          "aliases": [
+            "yalimo",
+            "elelim"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Selatan",
+      "aliases": [
+        "papua selatan",
+        "south papua",
+        "ha anim"
+      ],
+      "cities": [
+        {
+          "name": "Merauke",
+          "type": "kabupaten",
+          "aliases": [
+            "merauke"
+          ]
+        },
+        {
+          "name": "Boven Digoel",
+          "type": "kabupaten",
+          "aliases": [
+            "boven digoel",
+            "tanah merah"
+          ]
+        },
+        {
+          "name": "Mappi",
+          "type": "kabupaten",
+          "aliases": [
+            "mappi",
+            "kepi"
+          ]
+        },
+        {
+          "name": "Asmat",
+          "type": "kabupaten",
+          "aliases": [
+            "asmat",
+            "agats"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Tengah",
+      "aliases": [
+        "papua tengah",
+        "central papua"
+      ],
+      "cities": [
+        {
+          "name": "Nabire",
+          "type": "kabupaten",
+          "aliases": [
+            "nabire"
+          ]
+        },
+        {
+          "name": "Mimika",
+          "type": "kabupaten",
+          "aliases": [
+            "mimika",
+            "timika"
+          ]
+        },
+        {
+          "name": "Paniai",
+          "type": "kabupaten",
+          "aliases": [
+            "paniai",
+            "enarotali"
+          ]
+        },
+        {
+          "name": "Puncak Jaya",
+          "type": "kabupaten",
+          "aliases": [
+            "puncak jaya",
+            "mulia papua"
+          ]
+        },
+        {
+          "name": "Puncak",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten puncak",
+            "ilaga",
+            "puncak"
+          ]
+        },
+        {
+          "name": "Dogiyai",
+          "type": "kabupaten",
+          "aliases": [
+            "dogiyai",
+            "kigamani"
+          ]
+        },
+        {
+          "name": "Deiyai",
+          "type": "kabupaten",
+          "aliases": [
+            "deiyai",
+            "tigi"
+          ]
+        },
+        {
+          "name": "Intan Jaya",
+          "type": "kabupaten",
+          "aliases": [
+            "intan jaya",
+            "sugapa"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Riau",
+      "aliases": [
+        "riau",
+        "provinsi riau",
+        "bumi lancang kuning"
+      ],
+      "cities": [
+        {
+          "name": "Pekanbaru",
+          "type": "kota",
+          "aliases": [
+            "pekanbaru",
+            "pku",
+            "panam",
+            "marpoyan"
+          ]
+        },
+        {
+          "name": "Dumai",
+          "type": "kota",
+          "aliases": [
+            "dumai"
+          ]
+        },
+        {
+          "name": "Bengkalis",
+          "type": "kabupaten",
+          "aliases": [
+            "bengkalis",
+            "duri riau",
+            "mandau"
+          ]
+        },
+        {
+          "name": "Siak",
+          "type": "kabupaten",
+          "aliases": [
+            "siak",
+            "siak sri indrapura",
+            "perawang"
+          ]
+        },
+        {
+          "name": "Kampar",
+          "type": "kabupaten",
+          "aliases": [
+            "kampar",
+            "bangkinang"
+          ]
+        },
+        {
+          "name": "Rokan Hulu",
+          "type": "kabupaten",
+          "aliases": [
+            "rokan hulu",
+            "pasir pengaraian"
+          ]
+        },
+        {
+          "name": "Rokan Hilir",
+          "type": "kabupaten",
+          "aliases": [
+            "rokan hilir",
+            "bagansiapiapi",
+            "bagan batu"
+          ]
+        },
+        {
+          "name": "Pelalawan",
+          "type": "kabupaten",
+          "aliases": [
+            "pelalawan",
+            "pangkalan kerinci"
+          ]
+        },
+        {
+          "name": "Indragiri Hulu",
+          "type": "kabupaten",
+          "aliases": [
+            "indragiri hulu",
+            "inhu",
+            "rengat"
+          ]
+        },
+        {
+          "name": "Indragiri Hilir",
+          "type": "kabupaten",
+          "aliases": [
+            "indragiri hilir",
+            "inhil",
+            "tembilahan"
+          ]
+        },
+        {
+          "name": "Kuantan Singingi",
+          "type": "kabupaten",
+          "aliases": [
+            "kuantan singingi",
+            "kuansing",
+            "teluk kuantan"
+          ]
+        },
+        {
+          "name": "Kepulauan Meranti",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan meranti",
+            "selatpanjang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Barat",
+      "aliases": [
+        "sulawesi barat",
+        "sulbar",
+        "west sulawesi"
+      ],
+      "cities": [
+        {
+          "name": "Mamuju",
+          "type": "kabupaten",
+          "aliases": [
+            "mamuju"
+          ]
+        },
+        {
+          "name": "Mamuju Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "mamuju tengah",
+            "tobadak"
+          ]
+        },
+        {
+          "name": "Majene",
+          "type": "kabupaten",
+          "aliases": [
+            "majene"
+          ]
+        },
+        {
+          "name": "Polewali Mandar",
+          "type": "kabupaten",
+          "aliases": [
+            "polewali mandar",
+            "polman",
+            "polewali"
+          ]
+        },
+        {
+          "name": "Mamasa",
+          "type": "kabupaten",
+          "aliases": [
+            "mamasa"
+          ]
+        },
+        {
+          "name": "Pasangkayu",
+          "type": "kabupaten",
+          "aliases": [
+            "pasangkayu",
+            "mamuju utara"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Selatan",
+      "aliases": [
+        "sulawesi selatan",
+        "sulsel",
+        "south sulawesi"
+      ],
+      "cities": [
+        {
+          "name": "Makassar",
+          "type": "kota",
+          "aliases": [
+            "makassar",
+            "ujung pandang",
+            "mks",
+            "panakkukang",
+            "tamalanrea",
+            "daya makassar"
+          ]
+        },
+        {
+          "name": "Parepare",
+          "type": "kota",
+          "aliases": [
+            "parepare",
+            "pare pare"
+          ]
+        },
+        {
+          "name": "Palopo",
+          "type": "kota",
+          "aliases": [
+            "palopo"
+          ]
+        },
+        {
+          "name": "Gowa",
+          "type": "kabupaten",
+          "aliases": [
+            "gowa",
+            "sungguminasa"
+          ]
+        },
+        {
+          "name": "Maros",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten maros"
+          ]
+        },
+        {
+          "name": "Takalar",
+          "type": "kabupaten",
+          "aliases": [
+            "takalar"
+          ]
+        },
+        {
+          "name": "Jeneponto",
+          "type": "kabupaten",
+          "aliases": [
+            "jeneponto",
+            "bontosunggu"
+          ]
+        },
+        {
+          "name": "Bantaeng",
+          "type": "kabupaten",
+          "aliases": [
+            "bantaeng"
+          ]
+        },
+        {
+          "name": "Bulukumba",
+          "type": "kabupaten",
+          "aliases": [
+            "bulukumba"
+          ]
+        },
+        {
+          "name": "Sinjai",
+          "type": "kabupaten",
+          "aliases": [
+            "sinjai"
+          ]
+        },
+        {
+          "name": "Bone",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten bone",
+            "watampone",
+            "bone"
+          ]
+        },
+        {
+          "name": "Soppeng",
+          "type": "kabupaten",
+          "aliases": [
+            "soppeng",
+            "watansoppeng"
+          ]
+        },
+        {
+          "name": "Wajo",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten wajo",
+            "sengkang"
+          ]
+        },
+        {
+          "name": "Sidrap",
+          "type": "kabupaten",
+          "aliases": [
+            "sidrap",
+            "sidenreng rappang",
+            "pangkajene sidrap"
+          ]
+        },
+        {
+          "name": "Pinrang",
+          "type": "kabupaten",
+          "aliases": [
+            "pinrang"
+          ]
+        },
+        {
+          "name": "Enrekang",
+          "type": "kabupaten",
+          "aliases": [
+            "enrekang"
+          ]
+        },
+        {
+          "name": "Tana Toraja",
+          "type": "kabupaten",
+          "aliases": [
+            "tana toraja",
+            "makale"
+          ]
+        },
+        {
+          "name": "Toraja Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "toraja utara",
+            "rantepao"
+          ]
+        },
+        {
+          "name": "Luwu",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten luwu",
+            "belopa"
+          ]
+        },
+        {
+          "name": "Luwu Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "luwu utara",
+            "masamba"
+          ]
+        },
+        {
+          "name": "Luwu Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "luwu timur",
+            "malili",
+            "sorowako"
+          ]
+        },
+        {
+          "name": "Barru",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten barru",
+            "barru"
+          ]
+        },
+        {
+          "name": "Pangkajene dan Kepulauan",
+          "type": "kabupaten",
+          "aliases": [
+            "pangkajene dan kepulauan",
+            "pangkep"
+          ]
+        },
+        {
+          "name": "Kepulauan Selayar",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan selayar",
+            "selayar",
+            "benteng selayar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Tengah",
+      "aliases": [
+        "sulawesi tengah",
+        "sulteng",
+        "central sulawesi"
+      ],
+      "cities": [
+        {
+          "name": "Palu",
+          "type": "kota",
+          "aliases": [
+            "palu"
+          ]
+        },
+        {
+          "name": "Donggala",
+          "type": "kabupaten",
+          "aliases": [
+            "donggala"
+          ]
+        },
+        {
+          "name": "Sigi",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten sigi",
+            "sigi biromaru",
+            "sigi"
+          ]
+        },
+        {
+          "name": "Parigi Moutong",
+          "type": "kabupaten",
+          "aliases": [
+            "parigi moutong",
+            "parimo",
+            "parigi"
+          ]
+        },
+        {
+          "name": "Poso",
+          "type": "kabupaten",
+          "aliases": [
+            "poso"
+          ]
+        },
+        {
+          "name": "Morowali",
+          "type": "kabupaten",
+          "aliases": [
+            "morowali",
+            "bungku"
+          ]
+        },
+        {
+          "name": "Morowali Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "morowali utara",
+            "kolonodale"
+          ]
+        },
+        {
+          "name": "Banggai",
+          "type": "kabupaten",
+          "aliases": [
+            "banggai",
+            "luwuk"
+          ]
+        },
+        {
+          "name": "Banggai Kepulauan",
+          "type": "kabupaten",
+          "aliases": [
+            "banggai kepulauan",
+            "salakan"
+          ]
+        },
+        {
+          "name": "Banggai Laut",
+          "type": "kabupaten",
+          "aliases": [
+            "banggai laut",
+            "banggai island"
+          ]
+        },
+        {
+          "name": "Tojo Una-Una",
+          "type": "kabupaten",
+          "aliases": [
+            "tojo una una",
+            "ampana"
+          ]
+        },
+        {
+          "name": "Tolitoli",
+          "type": "kabupaten",
+          "aliases": [
+            "tolitoli",
+            "toli toli"
+          ]
+        },
+        {
+          "name": "Buol",
+          "type": "kabupaten",
+          "aliases": [
+            "buol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Tenggara",
+      "aliases": [
+        "sulawesi tenggara",
+        "sultra",
+        "southeast sulawesi"
+      ],
+      "cities": [
+        {
+          "name": "Kendari",
+          "type": "kota",
+          "aliases": [
+            "kendari"
+          ]
+        },
+        {
+          "name": "Baubau",
+          "type": "kota",
+          "aliases": [
+            "baubau",
+            "bau bau"
+          ]
+        },
+        {
+          "name": "Konawe",
+          "type": "kabupaten",
+          "aliases": [
+            "konawe",
+            "unaaha"
+          ]
+        },
+        {
+          "name": "Konawe Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "konawe selatan",
+            "konsel",
+            "andoolo"
+          ]
+        },
+        {
+          "name": "Konawe Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "konawe utara",
+            "wanggudu"
+          ]
+        },
+        {
+          "name": "Kolaka",
+          "type": "kabupaten",
+          "aliases": [
+            "kolaka"
+          ]
+        },
+        {
+          "name": "Kolaka Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "kolaka utara",
+            "lasusua"
+          ]
+        },
+        {
+          "name": "Kolaka Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "kolaka timur",
+            "tirawuta"
+          ]
+        },
+        {
+          "name": "Muna",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten muna",
+            "raha muna",
+            "muna"
+          ]
+        },
+        {
+          "name": "Buton",
+          "type": "kabupaten",
+          "aliases": [
+            "buton",
+            "pasarwajo"
+          ]
+        },
+        {
+          "name": "Buton Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "buton utara",
+            "buranga"
+          ]
+        },
+        {
+          "name": "Buton Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "buton selatan",
+            "batauga"
+          ]
+        },
+        {
+          "name": "Buton Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "buton tengah",
+            "labungkari"
+          ]
+        },
+        {
+          "name": "Bombana",
+          "type": "kabupaten",
+          "aliases": [
+            "bombana",
+            "rumbia bombana"
+          ]
+        },
+        {
+          "name": "Wakatobi",
+          "type": "kabupaten",
+          "aliases": [
+            "wakatobi",
+            "wangi wangi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Utara",
+      "aliases": [
+        "sulawesi utara",
+        "sulut",
+        "north sulawesi",
+        "bumi nyiur melambai"
+      ],
+      "cities": [
+        {
+          "name": "Manado",
+          "type": "kota",
+          "aliases": [
+            "manado",
+            "mdo"
+          ]
+        },
+        {
+          "name": "Bitung",
+          "type": "kota",
+          "aliases": [
+            "bitung"
+          ]
+        },
+        {
+          "name": "Tomohon",
+          "type": "kota",
+          "aliases": [
+            "tomohon"
+          ]
+        },
+        {
+          "name": "Kotamobagu",
+          "type": "kota",
+          "aliases": [
+            "kotamobagu"
+          ]
+        },
+        {
+          "name": "Minahasa",
+          "type": "kabupaten",
+          "aliases": [
+            "minahasa",
+            "tondano"
+          ]
+        },
+        {
+          "name": "Minahasa Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "minahasa utara",
+            "minut",
+            "airmadidi"
+          ]
+        },
+        {
+          "name": "Minahasa Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "minahasa selatan",
+            "amurang"
+          ]
+        },
+        {
+          "name": "Minahasa Tenggara",
+          "type": "kabupaten",
+          "aliases": [
+            "minahasa tenggara",
+            "ratahan"
+          ]
+        },
+        {
+          "name": "Bolaang Mongondow",
+          "type": "kabupaten",
+          "aliases": [
+            "bolaang mongondow",
+            "bolmong",
+            "lolak"
+          ]
+        },
+        {
+          "name": "Kepulauan Sangihe",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan sangihe",
+            "sangihe",
+            "tahuna"
+          ]
+        },
+        {
+          "name": "Kepulauan Talaud",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan talaud",
+            "talaud",
+            "melonguane"
+          ]
+        },
+        {
+          "name": "Kepulauan Sitaro",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan sitaro",
+            "sitaro",
+            "ondong siau"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sumatera Barat",
+      "aliases": [
+        "sumatera barat",
+        "sumbar",
+        "sumatra barat",
+        "west sumatra",
+        "minangkabau",
+        "ranah minang"
+      ],
+      "cities": [
+        {
+          "name": "Padang",
+          "type": "kota",
+          "aliases": [
+            "padang",
+            "kota padang"
+          ]
+        },
+        {
+          "name": "Bukittinggi",
+          "type": "kota",
+          "aliases": [
+            "bukittinggi",
+            "bukit tinggi"
+          ]
+        },
+        {
+          "name": "Payakumbuh",
+          "type": "kota",
+          "aliases": [
+            "payakumbuh"
+          ]
+        },
+        {
+          "name": "Padang Panjang",
+          "type": "kota",
+          "aliases": [
+            "padang panjang"
+          ]
+        },
+        {
+          "name": "Pariaman",
+          "type": "kota",
+          "aliases": [
+            "pariaman"
+          ]
+        },
+        {
+          "name": "Sawahlunto",
+          "type": "kota",
+          "aliases": [
+            "sawahlunto"
+          ]
+        },
+        {
+          "name": "Solok",
+          "type": "kota",
+          "aliases": [
+            "solok",
+            "arosuka"
+          ]
+        },
+        {
+          "name": "Agam",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten agam",
+            "lubuk basung",
+            "agam"
+          ]
+        },
+        {
+          "name": "Pasaman",
+          "type": "kabupaten",
+          "aliases": [
+            "pasaman",
+            "lubuk sikaping"
+          ]
+        },
+        {
+          "name": "Pasaman Barat",
+          "type": "kabupaten",
+          "aliases": [
+            "pasaman barat",
+            "simpang empat pasaman"
+          ]
+        },
+        {
+          "name": "Tanah Datar",
+          "type": "kabupaten",
+          "aliases": [
+            "tanah datar",
+            "batusangkar"
+          ]
+        },
+        {
+          "name": "Lima Puluh Kota",
+          "type": "kabupaten",
+          "aliases": [
+            "lima puluh kota",
+            "limapuluh kota",
+            "sarilamak"
+          ]
+        },
+        {
+          "name": "Sijunjung",
+          "type": "kabupaten",
+          "aliases": [
+            "sijunjung",
+            "muaro sijunjung"
+          ]
+        },
+        {
+          "name": "Dharmasraya",
+          "type": "kabupaten",
+          "aliases": [
+            "dharmasraya",
+            "pulau punjung"
+          ]
+        },
+        {
+          "name": "Pesisir Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "pesisir selatan",
+            "painan"
+          ]
+        },
+        {
+          "name": "Solok Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "solok selatan",
+            "padang aro"
+          ]
+        },
+        {
+          "name": "Kepulauan Mentawai",
+          "type": "kabupaten",
+          "aliases": [
+            "kepulauan mentawai",
+            "mentawai",
+            "tuapejat"
+          ]
+        },
+        {
+          "name": "Padang Pariaman",
+          "type": "kabupaten",
+          "aliases": [
+            "padang pariaman",
+            "parit malintang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sumatera Selatan",
+      "aliases": [
+        "sumatera selatan",
+        "sumsel",
+        "sumatra selatan",
+        "south sumatra",
+        "bumi sriwijaya"
+      ],
+      "cities": [
+        {
+          "name": "Palembang",
+          "type": "kota",
+          "aliases": [
+            "palembang",
+            "plg"
+          ]
+        },
+        {
+          "name": "Prabumulih",
+          "type": "kota",
+          "aliases": [
+            "prabumulih"
+          ]
+        },
+        {
+          "name": "Lubuklinggau",
+          "type": "kota",
+          "aliases": [
+            "lubuklinggau",
+            "lubuk linggau"
+          ]
+        },
+        {
+          "name": "Pagar Alam",
+          "type": "kota",
+          "aliases": [
+            "pagar alam",
+            "pagaralam"
+          ]
+        },
+        {
+          "name": "Banyuasin",
+          "type": "kabupaten",
+          "aliases": [
+            "banyuasin",
+            "pangkalan balai"
+          ]
+        },
+        {
+          "name": "Ogan Ilir",
+          "type": "kabupaten",
+          "aliases": [
+            "ogan ilir",
+            "indralaya",
+            "inderalaya"
+          ]
+        },
+        {
+          "name": "Ogan Komering Ilir",
+          "type": "kabupaten",
+          "aliases": [
+            "ogan komering ilir",
+            "oki",
+            "kayuagung"
+          ]
+        },
+        {
+          "name": "Ogan Komering Ulu",
+          "type": "kabupaten",
+          "aliases": [
+            "ogan komering ulu",
+            "oku",
+            "baturaja"
+          ]
+        },
+        {
+          "name": "OKU Timur",
+          "type": "kabupaten",
+          "aliases": [
+            "oku timur",
+            "martapura sumsel"
+          ]
+        },
+        {
+          "name": "OKU Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "oku selatan",
+            "muaradua"
+          ]
+        },
+        {
+          "name": "Muara Enim",
+          "type": "kabupaten",
+          "aliases": [
+            "muara enim",
+            "tanjung enim"
+          ]
+        },
+        {
+          "name": "Lahat",
+          "type": "kabupaten",
+          "aliases": [
+            "lahat"
+          ]
+        },
+        {
+          "name": "Musi Banyuasin",
+          "type": "kabupaten",
+          "aliases": [
+            "musi banyuasin",
+            "muba",
+            "sekayu"
+          ]
+        },
+        {
+          "name": "Musi Rawas",
+          "type": "kabupaten",
+          "aliases": [
+            "musi rawas",
+            "muara beliti"
+          ]
+        },
+        {
+          "name": "Musi Rawas Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "musi rawas utara",
+            "muratara",
+            "rupit"
+          ]
+        },
+        {
+          "name": "Empat Lawang",
+          "type": "kabupaten",
+          "aliases": [
+            "empat lawang",
+            "tebing tinggi empat lawang"
+          ]
+        },
+        {
+          "name": "Penukal Abab Lematang Ilir",
+          "type": "kabupaten",
+          "aliases": [
+            "penukal abab lematang ilir",
+            "pali",
+            "pendopo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sumatera Utara",
+      "aliases": [
+        "sumatera utara",
+        "sumut",
+        "sumatra utara",
+        "north sumatra"
+      ],
+      "cities": [
+        {
+          "name": "Medan",
+          "type": "kota",
+          "aliases": [
+            "medan",
+            "mdn",
+            "medan johor",
+            "medan baru",
+            "marelan",
+            "belawan"
+          ]
+        },
+        {
+          "name": "Binjai",
+          "type": "kota",
+          "aliases": [
+            "binjai"
+          ]
+        },
+        {
+          "name": "Pematangsiantar",
+          "type": "kota",
+          "aliases": [
+            "pematangsiantar",
+            "pematang siantar",
+            "siantar"
+          ]
+        },
+        {
+          "name": "Tebing Tinggi",
+          "type": "kota",
+          "aliases": [
+            "tebing tinggi sumut",
+            "kota tebing tinggi"
+          ]
+        },
+        {
+          "name": "Tanjungbalai",
+          "type": "kota",
+          "aliases": [
+            "tanjungbalai",
+            "tanjung balai"
+          ]
+        },
+        {
+          "name": "Sibolga",
+          "type": "kota",
+          "aliases": [
+            "sibolga"
+          ]
+        },
+        {
+          "name": "Padangsidimpuan",
+          "type": "kota",
+          "aliases": [
+            "padangsidimpuan",
+            "padang sidimpuan",
+            "psp"
+          ]
+        },
+        {
+          "name": "Gunungsitoli",
+          "type": "kota",
+          "aliases": [
+            "gunungsitoli",
+            "gunung sitoli"
+          ]
+        },
+        {
+          "name": "Deli Serdang",
+          "type": "kabupaten",
+          "aliases": [
+            "deli serdang",
+            "lubuk pakam",
+            "tanjung morawa",
+            "percut sei tuan",
+            "sunggal"
+          ]
+        },
+        {
+          "name": "Serdang Bedagai",
+          "type": "kabupaten",
+          "aliases": [
+            "serdang bedagai",
+            "sergai",
+            "sei rampah"
+          ]
+        },
+        {
+          "name": "Langkat",
+          "type": "kabupaten",
+          "aliases": [
+            "langkat",
+            "stabat"
+          ]
+        },
+        {
+          "name": "Karo",
+          "type": "kabupaten",
+          "aliases": [
+            "karo",
+            "kabanjahe",
+            "berastagi"
+          ]
+        },
+        {
+          "name": "Simalungun",
+          "type": "kabupaten",
+          "aliases": [
+            "simalungun",
+            "raya simalungun",
+            "perdagangan"
+          ]
+        },
+        {
+          "name": "Asahan",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten asahan",
+            "kisaran",
+            "asahan"
+          ]
+        },
+        {
+          "name": "Labuhanbatu",
+          "type": "kabupaten",
+          "aliases": [
+            "labuhanbatu",
+            "labuhan batu",
+            "rantauprapat"
+          ]
+        },
+        {
+          "name": "Toba",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten toba",
+            "balige",
+            "toba"
+          ]
+        },
+        {
+          "name": "Samosir",
+          "type": "kabupaten",
+          "aliases": [
+            "samosir",
+            "pangururan"
+          ]
+        },
+        {
+          "name": "Dairi",
+          "type": "kabupaten",
+          "aliases": [
+            "dairi",
+            "sidikalang"
+          ]
+        },
+        {
+          "name": "Humbang Hasundutan",
+          "type": "kabupaten",
+          "aliases": [
+            "humbang hasundutan",
+            "humbahas",
+            "dolok sanggul"
+          ]
+        },
+        {
+          "name": "Tapanuli Utara",
+          "type": "kabupaten",
+          "aliases": [
+            "tapanuli utara",
+            "taput",
+            "tarutung"
+          ]
+        },
+        {
+          "name": "Tapanuli Tengah",
+          "type": "kabupaten",
+          "aliases": [
+            "tapanuli tengah",
+            "tapteng",
+            "pandan"
+          ]
+        },
+        {
+          "name": "Tapanuli Selatan",
+          "type": "kabupaten",
+          "aliases": [
+            "tapanuli selatan",
+            "tapsel",
+            "sipirok"
+          ]
+        },
+        {
+          "name": "Mandailing Natal",
+          "type": "kabupaten",
+          "aliases": [
+            "mandailing natal",
+            "madina",
+            "panyabungan"
+          ]
+        },
+        {
+          "name": "Nias",
+          "type": "kabupaten",
+          "aliases": [
+            "kabupaten nias",
+            "gido"
+          ]
+        },
+        {
+          "name": "Batubara",
+          "type": "kabupaten",
+          "aliases": [
+            "batubara",
+            "limapuluh batubara"
+          ]
+        },
+        {
+          "name": "Padang Lawas",
+          "type": "kabupaten",
+          "aliases": [
+            "padang lawas",
+            "sibuhuan"
+          ]
+        }
+      ]
+    }
+  ]
+}

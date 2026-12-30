@@ -1,0 +1,24 @@
+# ---- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- Virtualenv --------------------------------------------------------------
+venv/
+.venv/
+env/
+
+# ---- Generated output --------------------------------------------------------
+# Reproducible by re-running discovery. The SQLite DB is the exception below.
+data/exports/
+logs/
+
+# ---- Secrets -----------------------------------------------------------------
+.env
+
+# ---- Editor / OS -------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

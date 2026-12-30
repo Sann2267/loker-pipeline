@@ -1,0 +1,42 @@
+# One main README plus two supporting ones. Any other README stays local.
+README.md
+README.lama.md
+!/README.md
+!/loker-search/README.md
+!/loker-search/src/cleaning/README.md
+
+# Secrets and login sessions
+.env
+.env.*
+!.env.example
+*.cookies.json
+wa-profile/
+
+# Working data: full of real people's contacts, never published
+loker-search/data/
+loker-search/eval/
+loker-search/docs/PROMPT_DATA_CLEANER.md
+loker-search/recon/samples/
+loker-search/recon/results.json
+loker-account-search/data/
+portal-autofill/out/
+autopilot/state/
+autopilot/inbox/
+*.mp4
+
+# Python and editors (no trailing "/" so symlinks are ignored too)
+.venv
+.venv-*
+venv
+venv-*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+logs/
+.vscode/
+.idea/
+.DS_Store
+
+# Leftovers from the old setup
+_revert_test.py
+autopilot/install_tasks.ps1

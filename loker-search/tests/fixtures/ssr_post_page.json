@@ -1,0 +1,406 @@
+{
+ "data": {
+  "xig_polaris_media": {
+   "__typename": "XIGPolarisCarouselMedia",
+   "pk": "3979362777722469006",
+   "code": "Dc5iVzejzqO",
+   "if_not_gated_logged_out": {
+    "__typename": "XIGPolarisCarouselMedia",
+    "user": {
+     "pk": "3014247243",
+     "username": "infolokerbandung",
+     "profile_pic_url": "https://scontent.cdninstagram.com/v/t51.2885-19/324398957_910253107085690_1612102866472901982_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40MDcuQzMifQ%3D%3D&_nc_ohc=uStSnRW-T0AQ7kNvwFjTFH5&_nc_oc=Adp0rsSS-M76URhhhRXOM8jdAGtSEeJeVavPsxNMgFqlqetjybR5GnJltyZ2Riif_FU&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7aa8c&oh=00_AQJ1O-j-9UXOzf-mPMTyPIlF6Ky6v4WuzIq1wxfWQ8e-fQ&oe=6AA1BBC8",
+     "seo_canonical_url": null,
+     "polaris_ordered_timeline_connection": {
+      "edges": [
+       {
+        "node": {
+         "__typename": "XIGPolarisCarouselMedia",
+         "pk": "3979362777722469006",
+         "__isXIGPolarisMedia": "XIGPolarisCarouselMedia",
+         "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 05, 2026. Mungkin gambar teks.",
+         "caption": {
+          "text": "🚀 @circolo.id  membuka lowongan CASHIER/GREETER, BARISTA, PASTRY, dan PUBLIC AREA! 🚀 \n\nKami mencari individu yang bersemangat, memiliki keahlian dan berpengalaman di bidang FnB! \n\n- Kirim CV terbarumu ke kafecontoh.id@gmail.com untuk CASHIER/GREETER dan BARISTA\n\n- hrd.kafecontoh@gmail.com untuk PASTRY dan PUBLIC AREA \n\ndengan Subject [NAMA]-[POSISI], \ncontoh: RINI - PASTRY \n\ndan jadilah bagian dari tim kami\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+         },
+         "code": "Dc5iVzejzqO",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/797973099_18493892995103244_949421545281591805_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HZ7BoN2p4WsQ7kNvwF0ACnN&_nc_oc=AdqPTclSLZbF5EkxRBSBLuYJqSvlVnW57deJc4XWHzXTHmJTZbuJ4LW8EiEmtp3BfV0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQL4-tbrXbQjcQuluNQqQ9wRJraTCeWB-ymUCN6JlUfreQ&oe=6AA1B763",
+         "media_type": 8,
+         "product_type": "carousel_container",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "carousel_media_count": 4,
+         "id": "POLARIS_3979362777722469006"
+        }
+       },
+       {
+        "node": {
+         "__typename": "XIGPolarisCarouselMedia",
+         "pk": "3979314789163678467",
+         "__isXIGPolarisMedia": "XIGPolarisCarouselMedia",
+         "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 04, 2026.",
+         "caption": {
+          "text": "🎮 MAIN GAME DAPET CUAN? EMANG BISA?\n\nBISA.\n\nKalau kamu punya:\n🎤 Skill ngobrol\n📹 Pede depan kamera\n🔥 Energi yang nggak habis-habis\n🎮 Suka dunia gaming\n\n…mungkin kamu cocok jadi LIVESTREAM GAMING HOST!\n\n💼 OPEN RECRUITMENT \n💰 Kerja + entertain + gaming\n🚀 Kesempatan berkembang di dunia livestream\n\nNggak perlu nunggu “siap”.\nMulai dulu, berkembang sambil jalan.\n\n📩 Apply sekarang!\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+         },
+         "code": "Dc5XbepjzsD",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/796376622_18493889446103244_4706894507530771878_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=F-0RhiiuQK0Q7kNvwF7msqd&_nc_oc=AdoI620FxSYj5-g5vHHKWBXFcofwEKX3x3G2UnPVRLOClLgo37La3vQKBjR7tvsKu8Q&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQIO6tXMs9yUBREiONaR61OF0XdueGz6_V2rgtizzWiang&oe=6AA1D13A",
+         "media_type": 8,
+         "product_type": "carousel_container",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "carousel_media_count": 3,
+         "id": "POLARIS_3979314789163678467"
+        }
+       },
+       {
+        "node": {
+         "__typename": "XIGPolarisImageMedia",
+         "pk": "3979290087492887208",
+         "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+         "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 04, 2026. Mungkin gambar babka, turnover, baguette, roti rye, kue chiffon, roti jagung, pai dan teks yang menyatakan 'LOWONGAN KERJA HEAD HEADBAKER BAKER KUALIFIKASI •PENDIDIKAN MINIMAL D3 /S1 DI HOSPITALITY HOSPITALITY/MANAJEMEN /MANAJEMEN ATAU PENGALAMAN MINIMAL 5 TAHUN DIF&B •MAXIMAL BERUMUR 35 TAHUN LEADERSHIP KUAT & PROBLEM SOLVING PAHAM INVENTORY, COSTING, DAN LAPORAN KEUANGAN SEDERHANA KOMUNIKATIF & CUSTOMER- CUSTOMER-ORIENTED ORIENTED BERSEDIA KERJA SHIFT & WEEKEND \" café 0.0 CV, foto paling update dan posisi kirim ke: Email: :bakerycontoh@gmail.com gmail arutobakery WA (no call): +6282140353559'.",
+         "caption": {
+          "text": "📢 WE’RE HIRING! 🍞☕\n\nPunya passion di dunia cafe & bakery? Ini kesempatan kamu buat gabung bareng tim kami!\n\nKami sedang mencari:\n✨ HEAD BAKER\n\nKalau kamu:\n✔️ Suka kerja tim & lingkungan yang dinamis\n✔️ Ramah, cekatan, dan bertanggung jawab\n✔️ Leadership Kuat & Problem Solving\n\nYuk, jadi bagian dari perjalanan kami menyajikan pengalaman terbaik untuk setiap pelanggan 🤍\n\n📩 Kirim CV kamu ke: bakerycontoh@gmail.com\n📍 Lokasi: jln. sultan tirtayasa no. 34, bandung\nWA: 082140353559\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #cafejobs #bakeryjobs"
+         },
+         "code": "Dc5R0BbPyKo",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/795581652_18493883524103244_8054276117185648267_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=bwEkVhiJr5gQ7kNvwE1xjkK&_nc_oc=AdpHxD23VvUD3U_eFxB_M9ZxfC9L8PO0vXggX3KmN7e_DIXKQQn2Yf72rrF0IaSIXYA&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQIFpGJgj5wnEN4a_9sqAVt_4uhYxeswkok6N_yyx1Akww&oe=6AA1D171",
+         "media_type": 1,
+         "product_type": "feed",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "id": "POLARIS_3979290087492887208"
+        }
+       },
+       {
+        "node": {
+         "__typename": "XIGPolarisImageMedia",
+         "pk": "3979271286298551981",
+         "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+         "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 04, 2026. Mungkin grafik poster dan teks yang menyatakan 'WE ARE HIRAA OPERATOR MESIN DTF REQUIREMENT BERPENGALAMAN MIN 3 BULAN SEBAGAI OPERATOR MESIN DTF PENDIDIKAN o MINIMAL SMA/SMK AREA PENEMPATAN: RANCAMANYAR CIBADUYUT BANDUNG) SEND YOUR PORTFOLIO το @GMAIL.COM'.",
+         "caption": {
+          "text": "Nama Perusahaan/Usaha : @printworksdtf\nJenis Usaha : Printing\nAlamat : rancamanyar indah\nPosisi Yang dibutuhkan : operator mesin DTF\n\nAlamat Email: percetakancontoh@gmail.com\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerrancamanyar #lokercibaduyut #carikerjabandung"
+         },
+         "code": "Dc5NibcvKat",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/796568921_18493879195103244_2971662082582260383_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uEv_af4y42YQ7kNvwFxTlXf&_nc_oc=Adpjyfr_xenhaBhha5s9TfeSQUHNIwDdmHqRQA2LlgFZw9DDMN4N8PhmOmro-kdBMKw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQKfRb4tGaqobFjmwASWAwq__6taP9EFnGGlJFU2ty_X1A&oe=6AA1C13E",
+         "media_type": 1,
+         "product_type": "feed",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "id": "POLARIS_3979271286298551981"
+        }
+       },
+       {
+        "node": {
+         "__typename": "XIGPolarisImageMedia",
+         "pk": "3979233650095896599",
+         "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+         "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 04, 2026. Mungkin grafik teks yang menyatakan 'WA WRLD.STUDIOS WE'RE HIRING HOST LIVE PRIA PRIA&WANITA & WANITA BERPENGALAMAN MENJADI HOST LIVEBERJUALANDI LIVE BERJUALANDI TIKTOKSHOP/SHOPEE CERIA, CERIA,AKTIF AKTIF AKTIFDAN DAN MAMPU MEMBAWAKAN MPUMEMBAWAKANSUASAN SUASANA LIVE YANG MENARIK ONOFF KIRIM CV & PORTOFOLIONYA: Wrldstudioss Studiocontoh@gmail.com Subject: Subject:HOSTLIVE HOST LIVE'.",
+         "caption": {
+          "text": "Nama Perusahaan/Usaha : Wrld.studios @wrldstudios_\nJenis Usaha : fashion\nAlamat : rancamanyar indah\nPosisi Yang dibutuhkan : HOST LIVE\n\nAlamat Email: studiocontoh@gmail.com\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+         },
+         "code": "Dc5E-wAPzgX",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/797250200_18493870126103244_6489483083218493421_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Fmsv50OpWmwQ7kNvwHAERsl&_nc_oc=AdpTHC9wJ3QKyOnStLQkeQ3RbOsIWnwq_EcXhf5D0wm5WMH8zaEvqBjJlw9gJD-tuEM&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQKhCbafn_ihNaX4mN7EtVYPYspCfUf2Dw36I1yngjKXPw&oe=6AA1D18E",
+         "media_type": 1,
+         "product_type": "feed",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "id": "POLARIS_3979233650095896599"
+        }
+       },
+       {
+        "node": {
+         "__typename": "XIGPolarisImageMedia",
+         "pk": "3979127412151517469",
+         "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+         "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 04, 2026. Mungkin gambar ‎poster dan ‎teks yang menyatakan '‎@topindokarir Lowongan Kerja JAWA BARAT Account Executive (AE)/ Sales Lapangan WIFI: نن MoraRepublic AREA: Bandung, Garut, Tasikmalaya, Sumedang, Kuningan, Cirebon, Ciamis, Banjar, Subang, Purwakarta 1. Pria/Wanita 2. Berpengalaman Sales diutamakan 3. SMA/SMK sederajat 4. Memiki kendaraan pribadi (motor) Link Pendaftaran AE: bit.ly/myrepkarir BENEFIT: Gapok, Insentif, Bonus, Fee Training dan Tunjangan 0888-6648-958 Mora Mar 100% 100%FREE FREE‎'‎‎.",
+         "caption": {
+          "text": "Mora Republic Open Recruitment\n\nPosisi :\n1. Marketing Executive\n\nArea Kerja : Bandung, Sumedang, Garut, Tasikmalaya, Cirebon, Purwakarta.\n\nSyarat :\n1. Pria/Wanita \n2. Pendidikan minimal SMA/SMK/Paket C\n3. Memiliki kendaraan pribadi\n4. Siap kerja lapangan\n5. Tekun, disiplin, pekerja keras\n6. Siap kerja target\n7. Fresh graduate dipersilahkan melamar\n\nLINK Pendaftaran link tertera pada gambar\nWhatsapp : 0888-6648-958 (Bu Nida vendor TOPINDO)\nSubjek WhatsApp: AE-MORA\n\nBenefit :\n1. Fee Training\n2. Gapok\n3. Insentif dan Bonus Bulanan\n4. BPJS\n\nAyo bergabung segera bersama My Republic\nIG : @topindokarir | www.triorion.co.id\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+         },
+         "code": "Dc4s0yNT4Ed",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/796328554_18493841026103244_4442575952378002773_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=i3dgoBb7COgQ7kNvwHmpoLw&_nc_oc=AdqwjotZKi-6PpGx0vzzY0-eKWfxpszKUWbtmEcOhTKmqXItEtA2LoOkWlGH_W2M9m0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQLmigDwW5itt0XVKp5DVfdhDKkUc_qQltHfTrvfRTGv3A&oe=6AA1E753",
+         "media_type": 1,
+         "product_type": "feed",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "id": "POLARIS_3979127412151517469"
+        }
+       },
+       {
+        "node": {
+         "__typename": "XIGPolarisVideoMedia",
+         "pk": "3978723301504320881",
+         "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+         "accessibility_caption": "Video by Info Loker Bandung #ILB 💙 on September 04, 2026. Mungkin grafik spanduk, poster, majalah dan teks.",
+         "caption": {
+          "text": "🚨 WE’RE HIRING! — CUSTOMER SERVICE\n\nALFURI SISTEM SOLUSI sedang membuka kesempatan untuk kamu yang komunikatif, ramah, dan siap berkembang bersama tim kami! 🚀\n\n👤 Posisi: Customer Service\n✅ Laki-laki / Perempuan\n📍 Penempatan: Bandung (WFO)\n🎓 Minimal SMA/SMK sederajat\n💻 Mampu mengoperasikan komputer\n💬 Komunikatif, ramah, teliti & bertanggung jawab\n🔄 Bersedia bekerja dengan sistem shifting\n\n⏰ Jadwal Shift:\n• 08.00 – 17.00\n• 12.00 – 21.00\n• 16.00 – 01.00\n• 23.00 – 07.00\n\n💼 Benefit:\n✨ Gaji pokok kompetitif\n✨ Tunjangan shift\n✨ Bonus & insentif\n✨ BPJS Kesehatan & Ketenagakerjaan\n✨ Kesempatan pengembangan diri\n\n📲 Kirim CV & lamaran sekarang:\nWhatsApp: 0811 4591 0126\n📧 digitalcontoh@gmail.com\n\n📅 Deadline: 5 September 2026\n\nJangan lewatkan kesempatan untuk menjadi bagian dari TEAM ALFURI! 🔥\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+         },
+         "code": "Dc3Q8M1vAVx",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.71878-15/793351905_2550341542147940_3656193304668882039_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ibw4i_lI4PcQ7kNvwFCFTDs&_nc_oc=AdqSj8B2FFVuWPwvhWMHofeKv93P504T9wZ8ex2EH_5-U6K17RN36ui0sphzyReozY4&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQJJZSxyRdeUrIQ7Nba4lel_5cRITxf6bKD20n2gqsp3lA&oe=6AA1BA3F",
+         "media_type": 2,
+         "product_type": "clips",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "id": "POLARIS_3978723301504320881"
+        }
+       },
+       {
+        "node": {
+         "__typename": "XIGPolarisImageMedia",
+         "pk": "3978638254072018513",
+         "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+         "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 04, 2026. Mungkin gambar teks yang menyatakan 'COLIBRI CAFE IS HIRING JOIN OUR TEAM TODAY POSISI YANG TERSEDIA: COOK (COK) COOK HELPER （CHP) CLEANING SERVICE (CSV) SYARAT & KUALIFIKASI: MINIMAL TAHUN PENGALAMAN KERJA DI POSISI YANG EKUIVALEN (CK CK HELPER) MEMILIKI SKILL KOMUNIKASI DAN KERJA SAMA DENGAN ΤιΜ YANG BAIK KIRIMKAN LAMARAN DAN CV LENGKAP ANDA KE +62 821-0174-6340 (WA) CV DALAM CHAT, SILAHKAN LANGSUNG MENGIRIMKAN LENGKAP DAN KODE POSISI YANG DITUJU DIWA DI WA (KODE COK CHP CSV) KE NOMOR DI ATAS. HANYA CV LENGKAP YANG AKAN KAMI SELEKSI, DAN YANG LOLOS SELEKSI CV AKAN KAMI HUBUNGI CHAT WA UNTUK JADWAL INTERVIEW.'.",
+         "caption": {
+          "text": "WE ARE HIRING !\n\nColibri Cafe & Bakery saat ini sedang membuka lowongan kerja sebagai \n\n-COOK (COK)\n-COOK HELPER (CHP)\n-CLEANING SERVICE ( CSV )\n\nLihat details pada poster \n\nKirimkan Lamaran dan CV Lengkap anda ke: \nwa.me/6282101746340\n\n-Dalam Chat, Silahkan langsung mengirimkan CV lengkap dan Kode Posisi yang dituju di WA.\n\n-Hanya CV Lengkap yang akan kami seleksi dan yang lolos seleksi CV akan akami hubungi via chat WA untuk jadwal Interview\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n.\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infolokerjawabarat #carikerjabandung"
+         },
+         "code": "Dc29mmPvjZR",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/791820569_18493696798103244_1734438833021119250_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RHfTBa1U5dUQ7kNvwHAaLES&_nc_oc=Adoufo6rDh-8GC6L3gAgsXCA6N1h1_8FP9c9Impwl9hyEgAlE8GVI3KUsvIF8jNkSV8&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQKJsdu_0b7R6hYQKCpfC3ZCk78Tk8CsAUf4gmtyAQwU6g&oe=6AA1CEAA",
+         "media_type": 1,
+         "product_type": "feed",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "id": "POLARIS_3978638254072018513"
+        }
+       },
+       {
+        "node": {
+         "__typename": "XIGPolarisCarouselMedia",
+         "pk": "3978576688371925068",
+         "__isXIGPolarisMedia": "XIGPolarisCarouselMedia",
+         "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 03, 2026.",
+         "caption": {
+          "text": "CV yang rapi bukan sekadar enak dilihat, tapi juga bikin kesan pertama lebih profesional.\nRekruter hanya butuh beberapa detik untuk menilai sebuah\nCV. \nJadi, pastikan CV kamu tampil bersih, mudah dibaca, dan mampu menunjukkan value yang kamu miliki.\n\nDi Crea, kami membantu kamu membuat CV yang:\n- Desain modern & profesional\n- Disesuaikan dengan posisi yang dilamar\n- Siap meningkatkan first impression\n\nSaatnya upgrade CV kamu dan tampil lebih percaya diri di\nsetiap lamaran.\nOrder sekarang! @creaworks.id\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+         },
+         "code": "Dc2vmsuDwBM",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/796409257_18493680970103244_7433833846662213135_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=agCQmp2TRzUQ7kNvwExiQGO&_nc_oc=Adp-WVDk3CVuL9ydrO2jwadQy0OYc9DTNoQsVQzfM5uXi7QVKiHCVFp6ynrzEUWymgA&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQLMTNSoufPG3Ndh45POA_6bUU7p9D6HxDIXVIBfzR_4vQ&oe=6AA1D2ED",
+         "media_type": 8,
+         "product_type": "carousel_container",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "carousel_media_count": 2,
+         "id": "POLARIS_3978576688371925068"
+        }
+       },
+       {
+        "node": {
+         "__typename": "XIGPolarisVideoMedia",
+         "pk": "3978487496274054259",
+         "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+         "accessibility_caption": "Video by Info Loker Bandung #ILB 💙 on September 03, 2026. Mungkin kartun burung hantu, lentera, luar ruangan dan teks yang menyatakan '20 20DUCKS DUCKS'.",
+         "caption": {
+          "text": "Ada yg bisa ? 😁"
+         },
+         "code": "Dc2bUyGv4xz",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.71878-15/792518712_38091289277186222_5012647553670160452_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fFB-xd7Sp5oQ7kNvwEUWRuH&_nc_oc=AdqtLXfiZOlwEJLmqqrZlkWC4EgxdmcNDRLNyijKbbhWSU1aydL570RuxcSVZg_Ny9I&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQKPbWZV36Z_FhiNaM5J_pMcV_3E8GwisdBsgRU01GFjDQ&oe=6AA1E8BA",
+         "media_type": 2,
+         "product_type": "clips",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "id": "POLARIS_3978487496274054259"
+        }
+       },
+       {
+        "node": {
+         "__typename": "XIGPolarisVideoMedia",
+         "pk": "3978022579368602327",
+         "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+         "accessibility_caption": "Video by Info Loker Bandung #ILB 💙 on September 03, 2026. Mungkin grafik spanduk, poster, majalah dan teks.",
+         "caption": {
+          "text": "🚨 WE’RE HIRING! — CUSTOMER SERVICE\n\nALFURI SISTEM SOLUSI sedang membuka kesempatan untuk kamu yang komunikatif, ramah, dan siap berkembang bersama tim kami! 🚀\n\n👤 Posisi: Customer Service\n✅ Laki-laki / Perempuan\n📍 Penempatan: Bandung (WFO)\n🎓 Minimal SMA/SMK sederajat\n💻 Mampu mengoperasikan komputer\n💬 Komunikatif, ramah, teliti & bertanggung jawab\n🔄 Bersedia bekerja dengan sistem shifting\n\n⏰ Jadwal Shift:\n• 08.00 – 17.00\n• 12.00 – 21.00\n• 16.00 – 01.00\n• 23.00 – 07.00\n\n💼 Benefit:\n✨ Gaji pokok kompetitif\n✨ Tunjangan shift\n✨ Bonus & insentif\n✨ BPJS Kesehatan & Ketenagakerjaan\n✨ Kesempatan pengembangan diri\n\n📲 Kirim CV & lamaran sekarang:\nWhatsApp: 0811 4591 0126\n📧 digitalcontoh@gmail.com\n\n📅 Deadline: 5 September 2026\n\nJangan lewatkan kesempatan untuk menjadi bagian dari TEAM ALFURI! 🔥\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+         },
+         "code": "Dc0xnWfv6rX",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.71878-15/792911867_2265010374334232_3659642968873986127_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=OAuryFt9YYwQ7kNvwGaoAbj&_nc_oc=Adrb5vJKV7DWuTfUhO2pjh3hI5kVCtYO4udNPoQccUEnPvOxLfMuMmVFpVI2xtB1NUo&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQIZIazX1XAhpsC0hbUvF5vNyJ57Z1Pnfll-pdOl8OWfqg&oe=6AA1C579",
+         "media_type": 2,
+         "product_type": "clips",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "id": "POLARIS_3978022579368602327"
+        }
+       },
+       {
+        "node": {
+         "__typename": "XIGPolarisImageMedia",
+         "pk": "3977956747258901684",
+         "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+         "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 03, 2026. Mungkin gambar majalah, poster dan teks.",
+         "caption": {
+          "text": "Lowongan Kerja @maryame.ofc \n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+         },
+         "code": "Dc0ipXkPDS0",
+         "seo_canonical_url": null,
+         "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/791705610_18493510849103244_1717994540390649533_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Pje7yAYQPQ0Q7kNvwHqXcYi&_nc_oc=AdoOwKuBqfZYZiQlYl5usFbUs1Tu8XKPfuloOmHi4ZMKzeV7879dmTQtgh0Y9a_7C4c&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQLJex5Yv7XE0wSF7DTx9uyDB3MZccAUwOHqzEjwWuDwOg&oe=6AA1E6BB",
+         "media_type": 1,
+         "product_type": "feed",
+         "user": {
+          "pk": "3014247243",
+          "username": "infolokerbandung",
+          "id": "17841403097306780"
+         },
+         "id": "POLARIS_3977956747258901684"
+        }
+       }
+      ]
+     },
+     "id": "17841403097306780",
+     "is_unpublished": false,
+     "full_name": "Info Loker Bandung #ILB 💙",
+     "is_verified": true,
+     "is_private": false,
+     "__typename": "User",
+     "profile_image_uri": "https://scontent.cdninstagram.com/v/t51.2885-19/324398957_910253107085690_1612102866472901982_n.jpg?stp=cp0_dst-jpg_s34x34_tt6&_nc_cat=1&ccb=7-5&_nc_sid=bf7eb4&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40MDcuQzMifQ%3D%3D&_nc_ohc=uStSnRW-T0AQ7kNvwFjTFH5&_nc_oc=Adp0rsSS-M76URhhhRXOM8jdAGtSEeJeVavPsxNMgFqlqetjybR5GnJltyZ2Riif_FU&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7aa8c&oh=00_AQIrLkJgpfebnb4FmmopZ0BIJWzVBoxS1hypqLVDukWyyg&oe=6AA1BBC8"
+    },
+    "__isXIGPolarisMedia": "XIGPolarisCarouselMedia",
+    "pk": "3979362777722469006",
+    "code": "Dc5iVzejzqO",
+    "taken_at": 1788597001,
+    "media_type": 8,
+    "product_type": "carousel_container",
+    "location": null,
+    "seo_canonical_url": null,
+    "like_count": 150,
+    "like_and_view_counts_disabled": false,
+    "comment_count": 2,
+    "commenting_disabled_for_viewer": null,
+    "caption": {
+     "pk": "18362802154245787",
+     "has_translation": null,
+     "text": "🚀 @circolo.id  membuka lowongan CASHIER/GREETER, BARISTA, PASTRY, dan PUBLIC AREA! 🚀 \n\nKami mencari individu yang bersemangat, memiliki keahlian dan berpengalaman di bidang FnB! \n\n- Kirim CV terbarumu",
+     "created_at": 1788597003
+    },
+    "caption_is_edited": false,
+    "carousel_media": [
+     {
+      "__typename": "XIGPolarisImageMedia",
+      "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 05, 2026. Mungkin sketsa poster, majalah dan teks yang menyatakan 'CIRCOLO We'rehiring We're hiring CASHIER CASHIER/GREETER GREETER Placement: Placement:Bandur Bandung Qualifications •Wanita, maximal umur 30 tahun ·Pendidikanminima Pendidikan minimal SMA/ SMK sederajat Memiliki pengalaman minimum tahun Diutamakan yang memiliki pengalaman bidang F&B Paham penggunaan dasar POS, EDC, dan Smartphone dalam melakukan ransaksi Berpenampilar menarik ramah dan murah senyum Mampu bekerja dalam lingkungan yang cepat dan dinamis dan bekerja sama dengan tim •Jujur, teliti, disiplin dan kritis bekerja shift, weekend dan Libur Nasional •Mampu berbahasa inggris Sehat secara fisik dan jasmani Kirim CV: afecontoh.id@gmail.com Il.com'.",
+      "code": "Dc5axdpj81Z",
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/797973099_18493892995103244_949421545281591805_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HZ7BoN2p4WsQ7kNvwF0ACnN&_nc_oc=AdqPTclSLZbF5EkxRBSBLuYJqSvlVnW57deJc4XWHzXTHmJTZbuJ4LW8EiEmtp3BfV0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQL4-tbrXbQjcQuluNQqQ9wRJraTCeWB-ymUCN6JlUfreQ&oe=6AA1B763",
+      "original_height": 1440,
+      "original_width": 1080,
+      "image_versions2": {
+       "candidates": [
+        {
+         "url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/797973099_18493892995103244_949421545281591805_n.webp?_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3OTMyOTQ5NDA1Nzk5NTYwOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=HZ7BoN2p4WsQ7kNvwF0ACnN&_nc_oc=AdqPTclSLZbF5EkxRBSBLuYJqSvlVnW57deJc4XWHzXTHmJTZbuJ4LW8EiEmtp3BfV0&_nc_zt=23&_nc_ht=instagram.fcgk15-1.fna&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQLwiTjJYSdvnF-StD6FH0SiJYqyMAtw1sUe5-3oCYfn1A&oe=6AA1B763"
+        },
+        {
+         "url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/797973099_18493892995103244_949421545281591805_n.webp?stp=dst-webp_p720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3OTMyOTQ5NDA1Nzk5NTYwOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=HZ7BoN2p4WsQ7kNvwF0ACnN&_nc_oc=AdqPTclSLZbF5EkxRBSBLuYJqSvlVnW57deJc4XWHzXTHmJTZbuJ4LW8EiEmtp3BfV0&_nc_zt=23&_nc_ht=instagram.fcgk15-1.fna&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQLUij5uXsT_AvHHCk8aNWYr88oCIWkwd6f3MG_60Rxl2w&oe=6AA1B763"
+        },
+        {
+         "url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/797973099_18493892995103244_949421545281591805_n.webp?stp=dst-webp_p640x640_sh2.08&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3OTMyOTQ5NDA1Nzk5NTYwOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=HZ7BoN2p4WsQ7kNvwF0ACnN&_nc_oc=AdqPTclSLZbF5EkxRBSBLuYJqSvlVnW57deJc4XWHzXTHmJTZbuJ4LW8EiEmtp3BfV0&_nc_zt=23&_nc_ht=instagram.fcgk15-1.fna&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQLRgIbilbfYeqAN9J_SsjZcN0TLeF3thHt-cmyUtMnG2w&oe=6AA1B763"
+        }
+       ],
+       "additional_candidates": null
+      },
+      "id": "POLARIS_3979329494057995609",
+      "pk": "3979329494057995609",
+      "media_type": 1,
+      "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+      "taken_at": 1788597001,
+      "like_count": 0,
+      "user": {
+       "username": "infolokerbandung",
+       "id": "17841403097306780"
+      }
+     },
+     {
+      "__typename": "XIGPolarisImageMedia",
+      "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 05, 2026. Mungkin sketsa poster dan teks.",
+      "code": "Dc5axdpD3Qx",
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/797452284_18493892938103244_6429622276747128188_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VJ__9FrHkqAQ7kNvwFHKare&_nc_oc=AdpVO5a9thLQhmlRMT94EOElIf99InCXkguBPds-T6bf2_-7dpkOrFeBt5KaQIJbcBk&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQK__qVp9apMPoQmVf-45HHfLLcR1HmrtwWMCZUxDrYEKQ&oe=6AA1B54B",
+      "original_height": 1441,
+      "original_width": 1080,
+      "image_versions2": {
+       "candidates": [
+        {
+         "url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/797452284_18493892938103244_6429622276747128188_n.webp?_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3OTMyOTQ5NDA0OTU4NDE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=VJ__9FrHkqAQ7kNvwFHKare&_nc_oc=AdpVO5a9thLQhmlRMT94EOElIf99InCXkguBPds-T6bf2_-7dpkOrFeBt5KaQIJbcBk&_nc_zt=23&_nc_ht=instagram.fcgk15-1.fna&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQKsj1xV_6j6iksjUPOMNsHC-yMXb0-raKMMVfm1XY-g_A&oe=6AA1B54B"
+        },
+        {
+         "url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/797452284_18493892938103244_6429622276747128188_n.webp?stp=dst-webp_p720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3OTMyOTQ5NDA0OTU4NDE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=VJ__9FrHkqAQ7kNvwFHKare&_nc_oc=AdpVO5a9thLQhmlRMT94EOElIf99InCXkguBPds-T6bf2_-7dpkOrFeBt5KaQIJbcBk&_nc_zt=23&_nc_ht=instagram.fcgk15-1.fna&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQICAn6oq8TGvnkCJ4XDJoTGd54XF7lOH9PzKgq3dnYhLw&oe=6AA1B54B"
+        },
+        {
+         "url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/797452284_18493892938103244_6429622276747128188_n.webp?stp=dst-webp_p640x640_sh2.08&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3OTMyOTQ5NDA0OTU4NDE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=VJ__9FrHkqAQ7kNvwFHKare&_nc_oc=AdpVO5a9thLQhmlRMT94EOElIf99InCXkguBPds-T6bf2_-7dpkOrFeBt5KaQIJbcBk&_nc_zt=23&_nc_ht=instagram.fcgk15-1.fna&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQIl7IbL9JelSx0LItwcc4214z8yHBeTIzJccLqFNb8BbA&oe=6AA1B54B"
+        }
+       ],
+       "additional_candidates": null
+      },
+      "id": "POLARIS_3979329494049584177",
+      "pk": "3979329494049584177",
+      "media_type": 1,
+      "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+      "taken_at": 1788597001,
+      "like_count": 0,
+      "user": {
+       "username": "infolokerbandung",
+       "id": "17841403097306780"
+      }
+     }
+    ],
+    "original_height": 1440,
+    "original_width": 1080,
+    "id": "POLARIS_3979362777722469006",
+    "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 05, 2026. Mungkin gambar teks.",
+    "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/797973099_18493892995103244_949421545281591805_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HZ7BoN2p4WsQ7kNvwF0ACnN&_nc_oc=AdqPTclSLZbF5EkxRBSBLuYJqSvlVnW57deJc4XWHzXTHmJTZbuJ4LW8EiEmtp3BfV0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQL4-tbrXbQjcQuluNQqQ9wRJraTCeWB-ymUCN6JlUfreQ&oe=6AA1B763",
+    "image_versions2": {
+     "candidates": [
+      {
+       "url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/797973099_18493892995103244_949421545281591805_n.webp?_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3OTMyOTQ5NDA1Nzk5NTYwOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=HZ7BoN2p4WsQ7kNvwF0ACnN&_nc_oc=AdqPTclSLZbF5EkxRBSBLuYJqSvlVnW57deJc4XWHzXTHmJTZbuJ4LW8EiEmtp3BfV0&_nc_zt=23&_nc_ht=instagram.fcgk15-1.fna&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQLwiTjJYSdvnF-StD6FH0SiJYqyMAtw1sUe5-3oCYfn1A&oe=6AA1B763"
+      },
+      {
+       "url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/797973099_18493892995103244_949421545281591805_n.webp?stp=dst-webp_p720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3OTMyOTQ5NDA1Nzk5NTYwOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=HZ7BoN2p4WsQ7kNvwF0ACnN&_nc_oc=AdqPTclSLZbF5EkxRBSBLuYJqSvlVnW57deJc4XWHzXTHmJTZbuJ4LW8EiEmtp3BfV0&_nc_zt=23&_nc_ht=instagram.fcgk15-1.fna&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQLUij5uXsT_AvHHCk8aNWYr88oCIWkwd6f3MG_60Rxl2w&oe=6AA1B763"
+      },
+      {
+       "url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/797973099_18493892995103244_949421545281591805_n.webp?stp=dst-webp_p640x640_sh2.08&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3OTMyOTQ5NDA1Nzk5NTYwOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=HZ7BoN2p4WsQ7kNvwF0ACnN&_nc_oc=AdqPTclSLZbF5EkxRBSBLuYJqSvlVnW57deJc4XWHzXTHmJTZbuJ4LW8EiEmtp3BfV0&_nc_zt=23&_nc_ht=instagram.fcgk15-1.fna&_nc_gid=NjumEEBHs2xiRol9BvVAPw&_nc_ss=7aa8c&oh=00_AQLRgIbilbfYeqAN9J_SsjZcN0TLeF3thHt-cmyUtMnG2w&oe=6AA1B763"
+      }
+     ],
+     "additional_candidates": null
+    },
+    "if_is_crawler": null
+   },
+   "gating_ruling": null,
+   "id": "POLARIS_3979362777722469006"
+  }
+ },
+ "extensions": {
+  "is_final": true
+ }
+}

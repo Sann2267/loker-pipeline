@@ -1,0 +1,43 @@
+# Standard logging.config.dictConfig schema, loaded by src/utils/logging.py.
+# `logging.level` in settings.yaml overrides the root level at runtime.
+version: 1
+disable_existing_loggers: false
+
+formatters:
+  console:
+    format: "[%(levelname)s] %(message)s"
+  detailed:
+    format: "%(asctime)s %(levelname)-7s %(name)-28s %(message)s"
+    datefmt: "%Y-%m-%d %H:%M:%S"
+  jsonl:
+    "()": src.utils.logging.JsonLineFormatter
+
+handlers:
+  console:
+    class: logging.StreamHandler
+    level: INFO
+    formatter: console
+    stream: ext://sys.stdout
+  file:
+    class: logging.handlers.RotatingFileHandler
+    level: DEBUG
+    formatter: detailed
+    filename: logs/scraper.log
+    maxBytes: 10485760      # 10 MB
+    backupCount: 5
+    encoding: utf-8
+
+loggers:
+  # Third-party noise floor
+  curl_cffi:
+    level: WARNING
+  urllib3:
+    level: WARNING
+  PIL:
+    level: WARNING
+  onnxruntime:
+    level: ERROR
+
+root:
+  level: DEBUG
+  handlers: [console, file]

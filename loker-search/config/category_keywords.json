@@ -1,0 +1,1082 @@
+{
+  "version": "1.0.0",
+  "_comment": "Synonym dictionary: job-title wording as Indonesian vacancy posts actually write it -> ONE subcategory from categories.json. Matched as whole-word phrases against the normalised job title; the LONGEST matching keyword wins, so put specific multi-word phrases here and keep bare single words only where they are unambiguous. Every key must exist in categories.json - tests assert that. Grow this file from the 'Lainnya' list the cleaner prints at the end of each run.",
+  "min_fuzzy_score": 0.8,
+  "subcategories": {
+    "Staf Administrasi": [
+      "admin",
+      "administrasi",
+      "adminstrasi",
+      "staf admin",
+      "staff admin",
+      "staf administrasi",
+      "staff administrasi",
+      "admin gudang",
+      "admin toko",
+      "admin online shop",
+      "admin olshop",
+      "admin sosmed",
+      "admin operasional",
+      "staf kantor",
+      "staff kantor",
+      "office staff",
+      "back office",
+      "tata usaha",
+      "staf operasional",
+      "staff operasional",
+      "general affair",
+      "staff general affair",
+      "staf general affair",
+      "ga staff"
+    ],
+    "Data Entry": [
+      "data entry",
+      "entri data",
+      "input data",
+      "operator komputer"
+    ],
+    "Resepsionis": [
+      "resepsionis",
+      "receptionist kantor",
+      "front office kantor"
+    ],
+    "Sekretaris": [
+      "sekretaris",
+      "secretary"
+    ],
+    "Personal Assistant": [
+      "personal assistant",
+      "asisten pribadi",
+      "asisten direktur"
+    ],
+    "Office Manager": [
+      "office manager",
+      "kepala kantor",
+      "manajer kantor"
+    ],
+    "Arsiparis": [
+      "arsiparis",
+      "petugas arsip"
+    ],
+    "Operator Alat Berat": [
+      "operator alat berat",
+      "operator excavator",
+      "operator forklift",
+      "driver forklift"
+    ],
+    "HSE Engineer": [
+      "hse",
+      "hse officer",
+      "hse engineer",
+      "health safety environment"
+    ],
+    "Geologist": [
+      "geologist",
+      "geolog",
+      "ahli geologi"
+    ],
+    "Mining Engineer": [
+      "mining engineer",
+      "teknik pertambangan",
+      "insinyur tambang"
+    ],
+    "Surveyor Tambang": [
+      "surveyor tambang"
+    ],
+    "Legal Officer": [
+      "legal",
+      "legal officer",
+      "staf legal",
+      "staff legal",
+      "legal staff"
+    ],
+    "Notaris": [
+      "notaris",
+      "staf notaris"
+    ],
+    "Pengacara": [
+      "pengacara",
+      "advokat",
+      "lawyer"
+    ],
+    "Paralegal": [
+      "paralegal"
+    ],
+    "Compliance Specialist": [
+      "compliance specialist",
+      "legal compliance"
+    ],
+    "Satpam Security Guard": [
+      "satpam",
+      "security",
+      "sekuriti",
+      "security guard",
+      "petugas keamanan",
+      "penjaga malam",
+      "penjaga keamanan",
+      "scurity",
+      "penjaga kost",
+      "jaga malam"
+    ],
+    "CCTV Operator": [
+      "cctv",
+      "operator cctv",
+      "monitoring cctv"
+    ],
+    "Bodyguard": [
+      "bodyguard",
+      "pengawal pribadi"
+    ],
+    "Fire Safety Officer": [
+      "fire safety",
+      "petugas damkar",
+      "fireman"
+    ],
+    "ABK Pelaut": [
+      "abk",
+      "anak buah kapal",
+      "pelaut"
+    ],
+    "Nahkoda Kapal": [
+      "nahkoda",
+      "nakhoda",
+      "kapten kapal"
+    ],
+    "Teknisi Kapal": [
+      "teknisi kapal",
+      "masinis kapal"
+    ],
+    "Ahli Perikanan": [
+      "ahli perikanan",
+      "budidaya ikan",
+      "teknisi tambak"
+    ],
+    "Pengolah Hasil Laut": [
+      "pengolah hasil laut",
+      "processing ikan"
+    ],
+    "Perawat": [
+      "perawat",
+      "nurse",
+      "suster",
+      "care giver",
+      "caregiver",
+      "perawat gigi"
+    ],
+    "Bidan": [
+      "bidan",
+      "midwife"
+    ],
+    "Apoteker": [
+      "apoteker",
+      "asisten apoteker",
+      "tenaga teknis kefarmasian",
+      "ttk",
+      "farmasi",
+      "staf apotek",
+      "penjaga apotek"
+    ],
+    "Dokter Umum": [
+      "dokter umum",
+      "dokter jaga",
+      "dokter"
+    ],
+    "Dokter Spesialis": [
+      "dokter spesialis",
+      "dokter gigi",
+      "spesialis anak"
+    ],
+    "Analis Kesehatan": [
+      "analis kesehatan",
+      "analis laboratorium",
+      "atlm",
+      "petugas laboratorium"
+    ],
+    "Radiografer": [
+      "radiografer",
+      "radiographer",
+      "radiologi"
+    ],
+    "Fisioterapis": [
+      "fisioterapis",
+      "fisioterapi",
+      "physiotherapist"
+    ],
+    "Ahli Gizi": [
+      "ahli gizi",
+      "nutrisionis",
+      "nutritionist"
+    ],
+    "Tenaga Administrasi RS": [
+      "staf pendaftaran",
+      "admisi rumah sakit",
+      "administrasi rumah sakit",
+      "rekam medis",
+      "pendaftaran pasien",
+      "staf rekam medis"
+    ],
+    "Akuntan": [
+      "akuntan",
+      "accounting",
+      "akunting",
+      "staf accounting",
+      "staff accounting",
+      "pembukuan"
+    ],
+    "Finance Analyst": [
+      "finance",
+      "keuangan",
+      "staf keuangan",
+      "staff keuangan",
+      "finance staff"
+    ],
+    "Auditor": [
+      "auditor",
+      "internal audit",
+      "staf audit"
+    ],
+    "Staf Pajak": [
+      "staf pajak",
+      "tax",
+      "konsultan pajak",
+      "tax officer"
+    ],
+    "Teller Bank": [
+      "teller",
+      "teller bank",
+      "customer service bank"
+    ],
+    "Credit Analyst": [
+      "credit analyst",
+      "analis kredit",
+      "credit marketing",
+      "account officer"
+    ],
+    "Treasury": [
+      "treasury",
+      "kasir bank"
+    ],
+    "Risk Management": [
+      "risk management",
+      "manajemen risiko"
+    ],
+    "Arsitek": [
+      "arsitek",
+      "architect",
+      "drafter arsitektur"
+    ],
+    "Insinyur Sipil": [
+      "insinyur sipil",
+      "teknik sipil",
+      "civil engineer",
+      "site engineer"
+    ],
+    "Mandor Bangunan": [
+      "mandor",
+      "kepala tukang",
+      "tukang bangunan",
+      "pekerja bangunan"
+    ],
+    "Estimator": [
+      "estimator",
+      "quantity surveyor"
+    ],
+    "Interior Designer": [
+      "interior designer",
+      "desain interior",
+      "desainer interior"
+    ],
+    "Site Manager": [
+      "site manager",
+      "pelaksana lapangan",
+      "manajer proyek",
+      "project manager"
+    ],
+    "Tenaga Ukur Surveyor": [
+      "surveyor",
+      "juru ukur",
+      "survey officer",
+      "verification officer",
+      "surveyor lapangan"
+    ],
+    "MEP Engineer": [
+      "mep",
+      "mep engineer",
+      "teknisi listrik gedung"
+    ],
+    "Magang Internship": [
+      "magang",
+      "internship",
+      "intern",
+      "pkl",
+      "apprentice",
+      "apprenticeship",
+      "trainee"
+    ],
+    "Part-Time": [
+      "part time",
+      "part-time",
+      "paruh waktu",
+      "pekerja harian",
+      "daily worker"
+    ],
+    "Freelance Umum": [
+      "freelance",
+      "freelancer",
+      "pekerja lepas"
+    ],
+    "Pekerjaan Rumahan": [
+      "pekerjaan rumahan",
+      "kerja dari rumah",
+      "work from home",
+      "asisten rumah tangga",
+      "pengasuh anak",
+      "babysitter",
+      "art",
+      "asisten rumah tangga art",
+      "baby sitter",
+      "pengasuh",
+      "pengasuh bayi",
+      "prt"
+    ],
+    "Volunteer": [
+      "volunteer",
+      "relawan"
+    ],
+    "Operator Produksi": [
+      "operator produksi",
+      "operator mesin",
+      "staf produksi",
+      "staff produksi",
+      "tim produksi",
+      "team produksi",
+      "produksi",
+      "helper produksi",
+      "buruh pabrik",
+      "operator jahit",
+      "penjahit",
+      "packing",
+      "staf packing",
+      "tenaga packing",
+      "operator",
+      "crew produksi",
+      "kru produksi",
+      "operator linting",
+      "operator gunting"
+    ],
+    "Quality Control": [
+      "quality control",
+      "qc",
+      "quality assurance",
+      "qa produksi",
+      "pengawas mutu"
+    ],
+    "Supervisor Produksi": [
+      "supervisor produksi",
+      "spv produksi",
+      "kepala produksi"
+    ],
+    "Foreman": [
+      "foreman",
+      "kepala regu",
+      "leader produksi",
+      "pengawas lapangan",
+      "pengawas produksi",
+      "mandor",
+      "supervisor lapangan",
+      "kepala lapangan"
+    ],
+    "Teknisi Mesin": [
+      "teknisi",
+      "teknisi mesin",
+      "mekanik",
+      "montir",
+      "maintenance",
+      "teknisi ac",
+      "teknisi elektronik",
+      "service hp",
+      "teknisi listrik",
+      "teknisiac",
+      "welder",
+      "tukang las",
+      "teknisi mesin pendingin"
+    ],
+    "Logistik Gudang": [
+      "logistik",
+      "staf logistik",
+      "staff logistik",
+      "helper gudang"
+    ],
+    "Safety Officer K3": [
+      "safety officer",
+      "ahli k3",
+      "k3",
+      "petugas k3"
+    ],
+    "Drafter/Perancang": [
+      "drafter",
+      "juru gambar",
+      "cad drafter"
+    ],
+    "Fotografer": [
+      "fotografer",
+      "photographer",
+      "foto produk"
+    ],
+    "Videografer": [
+      "videografer",
+      "videographer",
+      "juru kamera",
+      "cameraman"
+    ],
+    "Editor": [
+      "editor",
+      "video editor",
+      "editor video",
+      "penyunting"
+    ],
+    "Animator": [
+      "animator",
+      "motion graphic"
+    ],
+    "Jurnalis": [
+      "jurnalis",
+      "wartawan",
+      "reporter",
+      "journalist"
+    ],
+    "Penyiar Radio TV": [
+      "penyiar",
+      "announcer",
+      "broadcaster"
+    ],
+    "Produser Konten": [
+      "produser konten",
+      "content producer",
+      "host live",
+      "live streamer",
+      "host live streaming"
+    ],
+    "Voice Over Artist": [
+      "voice over",
+      "dubber",
+      "pengisi suara"
+    ],
+    "Customer Service": [
+      "customer service",
+      "cs",
+      "cs online",
+      "customer care",
+      "pelayanan pelanggan",
+      "admin chat",
+      "cs olshop"
+    ],
+    "Call Center Agent": [
+      "call center",
+      "telemarketing",
+      "telesales",
+      "agen call center",
+      "operator telepon"
+    ],
+    "Technical Support": [
+      "technical support",
+      "support teknis",
+      "helpdesk",
+      "help desk"
+    ],
+    "Community Manager": [
+      "community manager",
+      "manajer komunitas"
+    ],
+    "Complaint Handler": [
+      "complaint handler",
+      "penanganan keluhan"
+    ],
+    "CRM Specialist": [
+      "crm",
+      "crm specialist"
+    ],
+    "Digital Marketing": [
+      "digital marketing",
+      "marketing online",
+      "online marketing",
+      "performance marketing",
+      "marketing",
+      "pemasaran",
+      "staf marketing",
+      "staff marketing",
+      "marketing perumahan",
+      "marketing properti",
+      "marketing eksekutif",
+      "marketing executive"
+    ],
+    "Content Creator": [
+      "content creator",
+      "kreator konten",
+      "creative content",
+      "content specialist",
+      "konten kreator",
+      "live streaming host",
+      "host live",
+      "hostlive",
+      "host streaming",
+      "streamer",
+      "admin live"
+    ],
+    "Copywriter": [
+      "copywriter",
+      "penulis iklan"
+    ],
+    "Graphic Designer": [
+      "graphic designer",
+      "desainer grafis",
+      "design grafis",
+      "desain grafis",
+      "grafis"
+    ],
+    "Social Media Specialist": [
+      "social media",
+      "sosial media",
+      "sosmed",
+      "admin media sosial",
+      "social media specialist"
+    ],
+    "Brand Manager": [
+      "brand manager",
+      "manajer merek"
+    ],
+    "Public Relations": [
+      "public relations",
+      "humas",
+      "pr officer"
+    ],
+    "Media Buyer": [
+      "media buyer",
+      "ads specialist",
+      "spesialis iklan"
+    ],
+    "Market Research": [
+      "market research",
+      "riset pasar",
+      "surveyor pasar"
+    ],
+    "SEO/SEM Specialist": [
+      "seo",
+      "sem",
+      "seo specialist"
+    ],
+    "Guru SD/SMP/SMA": [
+      "guru",
+      "tenaga pengajar",
+      "pengajar",
+      "guru sd",
+      "guru smp",
+      "guru sma",
+      "guru ngaji",
+      "guru paud",
+      "guru tk",
+      "guru les",
+      "guru bahasa inggris",
+      "guru matematika",
+      "ustadz",
+      "ustadzah",
+      "english teacher",
+      "mathematics teacher",
+      "mandarin teacher",
+      "guru bahasa",
+      "asisten pengajar"
+    ],
+    "Tutor Online": [
+      "tutor",
+      "tentor",
+      "tutor online",
+      "pengajar bimbel",
+      "mentor bimbel"
+    ],
+    "Dosen": [
+      "dosen",
+      "asisten dosen",
+      "lecturer"
+    ],
+    "Instruktur Pelatihan": [
+      "instruktur",
+      "trainer",
+      "pelatih",
+      "coach"
+    ],
+    "Konselor Pendidikan": [
+      "konselor",
+      "guru bk",
+      "konseling"
+    ],
+    "Tenaga Administrasi Sekolah": [
+      "administrasi sekolah",
+      "staf tata usaha sekolah",
+      "operator sekolah"
+    ],
+    "Pengelola Kurikulum": [
+      "kurikulum",
+      "pengelola kurikulum"
+    ],
+    "Penulis Buku Ajar": [
+      "penulis buku ajar",
+      "penyusun modul"
+    ],
+    "Chef Koki": [
+      "chef",
+      "koki",
+      "cook",
+      "cook helper",
+      "kitchen",
+      "staf kitchen",
+      "staff kitchen",
+      "juru masak",
+      "kitchen helper",
+      "kitchen crew",
+      "chef de partie",
+      "sous chef",
+      "tukang masak",
+      "helper dapur",
+      "staf dapur",
+      "baker",
+      "pastry",
+      "crew dapur",
+      "kru dapur",
+      "staff dapur",
+      "masak",
+      "cook wok",
+      "chef helper",
+      "asisten koki"
+    ],
+    "F&B Manager": [
+      "barista",
+      "waiters",
+      "waitress",
+      "pramusaji",
+      "pelayan",
+      "server restoran",
+      "f&b",
+      "fnb",
+      "food and beverage",
+      "crew resto",
+      "crew restoran",
+      "crew outlet",
+      "staf outlet",
+      "staff outlet",
+      "barista kopi",
+      "bartender",
+      "pool bar",
+      "waiter",
+      "server resto",
+      "kru resto",
+      "captain floor",
+      "restaurant crew",
+      "crew cafe",
+      "crew coffee shop"
+    ],
+    "Housekeeping": [
+      "housekeeping",
+      "room attendant",
+      "cleaning service",
+      "cleaning",
+      "office boy",
+      "office girl",
+      "ob",
+      "og",
+      "petugas kebersihan",
+      "laundry",
+      "pool attendant",
+      "steward",
+      "cuci piring",
+      "setrika",
+      "laundry attendant",
+      "cleaner"
+    ],
+    "Receptionist": [
+      "receptionist",
+      "front office",
+      "resepsionis hotel",
+      "front desk",
+      "guest relation"
+    ],
+    "Event Organizer": [
+      "event organizer",
+      "eo",
+      "event crew",
+      "usher",
+      "spg event"
+    ],
+    "Tour Guide": [
+      "tour guide",
+      "pemandu wisata"
+    ],
+    "Concierge": [
+      "concierge",
+      "bellboy",
+      "bell boy"
+    ],
+    "Revenue Manager": [
+      "revenue manager",
+      "revenue management"
+    ],
+    "Agronomis": [
+      "agronomis",
+      "agronomi",
+      "asisten kebun"
+    ],
+    "Supervisor Kebun": [
+      "supervisor kebun",
+      "mandor kebun",
+      "asisten afdeling"
+    ],
+    "Penyuluh Pertanian": [
+      "penyuluh pertanian",
+      "penyuluh"
+    ],
+    "Operator Alat Pertanian": [
+      "operator traktor",
+      "operator alat pertanian"
+    ],
+    "Peneliti Tanaman": [
+      "peneliti tanaman",
+      "pemulia tanaman"
+    ],
+    "Teknisi Irigasi": [
+      "teknisi irigasi"
+    ],
+    "Kasir": [
+      "kasir",
+      "cashier",
+      "kasir toko",
+      "kasir angkringan",
+      "kasir minimarket"
+    ],
+    "Sales Promoter": [
+      "sales",
+      "sales promotor",
+      "sales promoter",
+      "spg",
+      "spb",
+      "promotor",
+      "promoter",
+      "promosi",
+      "sales counter",
+      "penjaga stand",
+      "sales executive",
+      "salesman",
+      "sales taking order",
+      "canvasser",
+      "sales motoris",
+      "account executive",
+      "account collection",
+      "medical representative",
+      "sales lapangan",
+      "direct sales",
+      "sales md",
+      "sales force",
+      "salesforce",
+      "sales marketing"
+    ],
+    "Staf Toko": [
+      "staf toko",
+      "staff toko",
+      "karyawan toko",
+      "pramuniaga",
+      "shopkeeper",
+      "crew store",
+      "kru toko",
+      "penjaga toko",
+      "penjaga counter",
+      "karyawan store",
+      "karyawan minimarket",
+      "helper toko",
+      "karyawan stand",
+      "crew outlet",
+      "crewstore",
+      "crewoutlet",
+      "crew toko",
+      "jaga toko",
+      "jaga outlet",
+      "penjaga stand",
+      "pramuniaga toko",
+      "storecrew",
+      "store crew",
+      "kru store",
+      "crew fulltime",
+      "crew full time",
+      "crew part time",
+      "crew parttime",
+      "crew swalayan",
+      "staff store"
+    ],
+    "Store Manager": [
+      "store manager",
+      "kepala toko",
+      "supervisor toko",
+      "spv toko",
+      "leader outlet",
+      "koordinator",
+      "koordinator sales",
+      "store supervisor",
+      "store superintendent",
+      "kepala outlet",
+      "manajer toko",
+      "area manager",
+      "regional manager",
+      "spv outlet",
+      "supervisor outlet",
+      "leader store",
+      "store leader",
+      "leader toko",
+      "koordinator toko"
+    ],
+    "Merchandiser": [
+      "merchandiser",
+      "mdr",
+      "sales merchandiser"
+    ],
+    "Visual Merchandiser": [
+      "visual merchandiser",
+      "display toko"
+    ],
+    "Category Manager": [
+      "category manager",
+      "buyer retail"
+    ],
+    "Desainer Grafis": [
+      "ilustrator",
+      "illustrator",
+      "desainer visual"
+    ],
+    "Desainer Produk": [
+      "desainer produk",
+      "product designer",
+      "desainer kemasan"
+    ],
+    "Animator 3D": [
+      "animator 3d",
+      "3d artist"
+    ],
+    "Game Developer": [
+      "game developer",
+      "game programmer"
+    ],
+    "Musisi": [
+      "musisi",
+      "pemain musik",
+      "organ tunggal"
+    ],
+    "Penulis Kreatif": [
+      "penulis",
+      "content writer",
+      "penulis artikel"
+    ],
+    "Seniman": [
+      "seniman",
+      "perupa"
+    ],
+    "Program Officer": [
+      "program officer",
+      "staf program"
+    ],
+    "Field Worker": [
+      "field worker",
+      "petugas lapangan",
+      "fasilitator lapangan"
+    ],
+    "Fundraiser": [
+      "fundraiser",
+      "penggalang dana"
+    ],
+    "Community Organizer": [
+      "community organizer",
+      "pendamping masyarakat"
+    ],
+    "Grant Writer": [
+      "grant writer",
+      "penulis proposal hibah"
+    ],
+    "M&E Officer": [
+      "monitoring evaluasi",
+      "m&e officer"
+    ],
+    "Peneliti Sosial": [
+      "peneliti sosial",
+      "enumerator"
+    ],
+    "HR Generalist": [
+      "hr",
+      "hrd",
+      "human resource",
+      "hr generalist",
+      "staf hrd",
+      "staff hrd",
+      "personalia"
+    ],
+    "Rekruter": [
+      "rekruter",
+      "recruiter",
+      "rekrutmen",
+      "recruitment officer"
+    ],
+    "Talent Acquisition": [
+      "talent acquisition"
+    ],
+    "Training Development": [
+      "training development",
+      "staf training",
+      "learning development"
+    ],
+    "Industrial Relations": [
+      "industrial relations",
+      "hubungan industrial"
+    ],
+    "Compensation Benefit": [
+      "compensation benefit",
+      "payroll",
+      "staf payroll"
+    ],
+    "HRIS Specialist": [
+      "hris"
+    ],
+    "IT Support": [
+      "it support",
+      "teknisi it",
+      "staf it",
+      "staff it",
+      "it staff",
+      "helpdesk it"
+    ],
+    "Backend Developer": [
+      "backend developer",
+      "back end developer",
+      "programmer php",
+      "programmer backend"
+    ],
+    "Frontend Developer": [
+      "frontend developer",
+      "front end developer"
+    ],
+    "Full Stack Developer": [
+      "full stack",
+      "fullstack developer",
+      "web developer",
+      "programmer web",
+      "programmer"
+    ],
+    "Mobile Developer": [
+      "mobile developer",
+      "android developer",
+      "ios developer",
+      "flutter developer"
+    ],
+    "Data Analyst": [
+      "data analyst",
+      "analis data"
+    ],
+    "Data Scientist": [
+      "data scientist",
+      "ilmuwan data"
+    ],
+    "Database Administrator": [
+      "database administrator",
+      "dba"
+    ],
+    "DevOps & Cloud": [
+      "devops",
+      "cloud engineer",
+      "sysadmin",
+      "system administrator"
+    ],
+    "Network Engineer": [
+      "network engineer",
+      "teknisi jaringan",
+      "noc",
+      "teknisi wifi",
+      "instalasi jaringan"
+    ],
+    "Cybersecurity": [
+      "cybersecurity",
+      "keamanan siber",
+      "security engineer"
+    ],
+    "QA & Testing": [
+      "qa engineer",
+      "software tester",
+      "quality assurance software"
+    ],
+    "System Analyst": [
+      "system analyst",
+      "analis sistem"
+    ],
+    "UI/UX Designer": [
+      "ui ux",
+      "ui/ux",
+      "ux designer",
+      "ui designer"
+    ],
+    "Machine Learning Engineer": [
+      "machine learning",
+      "ml engineer",
+      "ai engineer"
+    ],
+    "Pengemudi": [
+      "driver",
+      "sopir",
+      "supir",
+      "kurir",
+      "courier",
+      "pengemudi",
+      "ojek",
+      "driver pribadi",
+      "driver operasional",
+      "kurir ekspedisi",
+      "delivery",
+      "pengantar barang",
+      "helper driver",
+      "driver pengiriman",
+      "sopir pribadi",
+      "rider",
+      "kurir motor"
+    ],
+    "Staff Gudang": [
+      "staf gudang",
+      "staff gudang",
+      "admin gudang",
+      "kepala gudang",
+      "checker gudang",
+      "petugas gudang",
+      "gudang",
+      "warehouse",
+      "admingudang",
+      "buruh angkat",
+      "buruhangkat",
+      "helper gudang",
+      "kuli angkut",
+      "tenaga angkut",
+      "crew gudang"
+    ],
+    "Agen Ekspedisi": [
+      "agen ekspedisi",
+      "staf ekspedisi",
+      "agen pengiriman"
+    ],
+    "Manajer Logistik": [
+      "manajer logistik",
+      "supervisor logistik"
+    ],
+    "Dispatcher": [
+      "dispatcher",
+      "pengatur armada"
+    ],
+    "Planner Pengiriman": [
+      "planner pengiriman",
+      "staf pengiriman"
+    ],
+    "Customs Clearance": [
+      "customs clearance",
+      "eksim",
+      "export import"
+    ]
+  }
+}

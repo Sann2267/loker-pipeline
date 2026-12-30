@@ -1,0 +1,291 @@
+{
+  "version": "1.0.0",
+  "source": "portal.example",
+  "_comment": "Official job taxonomy of the target data-entry site: 22 categories, 170 subcategories. Kept OUT of Python on purpose - the cleaner picks ONE subcategory and derives the category from its parent, so category/subcategory can never drift apart. Edit this file to follow the site; keep 'Lainnya' present, it is the mandatory fallback.",
+  "fallback": {
+    "category": "Lainnya",
+    "subcategory": "Lainnya"
+  },
+  "categories": [
+    {
+      "name": "Administrasi & Sekretariat",
+      "subcategories": [
+        "Arsiparis",
+        "Data Entry",
+        "Office Manager",
+        "Personal Assistant",
+        "Resepsionis",
+        "Sekretaris",
+        "Staf Administrasi"
+      ]
+    },
+    {
+      "name": "Energi & Pertambangan",
+      "subcategories": [
+        "Drilling Engineer",
+        "Geologist",
+        "HSE Engineer",
+        "Metallurgist",
+        "Mining Engineer",
+        "Operator Alat Berat",
+        "Surveyor Tambang"
+      ]
+    },
+    {
+      "name": "Hukum & Compliance",
+      "subcategories": [
+        "Compliance Specialist",
+        "Investigator",
+        "Legal Officer",
+        "Mediator",
+        "Notaris",
+        "Paralegal",
+        "Pengacara"
+      ]
+    },
+    {
+      "name": "Keamanan & Perlindungan",
+      "subcategories": [
+        "Bodyguard",
+        "CCTV Operator",
+        "Fire Safety Officer",
+        "Investigator Swasta",
+        "Satpam Security Guard"
+      ]
+    },
+    {
+      "name": "Kelautan & Perikanan",
+      "subcategories": [
+        "ABK Pelaut",
+        "Ahli Perikanan",
+        "Marine Biologist",
+        "Nahkoda Kapal",
+        "Pengolah Hasil Laut",
+        "Teknisi Kapal"
+      ]
+    },
+    {
+      "name": "Kesehatan & Medis",
+      "subcategories": [
+        "Ahli Gizi",
+        "Analis Kesehatan",
+        "Apoteker",
+        "Bidan",
+        "Dokter Spesialis",
+        "Dokter Umum",
+        "Fisioterapis",
+        "Perawat",
+        "Radiografer",
+        "Tenaga Administrasi RS"
+      ]
+    },
+    {
+      "name": "Keuangan & Akuntansi",
+      "subcategories": [
+        "Aktuaris",
+        "Akuntan",
+        "Auditor",
+        "Compliance Officer",
+        "Credit Analyst",
+        "Finance Analyst",
+        "Risk Management",
+        "Staf Pajak",
+        "Teller Bank",
+        "Treasury"
+      ]
+    },
+    {
+      "name": "Konstruksi & Properti",
+      "subcategories": [
+        "Arsitek",
+        "Estimator",
+        "Insinyur Sipil",
+        "Interior Designer",
+        "Mandor Bangunan",
+        "MEP Engineer",
+        "Site Manager",
+        "Tenaga Ukur Surveyor"
+      ]
+    },
+    {
+      "name": "Lainnya",
+      "subcategories": [
+        "Freelance Umum",
+        "Lainnya",
+        "Magang Internship",
+        "Part-Time",
+        "Pekerjaan Rumahan",
+        "Volunteer"
+      ]
+    },
+    {
+      "name": "Manufaktur & Produksi",
+      "subcategories": [
+        "Drafter/Perancang",
+        "Foreman",
+        "Logistik Gudang",
+        "Operator Produksi",
+        "Quality Control",
+        "Safety Officer K3",
+        "Supervisor Produksi",
+        "Teknisi Mesin"
+      ]
+    },
+    {
+      "name": "Media & Komunikasi",
+      "subcategories": [
+        "Animator",
+        "Editor",
+        "Fotografer",
+        "Jurnalis",
+        "Penyiar Radio TV",
+        "Produser Konten",
+        "Videografer",
+        "Voice Over Artist"
+      ]
+    },
+    {
+      "name": "Pelayanan Pelanggan",
+      "subcategories": [
+        "Call Center Agent",
+        "Community Manager",
+        "Complaint Handler",
+        "CRM Specialist",
+        "Customer Service",
+        "Technical Support"
+      ]
+    },
+    {
+      "name": "Pemasaran & Periklanan",
+      "subcategories": [
+        "Brand Manager",
+        "Content Creator",
+        "Copywriter",
+        "Digital Marketing",
+        "Graphic Designer",
+        "Market Research",
+        "Media Buyer",
+        "Public Relations",
+        "SEO/SEM Specialist",
+        "Social Media Specialist"
+      ]
+    },
+    {
+      "name": "Pendidikan & Pelatihan",
+      "subcategories": [
+        "Dosen",
+        "Guru SD/SMP/SMA",
+        "Instruktur Pelatihan",
+        "Konselor Pendidikan",
+        "Pengelola Kurikulum",
+        "Penulis Buku Ajar",
+        "Tenaga Administrasi Sekolah",
+        "Tutor Online"
+      ]
+    },
+    {
+      "name": "Perhotelan & Pariwisata",
+      "subcategories": [
+        "Chef Koki",
+        "Concierge",
+        "Event Organizer",
+        "F&B Manager",
+        "Housekeeping",
+        "Receptionist",
+        "Revenue Manager",
+        "Tour Guide"
+      ]
+    },
+    {
+      "name": "Pertanian & Perkebunan",
+      "subcategories": [
+        "Agronomis",
+        "Operator Alat Pertanian",
+        "Peneliti Tanaman",
+        "Penyuluh Pertanian",
+        "Supervisor Kebun",
+        "Teknisi Irigasi"
+      ]
+    },
+    {
+      "name": "Retail & Perdagangan",
+      "subcategories": [
+        "Category Manager",
+        "Kasir",
+        "Merchandiser",
+        "Sales Promoter",
+        "Staf Toko",
+        "Store Manager",
+        "Visual Merchandiser"
+      ]
+    },
+    {
+      "name": "Seni & Kreatif",
+      "subcategories": [
+        "Animator 3D",
+        "Desainer Grafis",
+        "Desainer Produk",
+        "Game Developer",
+        "Musisi",
+        "Penulis Kreatif",
+        "Seniman"
+      ]
+    },
+    {
+      "name": "Sosial & NGO",
+      "subcategories": [
+        "Community Organizer",
+        "Field Worker",
+        "Fundraiser",
+        "Grant Writer",
+        "M&E Officer",
+        "Peneliti Sosial",
+        "Program Officer"
+      ]
+    },
+    {
+      "name": "Sumber Daya Manusia",
+      "subcategories": [
+        "Compensation Benefit",
+        "HR Generalist",
+        "HRIS Specialist",
+        "Industrial Relations",
+        "Rekruter",
+        "Talent Acquisition",
+        "Training Development"
+      ]
+    },
+    {
+      "name": "Teknologi Informasi",
+      "subcategories": [
+        "Backend Developer",
+        "Cybersecurity",
+        "Data Analyst",
+        "Data Scientist",
+        "Database Administrator",
+        "DevOps & Cloud",
+        "Frontend Developer",
+        "Full Stack Developer",
+        "IT Support",
+        "Machine Learning Engineer",
+        "Mobile Developer",
+        "Network Engineer",
+        "QA & Testing",
+        "System Analyst",
+        "UI/UX Designer"
+      ]
+    },
+    {
+      "name": "Transportasi & Logistik",
+      "subcategories": [
+        "Agen Ekspedisi",
+        "Customs Clearance",
+        "Dispatcher",
+        "Manajer Logistik",
+        "Pengemudi",
+        "Planner Pengiriman",
+        "Staff Gudang"
+      ]
+    }
+  ]
+}

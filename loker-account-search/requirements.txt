@@ -1,0 +1,14 @@
+# instagram-loker-discovery -- Python 3.12 (tested: 3.12.3)
+#
+# Everything else this project uses (argparse, csv, dataclasses, json,
+# sqlite3, ...) is Python stdlib. curl_cffi is the only third-party
+# dependency -- used for TLS-fingerprint impersonation (chrome124), because
+# Instagram gates its anonymous public API on the TLS ClientHello before it
+# looks at headers. Pinned to the exact version verified live against
+# Instagram on 2026-08-11 (see README.md / RECON notes) -- bump deliberately,
+# not via a floor range, since impersonation profiles can shift between
+# curl_cffi releases.
+curl_cffi==0.16.0
+
+# Installed automatically as curl_cffi's own transitive deps (cffi, certifi,
+# pycparser) -- not listed here, let pip resolve them.

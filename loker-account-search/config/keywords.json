@@ -1,0 +1,21 @@
+{
+  "_comment": "Job-vacancy lexicon for scoring bio/name/caption text against Phase 6/12 evidence rules. Positive terms indicate job-vacancy content; negative terms indicate the account is career-advice/education content (Category F) rather than a vacancy source.",
+  "job_terms_strong": [
+    "loker", "lowongan kerja", "lowongan", "info loker", "infoloker",
+    "dibutuhkan segera", "we are hiring", "hiring now", "open recruitment",
+    "walk in interview", "rekrutmen", "job vacancy", "lowker"
+  ],
+  "job_terms_medium": [
+    "karir", "kerja", "job", "jobs", "career", "vacancy", "recruitment",
+    "cv", "lamaran", "gaji", "full time", "part time", "freelance"
+  ],
+  "career_advice_terms": [
+    "tips interview", "tips cv", "tips wawancara", "cara membuat cv",
+    "career coaching", "motivasi karir", "pelatihan kerja", "kelas online",
+    "webinar karir", "konsultasi karir"
+  ],
+  "generic_username_words": [
+    "loker", "lowongan", "job", "jobs", "career", "karir", "kerja",
+    "infoloker", "lokerkerja", "vacancy"
+  ]
+}

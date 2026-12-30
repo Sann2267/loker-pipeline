@@ -1,0 +1,5432 @@
+{
+  "_comment": "PHASE 1 geographic master dataset. Aliases are for SEARCH/CANDIDATE-GENERATION EXPANSION ONLY -- never treated as proof an Instagram account is relevant (see .ai / project rules: 'Aliases are only for search expansion'). Administrative names/types follow Indonesia's official province -> kabupaten/kota hierarchy. Populated province-by-province, starting with Lampung per the first execution cycle; other provinces are stubbed with name+code only until researched. -- Extended 2026-08-11 to all 38 provinces via tools/build_locations.py (deterministic generator, see its docstring for data provenance and code-generation caveats).",
+  "provinces": [
+    {
+      "name": "Lampung",
+      "code": "18",
+      "aliases": [
+        "Lampung",
+        "Propinsi Lampung",
+        "Provinsi Lampung"
+      ],
+      "regencies": [
+        {
+          "name": "Bandar Lampung",
+          "code": "18.71",
+          "type": "kota",
+          "aliases": [
+            "Bandar Lampung",
+            "Bandarlampung",
+            "Kota Bandar Lampung",
+            "BDL",
+            "Tanjung Karang"
+          ]
+        },
+        {
+          "name": "Metro",
+          "code": "18.72",
+          "type": "kota",
+          "aliases": [
+            "Metro",
+            "Kota Metro"
+          ]
+        },
+        {
+          "name": "Lampung Selatan",
+          "code": "18.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Lampung Selatan",
+            "Lamsel",
+            "Kalianda"
+          ]
+        },
+        {
+          "name": "Lampung Tengah",
+          "code": "18.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Lampung Tengah",
+            "Lamteng",
+            "Gunung Sugih",
+            "Bandar Jaya"
+          ]
+        },
+        {
+          "name": "Lampung Timur",
+          "code": "18.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Lampung Timur",
+            "Lamtim",
+            "Sukadana"
+          ]
+        },
+        {
+          "name": "Lampung Utara",
+          "code": "18.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Lampung Utara",
+            "Lampura",
+            "Kotabumi"
+          ]
+        },
+        {
+          "name": "Lampung Barat",
+          "code": "18.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Lampung Barat",
+            "Lambar",
+            "Liwa"
+          ]
+        },
+        {
+          "name": "Tulang Bawang",
+          "code": "18.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Tulang Bawang",
+            "Tuba",
+            "Menggala"
+          ]
+        },
+        {
+          "name": "Tanggamus",
+          "code": "18.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Tanggamus",
+            "Kota Agung"
+          ]
+        },
+        {
+          "name": "Way Kanan",
+          "code": "18.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Way Kanan",
+            "Waykanan",
+            "Blambangan Umpu",
+            "Baradatu"
+          ]
+        },
+        {
+          "name": "Pesawaran",
+          "code": "18.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Pesawaran",
+            "Gedong Tataan"
+          ]
+        },
+        {
+          "name": "Pringsewu",
+          "code": "18.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Pringsewu"
+          ]
+        },
+        {
+          "name": "Mesuji",
+          "code": "18.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Mesuji",
+            "Wiralaga Mulya",
+            "Mesuji Timur"
+          ]
+        },
+        {
+          "name": "Tulang Bawang Barat",
+          "code": "18.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Tulang Bawang Barat",
+            "Tubaba",
+            "Tuba Barat",
+            "Panaragan"
+          ]
+        },
+        {
+          "name": "Pesisir Barat",
+          "code": "18.13",
+          "type": "kabupaten",
+          "aliases": [
+            "Pesisir Barat",
+            "Pesibar",
+            "Krui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aceh",
+      "code": "11",
+      "aliases": [
+        "Aceh",
+        "Nanggroe Aceh Darussalam",
+        "NAD",
+        "Provinsi Aceh"
+      ],
+      "regencies": [
+        {
+          "name": "Aceh Barat",
+          "code": "11.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Aceh Barat",
+            "Kabupaten Aceh Barat",
+            "Kab. Aceh Barat"
+          ]
+        },
+        {
+          "name": "Aceh Barat Daya",
+          "code": "11.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Aceh Barat Daya",
+            "Kabupaten Aceh Barat Daya",
+            "Kab. Aceh Barat Daya"
+          ]
+        },
+        {
+          "name": "Aceh Besar",
+          "code": "11.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Aceh Besar",
+            "Kabupaten Aceh Besar",
+            "Kab. Aceh Besar"
+          ]
+        },
+        {
+          "name": "Aceh Jaya",
+          "code": "11.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Aceh Jaya",
+            "Kabupaten Aceh Jaya",
+            "Kab. Aceh Jaya"
+          ]
+        },
+        {
+          "name": "Aceh Selatan",
+          "code": "11.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Aceh Selatan",
+            "Kabupaten Aceh Selatan",
+            "Kab. Aceh Selatan"
+          ]
+        },
+        {
+          "name": "Aceh Singkil",
+          "code": "11.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Aceh Singkil",
+            "Kabupaten Aceh Singkil",
+            "Kab. Aceh Singkil"
+          ]
+        },
+        {
+          "name": "Aceh Tamiang",
+          "code": "11.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Aceh Tamiang",
+            "Kabupaten Aceh Tamiang",
+            "Kab. Aceh Tamiang"
+          ]
+        },
+        {
+          "name": "Aceh Tengah",
+          "code": "11.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Aceh Tengah",
+            "Kabupaten Aceh Tengah",
+            "Kab. Aceh Tengah"
+          ]
+        },
+        {
+          "name": "Aceh Tenggara",
+          "code": "11.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Aceh Tenggara",
+            "Kabupaten Aceh Tenggara",
+            "Kab. Aceh Tenggara"
+          ]
+        },
+        {
+          "name": "Aceh Timur",
+          "code": "11.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Aceh Timur",
+            "Kabupaten Aceh Timur",
+            "Kab. Aceh Timur"
+          ]
+        },
+        {
+          "name": "Aceh Utara",
+          "code": "11.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Aceh Utara",
+            "Kabupaten Aceh Utara",
+            "Kab. Aceh Utara"
+          ]
+        },
+        {
+          "name": "Bener Meriah",
+          "code": "11.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Bener Meriah",
+            "Kabupaten Bener Meriah",
+            "Kab. Bener Meriah"
+          ]
+        },
+        {
+          "name": "Bireuen",
+          "code": "11.13",
+          "type": "kabupaten",
+          "aliases": [
+            "Bireuen",
+            "Kabupaten Bireuen",
+            "Kab. Bireuen"
+          ]
+        },
+        {
+          "name": "Gayo Lues",
+          "code": "11.14",
+          "type": "kabupaten",
+          "aliases": [
+            "Gayo Lues",
+            "Kabupaten Gayo Lues",
+            "Kab. Gayo Lues"
+          ]
+        },
+        {
+          "name": "Nagan Raya",
+          "code": "11.15",
+          "type": "kabupaten",
+          "aliases": [
+            "Nagan Raya",
+            "Kabupaten Nagan Raya",
+            "Kab. Nagan Raya"
+          ]
+        },
+        {
+          "name": "Pidie",
+          "code": "11.16",
+          "type": "kabupaten",
+          "aliases": [
+            "Pidie",
+            "Kabupaten Pidie",
+            "Kab. Pidie"
+          ]
+        },
+        {
+          "name": "Pidie Jaya",
+          "code": "11.17",
+          "type": "kabupaten",
+          "aliases": [
+            "Pidie Jaya",
+            "Kabupaten Pidie Jaya",
+            "Kab. Pidie Jaya"
+          ]
+        },
+        {
+          "name": "Simeulue",
+          "code": "11.18",
+          "type": "kabupaten",
+          "aliases": [
+            "Simeulue",
+            "Kabupaten Simeulue",
+            "Kab. Simeulue"
+          ]
+        },
+        {
+          "name": "Banda Aceh",
+          "code": "11.71",
+          "type": "kota",
+          "aliases": [
+            "Banda Aceh",
+            "Kota Banda Aceh"
+          ]
+        },
+        {
+          "name": "Langsa",
+          "code": "11.72",
+          "type": "kota",
+          "aliases": [
+            "Langsa",
+            "Kota Langsa"
+          ]
+        },
+        {
+          "name": "Lhokseumawe",
+          "code": "11.73",
+          "type": "kota",
+          "aliases": [
+            "Lhokseumawe",
+            "Kota Lhokseumawe"
+          ]
+        },
+        {
+          "name": "Sabang",
+          "code": "11.74",
+          "type": "kota",
+          "aliases": [
+            "Sabang",
+            "Kota Sabang"
+          ]
+        },
+        {
+          "name": "Subulussalam",
+          "code": "11.75",
+          "type": "kota",
+          "aliases": [
+            "Subulussalam",
+            "Kota Subulussalam"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sumatera Utara",
+      "code": "12",
+      "aliases": [
+        "Sumatera Utara",
+        "Sumut",
+        "Provinsi Sumatera Utara"
+      ],
+      "regencies": [
+        {
+          "name": "Asahan",
+          "code": "12.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Asahan",
+            "Kabupaten Asahan",
+            "Kab. Asahan"
+          ]
+        },
+        {
+          "name": "Batu Bara",
+          "code": "12.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Batu Bara",
+            "Kabupaten Batu Bara",
+            "Kab. Batu Bara"
+          ]
+        },
+        {
+          "name": "Dairi",
+          "code": "12.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Dairi",
+            "Kabupaten Dairi",
+            "Kab. Dairi"
+          ]
+        },
+        {
+          "name": "Deli Serdang",
+          "code": "12.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Deli Serdang",
+            "Kabupaten Deli Serdang",
+            "Kab. Deli Serdang"
+          ]
+        },
+        {
+          "name": "Humbang Hasundutan",
+          "code": "12.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Humbang Hasundutan",
+            "Kabupaten Humbang Hasundutan",
+            "Kab. Humbang Hasundutan"
+          ]
+        },
+        {
+          "name": "Karo",
+          "code": "12.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Karo",
+            "Kabupaten Karo",
+            "Kab. Karo"
+          ]
+        },
+        {
+          "name": "Labuhanbatu",
+          "code": "12.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Labuhanbatu",
+            "Kabupaten Labuhanbatu",
+            "Kab. Labuhanbatu"
+          ]
+        },
+        {
+          "name": "Labuhanbatu Selatan",
+          "code": "12.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Labuhanbatu Selatan",
+            "Kabupaten Labuhanbatu Selatan",
+            "Kab. Labuhanbatu Selatan"
+          ]
+        },
+        {
+          "name": "Labuhanbatu Utara",
+          "code": "12.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Labuhanbatu Utara",
+            "Kabupaten Labuhanbatu Utara",
+            "Kab. Labuhanbatu Utara"
+          ]
+        },
+        {
+          "name": "Langkat",
+          "code": "12.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Langkat",
+            "Kabupaten Langkat",
+            "Kab. Langkat"
+          ]
+        },
+        {
+          "name": "Mandailing Natal",
+          "code": "12.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Mandailing Natal",
+            "Kabupaten Mandailing Natal",
+            "Kab. Mandailing Natal"
+          ]
+        },
+        {
+          "name": "Nias",
+          "code": "12.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Nias",
+            "Kabupaten Nias",
+            "Kab. Nias"
+          ]
+        },
+        {
+          "name": "Nias Barat",
+          "code": "12.13",
+          "type": "kabupaten",
+          "aliases": [
+            "Nias Barat",
+            "Kabupaten Nias Barat",
+            "Kab. Nias Barat"
+          ]
+        },
+        {
+          "name": "Nias Selatan",
+          "code": "12.14",
+          "type": "kabupaten",
+          "aliases": [
+            "Nias Selatan",
+            "Kabupaten Nias Selatan",
+            "Kab. Nias Selatan"
+          ]
+        },
+        {
+          "name": "Nias Utara",
+          "code": "12.15",
+          "type": "kabupaten",
+          "aliases": [
+            "Nias Utara",
+            "Kabupaten Nias Utara",
+            "Kab. Nias Utara"
+          ]
+        },
+        {
+          "name": "Padang Lawas",
+          "code": "12.16",
+          "type": "kabupaten",
+          "aliases": [
+            "Padang Lawas",
+            "Kabupaten Padang Lawas",
+            "Kab. Padang Lawas"
+          ]
+        },
+        {
+          "name": "Padang Lawas Utara",
+          "code": "12.17",
+          "type": "kabupaten",
+          "aliases": [
+            "Padang Lawas Utara",
+            "Kabupaten Padang Lawas Utara",
+            "Kab. Padang Lawas Utara"
+          ]
+        },
+        {
+          "name": "Pakpak Bharat",
+          "code": "12.18",
+          "type": "kabupaten",
+          "aliases": [
+            "Pakpak Bharat",
+            "Kabupaten Pakpak Bharat",
+            "Kab. Pakpak Bharat"
+          ]
+        },
+        {
+          "name": "Samosir",
+          "code": "12.19",
+          "type": "kabupaten",
+          "aliases": [
+            "Samosir",
+            "Kabupaten Samosir",
+            "Kab. Samosir"
+          ]
+        },
+        {
+          "name": "Serdang Bedagai",
+          "code": "12.20",
+          "type": "kabupaten",
+          "aliases": [
+            "Serdang Bedagai",
+            "Kabupaten Serdang Bedagai",
+            "Kab. Serdang Bedagai"
+          ]
+        },
+        {
+          "name": "Simalungun",
+          "code": "12.21",
+          "type": "kabupaten",
+          "aliases": [
+            "Simalungun",
+            "Kabupaten Simalungun",
+            "Kab. Simalungun"
+          ]
+        },
+        {
+          "name": "Tapanuli Selatan",
+          "code": "12.22",
+          "type": "kabupaten",
+          "aliases": [
+            "Tapanuli Selatan",
+            "Kabupaten Tapanuli Selatan",
+            "Kab. Tapanuli Selatan"
+          ]
+        },
+        {
+          "name": "Tapanuli Tengah",
+          "code": "12.23",
+          "type": "kabupaten",
+          "aliases": [
+            "Tapanuli Tengah",
+            "Kabupaten Tapanuli Tengah",
+            "Kab. Tapanuli Tengah"
+          ]
+        },
+        {
+          "name": "Tapanuli Utara",
+          "code": "12.24",
+          "type": "kabupaten",
+          "aliases": [
+            "Tapanuli Utara",
+            "Kabupaten Tapanuli Utara",
+            "Kab. Tapanuli Utara"
+          ]
+        },
+        {
+          "name": "Toba",
+          "code": "12.25",
+          "type": "kabupaten",
+          "aliases": [
+            "Toba",
+            "Kabupaten Toba",
+            "Kab. Toba"
+          ]
+        },
+        {
+          "name": "Binjai",
+          "code": "12.71",
+          "type": "kota",
+          "aliases": [
+            "Binjai",
+            "Kota Binjai"
+          ]
+        },
+        {
+          "name": "Gunungsitoli",
+          "code": "12.72",
+          "type": "kota",
+          "aliases": [
+            "Gunungsitoli",
+            "Kota Gunungsitoli"
+          ]
+        },
+        {
+          "name": "Medan",
+          "code": "12.73",
+          "type": "kota",
+          "aliases": [
+            "Medan",
+            "Kota Medan"
+          ]
+        },
+        {
+          "name": "Padang Sidempuan",
+          "code": "12.74",
+          "type": "kota",
+          "aliases": [
+            "Padang Sidempuan",
+            "Kota Padang Sidempuan"
+          ]
+        },
+        {
+          "name": "Pematangsiantar",
+          "code": "12.75",
+          "type": "kota",
+          "aliases": [
+            "Pematangsiantar",
+            "Kota Pematangsiantar"
+          ]
+        },
+        {
+          "name": "Sibolga",
+          "code": "12.76",
+          "type": "kota",
+          "aliases": [
+            "Sibolga",
+            "Kota Sibolga"
+          ]
+        },
+        {
+          "name": "Tanjungbalai",
+          "code": "12.77",
+          "type": "kota",
+          "aliases": [
+            "Tanjungbalai",
+            "Kota Tanjungbalai"
+          ]
+        },
+        {
+          "name": "Tebing Tinggi",
+          "code": "12.78",
+          "type": "kota",
+          "aliases": [
+            "Tebing Tinggi",
+            "Kota Tebing Tinggi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sumatera Barat",
+      "code": "13",
+      "aliases": [
+        "Sumatera Barat",
+        "Sumbar"
+      ],
+      "regencies": [
+        {
+          "name": "Agam",
+          "code": "13.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Agam",
+            "Kabupaten Agam",
+            "Kab. Agam"
+          ]
+        },
+        {
+          "name": "Dharmasraya",
+          "code": "13.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Dharmasraya",
+            "Kabupaten Dharmasraya",
+            "Kab. Dharmasraya"
+          ]
+        },
+        {
+          "name": "Kepulauan Mentawai",
+          "code": "13.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Mentawai",
+            "Kabupaten Kepulauan Mentawai",
+            "Kab. Kepulauan Mentawai"
+          ]
+        },
+        {
+          "name": "Lima Puluh Kota",
+          "code": "13.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Lima Puluh Kota",
+            "Kabupaten Lima Puluh Kota",
+            "Kab. Lima Puluh Kota"
+          ]
+        },
+        {
+          "name": "Padang Pariaman",
+          "code": "13.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Padang Pariaman",
+            "Kabupaten Padang Pariaman",
+            "Kab. Padang Pariaman"
+          ]
+        },
+        {
+          "name": "Pasaman",
+          "code": "13.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Pasaman",
+            "Kabupaten Pasaman",
+            "Kab. Pasaman"
+          ]
+        },
+        {
+          "name": "Pasaman Barat",
+          "code": "13.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Pasaman Barat",
+            "Kabupaten Pasaman Barat",
+            "Kab. Pasaman Barat"
+          ]
+        },
+        {
+          "name": "Pesisir Selatan",
+          "code": "13.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Pesisir Selatan",
+            "Kabupaten Pesisir Selatan",
+            "Kab. Pesisir Selatan"
+          ]
+        },
+        {
+          "name": "Sijunjung",
+          "code": "13.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Sijunjung",
+            "Kabupaten Sijunjung",
+            "Kab. Sijunjung"
+          ]
+        },
+        {
+          "name": "Solok",
+          "code": "13.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Solok",
+            "Kabupaten Solok",
+            "Kab. Solok"
+          ]
+        },
+        {
+          "name": "Solok Selatan",
+          "code": "13.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Solok Selatan",
+            "Kabupaten Solok Selatan",
+            "Kab. Solok Selatan"
+          ]
+        },
+        {
+          "name": "Tanah Datar",
+          "code": "13.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Tanah Datar",
+            "Kabupaten Tanah Datar",
+            "Kab. Tanah Datar"
+          ]
+        },
+        {
+          "name": "Bukittinggi",
+          "code": "13.71",
+          "type": "kota",
+          "aliases": [
+            "Bukittinggi",
+            "Kota Bukittinggi"
+          ]
+        },
+        {
+          "name": "Padang",
+          "code": "13.72",
+          "type": "kota",
+          "aliases": [
+            "Padang",
+            "Kota Padang"
+          ]
+        },
+        {
+          "name": "Padang Panjang",
+          "code": "13.73",
+          "type": "kota",
+          "aliases": [
+            "Padang Panjang",
+            "Kota Padang Panjang"
+          ]
+        },
+        {
+          "name": "Pariaman",
+          "code": "13.74",
+          "type": "kota",
+          "aliases": [
+            "Pariaman",
+            "Kota Pariaman"
+          ]
+        },
+        {
+          "name": "Payakumbuh",
+          "code": "13.75",
+          "type": "kota",
+          "aliases": [
+            "Payakumbuh",
+            "Kota Payakumbuh"
+          ]
+        },
+        {
+          "name": "Sawahlunto",
+          "code": "13.76",
+          "type": "kota",
+          "aliases": [
+            "Sawahlunto",
+            "Kota Sawahlunto"
+          ]
+        },
+        {
+          "name": "Solok",
+          "code": "13.77",
+          "type": "kota",
+          "aliases": [
+            "Solok",
+            "Kota Solok"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Riau",
+      "code": "14",
+      "aliases": [
+        "Riau"
+      ],
+      "regencies": [
+        {
+          "name": "Bengkalis",
+          "code": "14.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bengkalis",
+            "Kabupaten Bengkalis",
+            "Kab. Bengkalis"
+          ]
+        },
+        {
+          "name": "Indragiri Hilir",
+          "code": "14.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Indragiri Hilir",
+            "Kabupaten Indragiri Hilir",
+            "Kab. Indragiri Hilir"
+          ]
+        },
+        {
+          "name": "Indragiri Hulu",
+          "code": "14.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Indragiri Hulu",
+            "Kabupaten Indragiri Hulu",
+            "Kab. Indragiri Hulu"
+          ]
+        },
+        {
+          "name": "Kampar",
+          "code": "14.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Kampar",
+            "Kabupaten Kampar",
+            "Kab. Kampar"
+          ]
+        },
+        {
+          "name": "Kepulauan Meranti",
+          "code": "14.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Meranti",
+            "Kabupaten Kepulauan Meranti",
+            "Kab. Kepulauan Meranti"
+          ]
+        },
+        {
+          "name": "Kuantan Singingi",
+          "code": "14.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Kuantan Singingi",
+            "Kabupaten Kuantan Singingi",
+            "Kab. Kuantan Singingi"
+          ]
+        },
+        {
+          "name": "Pelalawan",
+          "code": "14.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Pelalawan",
+            "Kabupaten Pelalawan",
+            "Kab. Pelalawan"
+          ]
+        },
+        {
+          "name": "Rokan Hilir",
+          "code": "14.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Rokan Hilir",
+            "Kabupaten Rokan Hilir",
+            "Kab. Rokan Hilir"
+          ]
+        },
+        {
+          "name": "Rokan Hulu",
+          "code": "14.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Rokan Hulu",
+            "Kabupaten Rokan Hulu",
+            "Kab. Rokan Hulu"
+          ]
+        },
+        {
+          "name": "Siak",
+          "code": "14.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Siak",
+            "Kabupaten Siak",
+            "Kab. Siak"
+          ]
+        },
+        {
+          "name": "Dumai",
+          "code": "14.71",
+          "type": "kota",
+          "aliases": [
+            "Dumai",
+            "Kota Dumai"
+          ]
+        },
+        {
+          "name": "Pekanbaru",
+          "code": "14.72",
+          "type": "kota",
+          "aliases": [
+            "Pekanbaru",
+            "Kota Pekanbaru"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jambi",
+      "code": "15",
+      "aliases": [
+        "Jambi"
+      ],
+      "regencies": [
+        {
+          "name": "Batanghari",
+          "code": "15.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Batanghari",
+            "Kabupaten Batanghari",
+            "Kab. Batanghari"
+          ]
+        },
+        {
+          "name": "Bungo",
+          "code": "15.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Bungo",
+            "Kabupaten Bungo",
+            "Kab. Bungo"
+          ]
+        },
+        {
+          "name": "Kerinci",
+          "code": "15.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Kerinci",
+            "Kabupaten Kerinci",
+            "Kab. Kerinci"
+          ]
+        },
+        {
+          "name": "Merangin",
+          "code": "15.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Merangin",
+            "Kabupaten Merangin",
+            "Kab. Merangin"
+          ]
+        },
+        {
+          "name": "Muaro Jambi",
+          "code": "15.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Muaro Jambi",
+            "Kabupaten Muaro Jambi",
+            "Kab. Muaro Jambi"
+          ]
+        },
+        {
+          "name": "Sarolangun",
+          "code": "15.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Sarolangun",
+            "Kabupaten Sarolangun",
+            "Kab. Sarolangun"
+          ]
+        },
+        {
+          "name": "Tanjung Jabung Barat",
+          "code": "15.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Tanjung Jabung Barat",
+            "Kabupaten Tanjung Jabung Barat",
+            "Kab. Tanjung Jabung Barat"
+          ]
+        },
+        {
+          "name": "Tanjung Jabung Timur",
+          "code": "15.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Tanjung Jabung Timur",
+            "Kabupaten Tanjung Jabung Timur",
+            "Kab. Tanjung Jabung Timur"
+          ]
+        },
+        {
+          "name": "Tebo",
+          "code": "15.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Tebo",
+            "Kabupaten Tebo",
+            "Kab. Tebo"
+          ]
+        },
+        {
+          "name": "Jambi",
+          "code": "15.71",
+          "type": "kota",
+          "aliases": [
+            "Jambi",
+            "Kota Jambi"
+          ]
+        },
+        {
+          "name": "Sungai Penuh",
+          "code": "15.72",
+          "type": "kota",
+          "aliases": [
+            "Sungai Penuh",
+            "Kota Sungai Penuh"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sumatera Selatan",
+      "code": "16",
+      "aliases": [
+        "Sumatera Selatan",
+        "Sumsel"
+      ],
+      "regencies": [
+        {
+          "name": "Banyuasin",
+          "code": "16.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Banyuasin",
+            "Kabupaten Banyuasin",
+            "Kab. Banyuasin"
+          ]
+        },
+        {
+          "name": "Empat Lawang",
+          "code": "16.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Empat Lawang",
+            "Kabupaten Empat Lawang",
+            "Kab. Empat Lawang"
+          ]
+        },
+        {
+          "name": "Lahat",
+          "code": "16.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Lahat",
+            "Kabupaten Lahat",
+            "Kab. Lahat"
+          ]
+        },
+        {
+          "name": "Muara Enim",
+          "code": "16.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Muara Enim",
+            "Kabupaten Muara Enim",
+            "Kab. Muara Enim"
+          ]
+        },
+        {
+          "name": "Musi Banyuasin",
+          "code": "16.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Musi Banyuasin",
+            "Kabupaten Musi Banyuasin",
+            "Kab. Musi Banyuasin"
+          ]
+        },
+        {
+          "name": "Musi Rawas",
+          "code": "16.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Musi Rawas",
+            "Kabupaten Musi Rawas",
+            "Kab. Musi Rawas"
+          ]
+        },
+        {
+          "name": "Musi Rawas Utara",
+          "code": "16.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Musi Rawas Utara",
+            "Kabupaten Musi Rawas Utara",
+            "Kab. Musi Rawas Utara"
+          ]
+        },
+        {
+          "name": "Ogan Ilir",
+          "code": "16.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Ogan Ilir",
+            "Kabupaten Ogan Ilir",
+            "Kab. Ogan Ilir"
+          ]
+        },
+        {
+          "name": "Ogan Komering Ilir",
+          "code": "16.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Ogan Komering Ilir",
+            "Kabupaten Ogan Komering Ilir",
+            "Kab. Ogan Komering Ilir"
+          ]
+        },
+        {
+          "name": "Ogan Komering Ulu",
+          "code": "16.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Ogan Komering Ulu",
+            "Kabupaten Ogan Komering Ulu",
+            "Kab. Ogan Komering Ulu"
+          ]
+        },
+        {
+          "name": "Ogan Komering Ulu Selatan",
+          "code": "16.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Ogan Komering Ulu Selatan",
+            "Kabupaten Ogan Komering Ulu Selatan",
+            "Kab. Ogan Komering Ulu Selatan"
+          ]
+        },
+        {
+          "name": "Ogan Komering Ulu Timur",
+          "code": "16.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Ogan Komering Ulu Timur",
+            "Kabupaten Ogan Komering Ulu Timur",
+            "Kab. Ogan Komering Ulu Timur"
+          ]
+        },
+        {
+          "name": "Penukal Abab Lematang Ilir",
+          "code": "16.13",
+          "type": "kabupaten",
+          "aliases": [
+            "Penukal Abab Lematang Ilir",
+            "Kabupaten Penukal Abab Lematang Ilir",
+            "Kab. Penukal Abab Lematang Ilir"
+          ]
+        },
+        {
+          "name": "Lubuklinggau",
+          "code": "16.71",
+          "type": "kota",
+          "aliases": [
+            "Lubuklinggau",
+            "Kota Lubuklinggau"
+          ]
+        },
+        {
+          "name": "Pagar Alam",
+          "code": "16.72",
+          "type": "kota",
+          "aliases": [
+            "Pagar Alam",
+            "Kota Pagar Alam"
+          ]
+        },
+        {
+          "name": "Palembang",
+          "code": "16.73",
+          "type": "kota",
+          "aliases": [
+            "Palembang",
+            "Kota Palembang"
+          ]
+        },
+        {
+          "name": "Prabumulih",
+          "code": "16.74",
+          "type": "kota",
+          "aliases": [
+            "Prabumulih",
+            "Kota Prabumulih"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bengkulu",
+      "code": "17",
+      "aliases": [
+        "Bengkulu"
+      ],
+      "regencies": [
+        {
+          "name": "Bengkulu Selatan",
+          "code": "17.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bengkulu Selatan",
+            "Kabupaten Bengkulu Selatan",
+            "Kab. Bengkulu Selatan"
+          ]
+        },
+        {
+          "name": "Bengkulu Tengah",
+          "code": "17.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Bengkulu Tengah",
+            "Kabupaten Bengkulu Tengah",
+            "Kab. Bengkulu Tengah"
+          ]
+        },
+        {
+          "name": "Bengkulu Utara",
+          "code": "17.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Bengkulu Utara",
+            "Kabupaten Bengkulu Utara",
+            "Kab. Bengkulu Utara"
+          ]
+        },
+        {
+          "name": "Kaur",
+          "code": "17.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Kaur",
+            "Kabupaten Kaur",
+            "Kab. Kaur"
+          ]
+        },
+        {
+          "name": "Kepahiang",
+          "code": "17.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepahiang",
+            "Kabupaten Kepahiang",
+            "Kab. Kepahiang"
+          ]
+        },
+        {
+          "name": "Lebong",
+          "code": "17.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Lebong",
+            "Kabupaten Lebong",
+            "Kab. Lebong"
+          ]
+        },
+        {
+          "name": "Mukomuko",
+          "code": "17.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Mukomuko",
+            "Kabupaten Mukomuko",
+            "Kab. Mukomuko"
+          ]
+        },
+        {
+          "name": "Rejang Lebong",
+          "code": "17.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Rejang Lebong",
+            "Kabupaten Rejang Lebong",
+            "Kab. Rejang Lebong"
+          ]
+        },
+        {
+          "name": "Seluma",
+          "code": "17.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Seluma",
+            "Kabupaten Seluma",
+            "Kab. Seluma"
+          ]
+        },
+        {
+          "name": "Bengkulu",
+          "code": "17.71",
+          "type": "kota",
+          "aliases": [
+            "Bengkulu",
+            "Kota Bengkulu"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kepulauan Bangka Belitung",
+      "code": "19",
+      "aliases": [
+        "Kepulauan Bangka Belitung",
+        "Bangka Belitung",
+        "Babel"
+      ],
+      "regencies": [
+        {
+          "name": "Bangka",
+          "code": "19.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bangka",
+            "Kabupaten Bangka",
+            "Kab. Bangka"
+          ]
+        },
+        {
+          "name": "Bangka Barat",
+          "code": "19.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Bangka Barat",
+            "Kabupaten Bangka Barat",
+            "Kab. Bangka Barat"
+          ]
+        },
+        {
+          "name": "Bangka Selatan",
+          "code": "19.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Bangka Selatan",
+            "Kabupaten Bangka Selatan",
+            "Kab. Bangka Selatan"
+          ]
+        },
+        {
+          "name": "Bangka Tengah",
+          "code": "19.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Bangka Tengah",
+            "Kabupaten Bangka Tengah",
+            "Kab. Bangka Tengah"
+          ]
+        },
+        {
+          "name": "Belitung",
+          "code": "19.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Belitung",
+            "Kabupaten Belitung",
+            "Kab. Belitung"
+          ]
+        },
+        {
+          "name": "Belitung Timur",
+          "code": "19.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Belitung Timur",
+            "Kabupaten Belitung Timur",
+            "Kab. Belitung Timur"
+          ]
+        },
+        {
+          "name": "Pangkalpinang",
+          "code": "19.71",
+          "type": "kota",
+          "aliases": [
+            "Pangkalpinang",
+            "Kota Pangkalpinang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kepulauan Riau",
+      "code": "21",
+      "aliases": [
+        "Kepulauan Riau",
+        "Kepri"
+      ],
+      "regencies": [
+        {
+          "name": "Bintan",
+          "code": "21.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bintan",
+            "Kabupaten Bintan",
+            "Kab. Bintan"
+          ]
+        },
+        {
+          "name": "Karimun",
+          "code": "21.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Karimun",
+            "Kabupaten Karimun",
+            "Kab. Karimun"
+          ]
+        },
+        {
+          "name": "Kepulauan Anambas",
+          "code": "21.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Anambas",
+            "Kabupaten Kepulauan Anambas",
+            "Kab. Kepulauan Anambas"
+          ]
+        },
+        {
+          "name": "Lingga",
+          "code": "21.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Lingga",
+            "Kabupaten Lingga",
+            "Kab. Lingga"
+          ]
+        },
+        {
+          "name": "Natuna",
+          "code": "21.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Natuna",
+            "Kabupaten Natuna",
+            "Kab. Natuna"
+          ]
+        },
+        {
+          "name": "Batam",
+          "code": "21.71",
+          "type": "kota",
+          "aliases": [
+            "Batam",
+            "Kota Batam"
+          ]
+        },
+        {
+          "name": "Tanjungpinang",
+          "code": "21.72",
+          "type": "kota",
+          "aliases": [
+            "Tanjungpinang",
+            "Kota Tanjungpinang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DKI Jakarta",
+      "code": "31",
+      "aliases": [
+        "DKI Jakarta",
+        "Jakarta",
+        "Daerah Khusus Ibukota Jakarta",
+        "Jakarta Raya"
+      ],
+      "regencies": [
+        {
+          "name": "Kepulauan Seribu",
+          "code": "31.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Seribu",
+            "Kabupaten Kepulauan Seribu",
+            "Kab. Kepulauan Seribu"
+          ]
+        },
+        {
+          "name": "Jakarta Barat",
+          "code": "31.71",
+          "type": "kota",
+          "aliases": [
+            "Jakarta Barat",
+            "Kota Jakarta Barat",
+            "Jakbar"
+          ]
+        },
+        {
+          "name": "Jakarta Pusat",
+          "code": "31.72",
+          "type": "kota",
+          "aliases": [
+            "Jakarta Pusat",
+            "Kota Jakarta Pusat",
+            "Jakpus"
+          ]
+        },
+        {
+          "name": "Jakarta Selatan",
+          "code": "31.73",
+          "type": "kota",
+          "aliases": [
+            "Jakarta Selatan",
+            "Kota Jakarta Selatan",
+            "Jaksel"
+          ]
+        },
+        {
+          "name": "Jakarta Timur",
+          "code": "31.74",
+          "type": "kota",
+          "aliases": [
+            "Jakarta Timur",
+            "Kota Jakarta Timur",
+            "Jaktim"
+          ]
+        },
+        {
+          "name": "Jakarta Utara",
+          "code": "31.75",
+          "type": "kota",
+          "aliases": [
+            "Jakarta Utara",
+            "Kota Jakarta Utara",
+            "Jakut"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jawa Barat",
+      "code": "32",
+      "aliases": [
+        "Jawa Barat",
+        "Jabar"
+      ],
+      "regencies": [
+        {
+          "name": "Bandung",
+          "code": "32.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bandung",
+            "Kabupaten Bandung",
+            "Kab. Bandung"
+          ]
+        },
+        {
+          "name": "Bandung Barat",
+          "code": "32.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Bandung Barat",
+            "Kabupaten Bandung Barat",
+            "Kab. Bandung Barat"
+          ]
+        },
+        {
+          "name": "Bekasi",
+          "code": "32.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Bekasi",
+            "Kabupaten Bekasi",
+            "Kab. Bekasi"
+          ]
+        },
+        {
+          "name": "Bogor",
+          "code": "32.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Bogor",
+            "Kabupaten Bogor",
+            "Kab. Bogor"
+          ]
+        },
+        {
+          "name": "Ciamis",
+          "code": "32.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Ciamis",
+            "Kabupaten Ciamis",
+            "Kab. Ciamis"
+          ]
+        },
+        {
+          "name": "Cianjur",
+          "code": "32.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Cianjur",
+            "Kabupaten Cianjur",
+            "Kab. Cianjur"
+          ]
+        },
+        {
+          "name": "Cirebon",
+          "code": "32.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Cirebon",
+            "Kabupaten Cirebon",
+            "Kab. Cirebon"
+          ]
+        },
+        {
+          "name": "Garut",
+          "code": "32.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Garut",
+            "Kabupaten Garut",
+            "Kab. Garut"
+          ]
+        },
+        {
+          "name": "Indramayu",
+          "code": "32.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Indramayu",
+            "Kabupaten Indramayu",
+            "Kab. Indramayu"
+          ]
+        },
+        {
+          "name": "Karawang",
+          "code": "32.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Karawang",
+            "Kabupaten Karawang",
+            "Kab. Karawang"
+          ]
+        },
+        {
+          "name": "Kuningan",
+          "code": "32.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Kuningan",
+            "Kabupaten Kuningan",
+            "Kab. Kuningan"
+          ]
+        },
+        {
+          "name": "Majalengka",
+          "code": "32.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Majalengka",
+            "Kabupaten Majalengka",
+            "Kab. Majalengka"
+          ]
+        },
+        {
+          "name": "Pangandaran",
+          "code": "32.13",
+          "type": "kabupaten",
+          "aliases": [
+            "Pangandaran",
+            "Kabupaten Pangandaran",
+            "Kab. Pangandaran"
+          ]
+        },
+        {
+          "name": "Purwakarta",
+          "code": "32.14",
+          "type": "kabupaten",
+          "aliases": [
+            "Purwakarta",
+            "Kabupaten Purwakarta",
+            "Kab. Purwakarta"
+          ]
+        },
+        {
+          "name": "Subang",
+          "code": "32.15",
+          "type": "kabupaten",
+          "aliases": [
+            "Subang",
+            "Kabupaten Subang",
+            "Kab. Subang"
+          ]
+        },
+        {
+          "name": "Sukabumi",
+          "code": "32.16",
+          "type": "kabupaten",
+          "aliases": [
+            "Sukabumi",
+            "Kabupaten Sukabumi",
+            "Kab. Sukabumi"
+          ]
+        },
+        {
+          "name": "Sumedang",
+          "code": "32.17",
+          "type": "kabupaten",
+          "aliases": [
+            "Sumedang",
+            "Kabupaten Sumedang",
+            "Kab. Sumedang"
+          ]
+        },
+        {
+          "name": "Tasikmalaya",
+          "code": "32.18",
+          "type": "kabupaten",
+          "aliases": [
+            "Tasikmalaya",
+            "Kabupaten Tasikmalaya",
+            "Kab. Tasikmalaya"
+          ]
+        },
+        {
+          "name": "Bandung",
+          "code": "32.71",
+          "type": "kota",
+          "aliases": [
+            "Bandung",
+            "Kota Bandung"
+          ]
+        },
+        {
+          "name": "Banjar",
+          "code": "32.72",
+          "type": "kota",
+          "aliases": [
+            "Banjar",
+            "Kota Banjar"
+          ]
+        },
+        {
+          "name": "Bekasi",
+          "code": "32.73",
+          "type": "kota",
+          "aliases": [
+            "Bekasi",
+            "Kota Bekasi"
+          ]
+        },
+        {
+          "name": "Bogor",
+          "code": "32.74",
+          "type": "kota",
+          "aliases": [
+            "Bogor",
+            "Kota Bogor"
+          ]
+        },
+        {
+          "name": "Cimahi",
+          "code": "32.75",
+          "type": "kota",
+          "aliases": [
+            "Cimahi",
+            "Kota Cimahi"
+          ]
+        },
+        {
+          "name": "Cirebon",
+          "code": "32.76",
+          "type": "kota",
+          "aliases": [
+            "Cirebon",
+            "Kota Cirebon"
+          ]
+        },
+        {
+          "name": "Depok",
+          "code": "32.77",
+          "type": "kota",
+          "aliases": [
+            "Depok",
+            "Kota Depok"
+          ]
+        },
+        {
+          "name": "Sukabumi",
+          "code": "32.78",
+          "type": "kota",
+          "aliases": [
+            "Sukabumi",
+            "Kota Sukabumi"
+          ]
+        },
+        {
+          "name": "Tasikmalaya",
+          "code": "32.79",
+          "type": "kota",
+          "aliases": [
+            "Tasikmalaya",
+            "Kota Tasikmalaya"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jawa Tengah",
+      "code": "33",
+      "aliases": [
+        "Jawa Tengah",
+        "Jateng"
+      ],
+      "regencies": [
+        {
+          "name": "Banjarnegara",
+          "code": "33.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Banjarnegara",
+            "Kabupaten Banjarnegara",
+            "Kab. Banjarnegara"
+          ]
+        },
+        {
+          "name": "Banyumas",
+          "code": "33.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Banyumas",
+            "Kabupaten Banyumas",
+            "Kab. Banyumas"
+          ]
+        },
+        {
+          "name": "Batang",
+          "code": "33.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Batang",
+            "Kabupaten Batang",
+            "Kab. Batang"
+          ]
+        },
+        {
+          "name": "Blora",
+          "code": "33.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Blora",
+            "Kabupaten Blora",
+            "Kab. Blora"
+          ]
+        },
+        {
+          "name": "Boyolali",
+          "code": "33.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Boyolali",
+            "Kabupaten Boyolali",
+            "Kab. Boyolali"
+          ]
+        },
+        {
+          "name": "Brebes",
+          "code": "33.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Brebes",
+            "Kabupaten Brebes",
+            "Kab. Brebes"
+          ]
+        },
+        {
+          "name": "Cilacap",
+          "code": "33.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Cilacap",
+            "Kabupaten Cilacap",
+            "Kab. Cilacap"
+          ]
+        },
+        {
+          "name": "Demak",
+          "code": "33.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Demak",
+            "Kabupaten Demak",
+            "Kab. Demak"
+          ]
+        },
+        {
+          "name": "Grobogan",
+          "code": "33.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Grobogan",
+            "Kabupaten Grobogan",
+            "Kab. Grobogan"
+          ]
+        },
+        {
+          "name": "Jepara",
+          "code": "33.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Jepara",
+            "Kabupaten Jepara",
+            "Kab. Jepara"
+          ]
+        },
+        {
+          "name": "Karanganyar",
+          "code": "33.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Karanganyar",
+            "Kabupaten Karanganyar",
+            "Kab. Karanganyar"
+          ]
+        },
+        {
+          "name": "Kebumen",
+          "code": "33.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Kebumen",
+            "Kabupaten Kebumen",
+            "Kab. Kebumen"
+          ]
+        },
+        {
+          "name": "Kendal",
+          "code": "33.13",
+          "type": "kabupaten",
+          "aliases": [
+            "Kendal",
+            "Kabupaten Kendal",
+            "Kab. Kendal"
+          ]
+        },
+        {
+          "name": "Klaten",
+          "code": "33.14",
+          "type": "kabupaten",
+          "aliases": [
+            "Klaten",
+            "Kabupaten Klaten",
+            "Kab. Klaten"
+          ]
+        },
+        {
+          "name": "Kudus",
+          "code": "33.15",
+          "type": "kabupaten",
+          "aliases": [
+            "Kudus",
+            "Kabupaten Kudus",
+            "Kab. Kudus"
+          ]
+        },
+        {
+          "name": "Magelang",
+          "code": "33.16",
+          "type": "kabupaten",
+          "aliases": [
+            "Magelang",
+            "Kabupaten Magelang",
+            "Kab. Magelang"
+          ]
+        },
+        {
+          "name": "Pati",
+          "code": "33.17",
+          "type": "kabupaten",
+          "aliases": [
+            "Pati",
+            "Kabupaten Pati",
+            "Kab. Pati"
+          ]
+        },
+        {
+          "name": "Pekalongan",
+          "code": "33.18",
+          "type": "kabupaten",
+          "aliases": [
+            "Pekalongan",
+            "Kabupaten Pekalongan",
+            "Kab. Pekalongan"
+          ]
+        },
+        {
+          "name": "Pemalang",
+          "code": "33.19",
+          "type": "kabupaten",
+          "aliases": [
+            "Pemalang",
+            "Kabupaten Pemalang",
+            "Kab. Pemalang"
+          ]
+        },
+        {
+          "name": "Purbalingga",
+          "code": "33.20",
+          "type": "kabupaten",
+          "aliases": [
+            "Purbalingga",
+            "Kabupaten Purbalingga",
+            "Kab. Purbalingga"
+          ]
+        },
+        {
+          "name": "Purworejo",
+          "code": "33.21",
+          "type": "kabupaten",
+          "aliases": [
+            "Purworejo",
+            "Kabupaten Purworejo",
+            "Kab. Purworejo"
+          ]
+        },
+        {
+          "name": "Rembang",
+          "code": "33.22",
+          "type": "kabupaten",
+          "aliases": [
+            "Rembang",
+            "Kabupaten Rembang",
+            "Kab. Rembang"
+          ]
+        },
+        {
+          "name": "Semarang",
+          "code": "33.23",
+          "type": "kabupaten",
+          "aliases": [
+            "Semarang",
+            "Kabupaten Semarang",
+            "Kab. Semarang"
+          ]
+        },
+        {
+          "name": "Sragen",
+          "code": "33.24",
+          "type": "kabupaten",
+          "aliases": [
+            "Sragen",
+            "Kabupaten Sragen",
+            "Kab. Sragen"
+          ]
+        },
+        {
+          "name": "Sukoharjo",
+          "code": "33.25",
+          "type": "kabupaten",
+          "aliases": [
+            "Sukoharjo",
+            "Kabupaten Sukoharjo",
+            "Kab. Sukoharjo"
+          ]
+        },
+        {
+          "name": "Tegal",
+          "code": "33.26",
+          "type": "kabupaten",
+          "aliases": [
+            "Tegal",
+            "Kabupaten Tegal",
+            "Kab. Tegal"
+          ]
+        },
+        {
+          "name": "Temanggung",
+          "code": "33.27",
+          "type": "kabupaten",
+          "aliases": [
+            "Temanggung",
+            "Kabupaten Temanggung",
+            "Kab. Temanggung"
+          ]
+        },
+        {
+          "name": "Wonogiri",
+          "code": "33.28",
+          "type": "kabupaten",
+          "aliases": [
+            "Wonogiri",
+            "Kabupaten Wonogiri",
+            "Kab. Wonogiri"
+          ]
+        },
+        {
+          "name": "Wonosobo",
+          "code": "33.29",
+          "type": "kabupaten",
+          "aliases": [
+            "Wonosobo",
+            "Kabupaten Wonosobo",
+            "Kab. Wonosobo"
+          ]
+        },
+        {
+          "name": "Magelang",
+          "code": "33.71",
+          "type": "kota",
+          "aliases": [
+            "Magelang",
+            "Kota Magelang"
+          ]
+        },
+        {
+          "name": "Pekalongan",
+          "code": "33.72",
+          "type": "kota",
+          "aliases": [
+            "Pekalongan",
+            "Kota Pekalongan"
+          ]
+        },
+        {
+          "name": "Salatiga",
+          "code": "33.73",
+          "type": "kota",
+          "aliases": [
+            "Salatiga",
+            "Kota Salatiga"
+          ]
+        },
+        {
+          "name": "Semarang",
+          "code": "33.74",
+          "type": "kota",
+          "aliases": [
+            "Semarang",
+            "Kota Semarang"
+          ]
+        },
+        {
+          "name": "Surakarta",
+          "code": "33.75",
+          "type": "kota",
+          "aliases": [
+            "Surakarta",
+            "Kota Surakarta"
+          ]
+        },
+        {
+          "name": "Tegal",
+          "code": "33.76",
+          "type": "kota",
+          "aliases": [
+            "Tegal",
+            "Kota Tegal"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DI Yogyakarta",
+      "code": "34",
+      "aliases": [
+        "DI Yogyakarta",
+        "Daerah Istimewa Yogyakarta",
+        "DIY",
+        "Yogyakarta",
+        "Jogja",
+        "Jogjakarta"
+      ],
+      "regencies": [
+        {
+          "name": "Bantul",
+          "code": "34.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bantul",
+            "Kabupaten Bantul",
+            "Kab. Bantul"
+          ]
+        },
+        {
+          "name": "Gunungkidul",
+          "code": "34.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Gunungkidul",
+            "Kabupaten Gunungkidul",
+            "Kab. Gunungkidul"
+          ]
+        },
+        {
+          "name": "Kulon Progo",
+          "code": "34.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Kulon Progo",
+            "Kabupaten Kulon Progo",
+            "Kab. Kulon Progo"
+          ]
+        },
+        {
+          "name": "Sleman",
+          "code": "34.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Sleman",
+            "Kabupaten Sleman",
+            "Kab. Sleman"
+          ]
+        },
+        {
+          "name": "Yogyakarta",
+          "code": "34.71",
+          "type": "kota",
+          "aliases": [
+            "Yogyakarta",
+            "Kota Yogyakarta"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jawa Timur",
+      "code": "35",
+      "aliases": [
+        "Jawa Timur",
+        "Jatim"
+      ],
+      "regencies": [
+        {
+          "name": "Bangkalan",
+          "code": "35.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bangkalan",
+            "Kabupaten Bangkalan",
+            "Kab. Bangkalan"
+          ]
+        },
+        {
+          "name": "Banyuwangi",
+          "code": "35.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Banyuwangi",
+            "Kabupaten Banyuwangi",
+            "Kab. Banyuwangi"
+          ]
+        },
+        {
+          "name": "Blitar",
+          "code": "35.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Blitar",
+            "Kabupaten Blitar",
+            "Kab. Blitar"
+          ]
+        },
+        {
+          "name": "Bojonegoro",
+          "code": "35.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Bojonegoro",
+            "Kabupaten Bojonegoro",
+            "Kab. Bojonegoro"
+          ]
+        },
+        {
+          "name": "Bondowoso",
+          "code": "35.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Bondowoso",
+            "Kabupaten Bondowoso",
+            "Kab. Bondowoso"
+          ]
+        },
+        {
+          "name": "Gresik",
+          "code": "35.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Gresik",
+            "Kabupaten Gresik",
+            "Kab. Gresik"
+          ]
+        },
+        {
+          "name": "Jember",
+          "code": "35.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Jember",
+            "Kabupaten Jember",
+            "Kab. Jember"
+          ]
+        },
+        {
+          "name": "Jombang",
+          "code": "35.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Jombang",
+            "Kabupaten Jombang",
+            "Kab. Jombang"
+          ]
+        },
+        {
+          "name": "Kediri",
+          "code": "35.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Kediri",
+            "Kabupaten Kediri",
+            "Kab. Kediri"
+          ]
+        },
+        {
+          "name": "Lamongan",
+          "code": "35.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Lamongan",
+            "Kabupaten Lamongan",
+            "Kab. Lamongan"
+          ]
+        },
+        {
+          "name": "Lumajang",
+          "code": "35.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Lumajang",
+            "Kabupaten Lumajang",
+            "Kab. Lumajang"
+          ]
+        },
+        {
+          "name": "Madiun",
+          "code": "35.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Madiun",
+            "Kabupaten Madiun",
+            "Kab. Madiun"
+          ]
+        },
+        {
+          "name": "Magetan",
+          "code": "35.13",
+          "type": "kabupaten",
+          "aliases": [
+            "Magetan",
+            "Kabupaten Magetan",
+            "Kab. Magetan"
+          ]
+        },
+        {
+          "name": "Malang",
+          "code": "35.14",
+          "type": "kabupaten",
+          "aliases": [
+            "Malang",
+            "Kabupaten Malang",
+            "Kab. Malang"
+          ]
+        },
+        {
+          "name": "Mojokerto",
+          "code": "35.15",
+          "type": "kabupaten",
+          "aliases": [
+            "Mojokerto",
+            "Kabupaten Mojokerto",
+            "Kab. Mojokerto"
+          ]
+        },
+        {
+          "name": "Nganjuk",
+          "code": "35.16",
+          "type": "kabupaten",
+          "aliases": [
+            "Nganjuk",
+            "Kabupaten Nganjuk",
+            "Kab. Nganjuk"
+          ]
+        },
+        {
+          "name": "Ngawi",
+          "code": "35.17",
+          "type": "kabupaten",
+          "aliases": [
+            "Ngawi",
+            "Kabupaten Ngawi",
+            "Kab. Ngawi"
+          ]
+        },
+        {
+          "name": "Pacitan",
+          "code": "35.18",
+          "type": "kabupaten",
+          "aliases": [
+            "Pacitan",
+            "Kabupaten Pacitan",
+            "Kab. Pacitan"
+          ]
+        },
+        {
+          "name": "Pamekasan",
+          "code": "35.19",
+          "type": "kabupaten",
+          "aliases": [
+            "Pamekasan",
+            "Kabupaten Pamekasan",
+            "Kab. Pamekasan"
+          ]
+        },
+        {
+          "name": "Pasuruan",
+          "code": "35.20",
+          "type": "kabupaten",
+          "aliases": [
+            "Pasuruan",
+            "Kabupaten Pasuruan",
+            "Kab. Pasuruan"
+          ]
+        },
+        {
+          "name": "Ponorogo",
+          "code": "35.21",
+          "type": "kabupaten",
+          "aliases": [
+            "Ponorogo",
+            "Kabupaten Ponorogo",
+            "Kab. Ponorogo"
+          ]
+        },
+        {
+          "name": "Probolinggo",
+          "code": "35.22",
+          "type": "kabupaten",
+          "aliases": [
+            "Probolinggo",
+            "Kabupaten Probolinggo",
+            "Kab. Probolinggo"
+          ]
+        },
+        {
+          "name": "Sampang",
+          "code": "35.23",
+          "type": "kabupaten",
+          "aliases": [
+            "Sampang",
+            "Kabupaten Sampang",
+            "Kab. Sampang"
+          ]
+        },
+        {
+          "name": "Sidoarjo",
+          "code": "35.24",
+          "type": "kabupaten",
+          "aliases": [
+            "Sidoarjo",
+            "Kabupaten Sidoarjo",
+            "Kab. Sidoarjo"
+          ]
+        },
+        {
+          "name": "Situbondo",
+          "code": "35.25",
+          "type": "kabupaten",
+          "aliases": [
+            "Situbondo",
+            "Kabupaten Situbondo",
+            "Kab. Situbondo"
+          ]
+        },
+        {
+          "name": "Sumenep",
+          "code": "35.26",
+          "type": "kabupaten",
+          "aliases": [
+            "Sumenep",
+            "Kabupaten Sumenep",
+            "Kab. Sumenep"
+          ]
+        },
+        {
+          "name": "Trenggalek",
+          "code": "35.27",
+          "type": "kabupaten",
+          "aliases": [
+            "Trenggalek",
+            "Kabupaten Trenggalek",
+            "Kab. Trenggalek"
+          ]
+        },
+        {
+          "name": "Tuban",
+          "code": "35.28",
+          "type": "kabupaten",
+          "aliases": [
+            "Tuban",
+            "Kabupaten Tuban",
+            "Kab. Tuban"
+          ]
+        },
+        {
+          "name": "Tulungagung",
+          "code": "35.29",
+          "type": "kabupaten",
+          "aliases": [
+            "Tulungagung",
+            "Kabupaten Tulungagung",
+            "Kab. Tulungagung"
+          ]
+        },
+        {
+          "name": "Batu",
+          "code": "35.71",
+          "type": "kota",
+          "aliases": [
+            "Batu",
+            "Kota Batu"
+          ]
+        },
+        {
+          "name": "Blitar",
+          "code": "35.72",
+          "type": "kota",
+          "aliases": [
+            "Blitar",
+            "Kota Blitar"
+          ]
+        },
+        {
+          "name": "Kediri",
+          "code": "35.73",
+          "type": "kota",
+          "aliases": [
+            "Kediri",
+            "Kota Kediri"
+          ]
+        },
+        {
+          "name": "Madiun",
+          "code": "35.74",
+          "type": "kota",
+          "aliases": [
+            "Madiun",
+            "Kota Madiun"
+          ]
+        },
+        {
+          "name": "Malang",
+          "code": "35.75",
+          "type": "kota",
+          "aliases": [
+            "Malang",
+            "Kota Malang"
+          ]
+        },
+        {
+          "name": "Mojokerto",
+          "code": "35.76",
+          "type": "kota",
+          "aliases": [
+            "Mojokerto",
+            "Kota Mojokerto"
+          ]
+        },
+        {
+          "name": "Pasuruan",
+          "code": "35.77",
+          "type": "kota",
+          "aliases": [
+            "Pasuruan",
+            "Kota Pasuruan"
+          ]
+        },
+        {
+          "name": "Probolinggo",
+          "code": "35.78",
+          "type": "kota",
+          "aliases": [
+            "Probolinggo",
+            "Kota Probolinggo"
+          ]
+        },
+        {
+          "name": "Surabaya",
+          "code": "35.79",
+          "type": "kota",
+          "aliases": [
+            "Surabaya",
+            "Kota Surabaya"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Banten",
+      "code": "36",
+      "aliases": [
+        "Banten"
+      ],
+      "regencies": [
+        {
+          "name": "Lebak",
+          "code": "36.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Lebak",
+            "Kabupaten Lebak",
+            "Kab. Lebak"
+          ]
+        },
+        {
+          "name": "Pandeglang",
+          "code": "36.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Pandeglang",
+            "Kabupaten Pandeglang",
+            "Kab. Pandeglang"
+          ]
+        },
+        {
+          "name": "Serang",
+          "code": "36.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Serang",
+            "Kabupaten Serang",
+            "Kab. Serang"
+          ]
+        },
+        {
+          "name": "Tangerang",
+          "code": "36.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Tangerang",
+            "Kabupaten Tangerang",
+            "Kab. Tangerang"
+          ]
+        },
+        {
+          "name": "Cilegon",
+          "code": "36.71",
+          "type": "kota",
+          "aliases": [
+            "Cilegon",
+            "Kota Cilegon"
+          ]
+        },
+        {
+          "name": "Serang",
+          "code": "36.72",
+          "type": "kota",
+          "aliases": [
+            "Serang",
+            "Kota Serang"
+          ]
+        },
+        {
+          "name": "Tangerang",
+          "code": "36.73",
+          "type": "kota",
+          "aliases": [
+            "Tangerang",
+            "Kota Tangerang"
+          ]
+        },
+        {
+          "name": "Tangerang Selatan",
+          "code": "36.74",
+          "type": "kota",
+          "aliases": [
+            "Tangerang Selatan",
+            "Kota Tangerang Selatan"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bali",
+      "code": "51",
+      "aliases": [
+        "Bali"
+      ],
+      "regencies": [
+        {
+          "name": "Badung",
+          "code": "51.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Badung",
+            "Kabupaten Badung",
+            "Kab. Badung"
+          ]
+        },
+        {
+          "name": "Bangli",
+          "code": "51.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Bangli",
+            "Kabupaten Bangli",
+            "Kab. Bangli"
+          ]
+        },
+        {
+          "name": "Buleleng",
+          "code": "51.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Buleleng",
+            "Kabupaten Buleleng",
+            "Kab. Buleleng"
+          ]
+        },
+        {
+          "name": "Gianyar",
+          "code": "51.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Gianyar",
+            "Kabupaten Gianyar",
+            "Kab. Gianyar"
+          ]
+        },
+        {
+          "name": "Jembrana",
+          "code": "51.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Jembrana",
+            "Kabupaten Jembrana",
+            "Kab. Jembrana"
+          ]
+        },
+        {
+          "name": "Karangasem",
+          "code": "51.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Karangasem",
+            "Kabupaten Karangasem",
+            "Kab. Karangasem"
+          ]
+        },
+        {
+          "name": "Klungkung",
+          "code": "51.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Klungkung",
+            "Kabupaten Klungkung",
+            "Kab. Klungkung"
+          ]
+        },
+        {
+          "name": "Tabanan",
+          "code": "51.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Tabanan",
+            "Kabupaten Tabanan",
+            "Kab. Tabanan"
+          ]
+        },
+        {
+          "name": "Denpasar",
+          "code": "51.71",
+          "type": "kota",
+          "aliases": [
+            "Denpasar",
+            "Kota Denpasar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nusa Tenggara Barat",
+      "code": "52",
+      "aliases": [
+        "Nusa Tenggara Barat",
+        "NTB"
+      ],
+      "regencies": [
+        {
+          "name": "Bima",
+          "code": "52.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bima",
+            "Kabupaten Bima",
+            "Kab. Bima"
+          ]
+        },
+        {
+          "name": "Dompu",
+          "code": "52.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Dompu",
+            "Kabupaten Dompu",
+            "Kab. Dompu"
+          ]
+        },
+        {
+          "name": "Lombok Barat",
+          "code": "52.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Lombok Barat",
+            "Kabupaten Lombok Barat",
+            "Kab. Lombok Barat"
+          ]
+        },
+        {
+          "name": "Lombok Tengah",
+          "code": "52.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Lombok Tengah",
+            "Kabupaten Lombok Tengah",
+            "Kab. Lombok Tengah"
+          ]
+        },
+        {
+          "name": "Lombok Timur",
+          "code": "52.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Lombok Timur",
+            "Kabupaten Lombok Timur",
+            "Kab. Lombok Timur"
+          ]
+        },
+        {
+          "name": "Lombok Utara",
+          "code": "52.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Lombok Utara",
+            "Kabupaten Lombok Utara",
+            "Kab. Lombok Utara"
+          ]
+        },
+        {
+          "name": "Sumbawa",
+          "code": "52.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Sumbawa",
+            "Kabupaten Sumbawa",
+            "Kab. Sumbawa"
+          ]
+        },
+        {
+          "name": "Sumbawa Barat",
+          "code": "52.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Sumbawa Barat",
+            "Kabupaten Sumbawa Barat",
+            "Kab. Sumbawa Barat"
+          ]
+        },
+        {
+          "name": "Bima",
+          "code": "52.71",
+          "type": "kota",
+          "aliases": [
+            "Bima",
+            "Kota Bima"
+          ]
+        },
+        {
+          "name": "Mataram",
+          "code": "52.72",
+          "type": "kota",
+          "aliases": [
+            "Mataram",
+            "Kota Mataram"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nusa Tenggara Timur",
+      "code": "53",
+      "aliases": [
+        "Nusa Tenggara Timur",
+        "NTT"
+      ],
+      "regencies": [
+        {
+          "name": "Alor",
+          "code": "53.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Alor",
+            "Kabupaten Alor",
+            "Kab. Alor"
+          ]
+        },
+        {
+          "name": "Belu",
+          "code": "53.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Belu",
+            "Kabupaten Belu",
+            "Kab. Belu"
+          ]
+        },
+        {
+          "name": "Ende",
+          "code": "53.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Ende",
+            "Kabupaten Ende",
+            "Kab. Ende"
+          ]
+        },
+        {
+          "name": "Flores Timur",
+          "code": "53.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Flores Timur",
+            "Kabupaten Flores Timur",
+            "Kab. Flores Timur"
+          ]
+        },
+        {
+          "name": "Kupang",
+          "code": "53.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Kupang",
+            "Kabupaten Kupang",
+            "Kab. Kupang"
+          ]
+        },
+        {
+          "name": "Lembata",
+          "code": "53.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Lembata",
+            "Kabupaten Lembata",
+            "Kab. Lembata"
+          ]
+        },
+        {
+          "name": "Malaka",
+          "code": "53.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Malaka",
+            "Kabupaten Malaka",
+            "Kab. Malaka"
+          ]
+        },
+        {
+          "name": "Manggarai",
+          "code": "53.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Manggarai",
+            "Kabupaten Manggarai",
+            "Kab. Manggarai"
+          ]
+        },
+        {
+          "name": "Manggarai Barat",
+          "code": "53.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Manggarai Barat",
+            "Kabupaten Manggarai Barat",
+            "Kab. Manggarai Barat"
+          ]
+        },
+        {
+          "name": "Manggarai Timur",
+          "code": "53.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Manggarai Timur",
+            "Kabupaten Manggarai Timur",
+            "Kab. Manggarai Timur"
+          ]
+        },
+        {
+          "name": "Nagekeo",
+          "code": "53.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Nagekeo",
+            "Kabupaten Nagekeo",
+            "Kab. Nagekeo"
+          ]
+        },
+        {
+          "name": "Ngada",
+          "code": "53.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Ngada",
+            "Kabupaten Ngada",
+            "Kab. Ngada"
+          ]
+        },
+        {
+          "name": "Rote Ndao",
+          "code": "53.13",
+          "type": "kabupaten",
+          "aliases": [
+            "Rote Ndao",
+            "Kabupaten Rote Ndao",
+            "Kab. Rote Ndao"
+          ]
+        },
+        {
+          "name": "Sabu Raijua",
+          "code": "53.14",
+          "type": "kabupaten",
+          "aliases": [
+            "Sabu Raijua",
+            "Kabupaten Sabu Raijua",
+            "Kab. Sabu Raijua"
+          ]
+        },
+        {
+          "name": "Sikka",
+          "code": "53.15",
+          "type": "kabupaten",
+          "aliases": [
+            "Sikka",
+            "Kabupaten Sikka",
+            "Kab. Sikka"
+          ]
+        },
+        {
+          "name": "Sumba Barat",
+          "code": "53.16",
+          "type": "kabupaten",
+          "aliases": [
+            "Sumba Barat",
+            "Kabupaten Sumba Barat",
+            "Kab. Sumba Barat"
+          ]
+        },
+        {
+          "name": "Sumba Barat Daya",
+          "code": "53.17",
+          "type": "kabupaten",
+          "aliases": [
+            "Sumba Barat Daya",
+            "Kabupaten Sumba Barat Daya",
+            "Kab. Sumba Barat Daya"
+          ]
+        },
+        {
+          "name": "Sumba Tengah",
+          "code": "53.18",
+          "type": "kabupaten",
+          "aliases": [
+            "Sumba Tengah",
+            "Kabupaten Sumba Tengah",
+            "Kab. Sumba Tengah"
+          ]
+        },
+        {
+          "name": "Sumba Timur",
+          "code": "53.19",
+          "type": "kabupaten",
+          "aliases": [
+            "Sumba Timur",
+            "Kabupaten Sumba Timur",
+            "Kab. Sumba Timur"
+          ]
+        },
+        {
+          "name": "Timor Tengah Selatan",
+          "code": "53.20",
+          "type": "kabupaten",
+          "aliases": [
+            "Timor Tengah Selatan",
+            "Kabupaten Timor Tengah Selatan",
+            "Kab. Timor Tengah Selatan"
+          ]
+        },
+        {
+          "name": "Timor Tengah Utara",
+          "code": "53.21",
+          "type": "kabupaten",
+          "aliases": [
+            "Timor Tengah Utara",
+            "Kabupaten Timor Tengah Utara",
+            "Kab. Timor Tengah Utara"
+          ]
+        },
+        {
+          "name": "Kupang",
+          "code": "53.71",
+          "type": "kota",
+          "aliases": [
+            "Kupang",
+            "Kota Kupang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Barat",
+      "code": "61",
+      "aliases": [
+        "Kalimantan Barat",
+        "Kalbar"
+      ],
+      "regencies": [
+        {
+          "name": "Bengkayang",
+          "code": "61.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bengkayang",
+            "Kabupaten Bengkayang",
+            "Kab. Bengkayang"
+          ]
+        },
+        {
+          "name": "Kapuas Hulu",
+          "code": "61.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Kapuas Hulu",
+            "Kabupaten Kapuas Hulu",
+            "Kab. Kapuas Hulu"
+          ]
+        },
+        {
+          "name": "Kayong Utara",
+          "code": "61.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Kayong Utara",
+            "Kabupaten Kayong Utara",
+            "Kab. Kayong Utara"
+          ]
+        },
+        {
+          "name": "Ketapang",
+          "code": "61.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Ketapang",
+            "Kabupaten Ketapang",
+            "Kab. Ketapang"
+          ]
+        },
+        {
+          "name": "Kubu Raya",
+          "code": "61.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Kubu Raya",
+            "Kabupaten Kubu Raya",
+            "Kab. Kubu Raya"
+          ]
+        },
+        {
+          "name": "Landak",
+          "code": "61.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Landak",
+            "Kabupaten Landak",
+            "Kab. Landak"
+          ]
+        },
+        {
+          "name": "Melawi",
+          "code": "61.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Melawi",
+            "Kabupaten Melawi",
+            "Kab. Melawi"
+          ]
+        },
+        {
+          "name": "Mempawah",
+          "code": "61.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Mempawah",
+            "Kabupaten Mempawah",
+            "Kab. Mempawah"
+          ]
+        },
+        {
+          "name": "Sambas",
+          "code": "61.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Sambas",
+            "Kabupaten Sambas",
+            "Kab. Sambas"
+          ]
+        },
+        {
+          "name": "Sanggau",
+          "code": "61.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Sanggau",
+            "Kabupaten Sanggau",
+            "Kab. Sanggau"
+          ]
+        },
+        {
+          "name": "Sekadau",
+          "code": "61.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Sekadau",
+            "Kabupaten Sekadau",
+            "Kab. Sekadau"
+          ]
+        },
+        {
+          "name": "Sintang",
+          "code": "61.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Sintang",
+            "Kabupaten Sintang",
+            "Kab. Sintang"
+          ]
+        },
+        {
+          "name": "Pontianak",
+          "code": "61.71",
+          "type": "kota",
+          "aliases": [
+            "Pontianak",
+            "Kota Pontianak"
+          ]
+        },
+        {
+          "name": "Singkawang",
+          "code": "61.72",
+          "type": "kota",
+          "aliases": [
+            "Singkawang",
+            "Kota Singkawang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Tengah",
+      "code": "62",
+      "aliases": [
+        "Kalimantan Tengah",
+        "Kalteng"
+      ],
+      "regencies": [
+        {
+          "name": "Barito Selatan",
+          "code": "62.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Barito Selatan",
+            "Kabupaten Barito Selatan",
+            "Kab. Barito Selatan"
+          ]
+        },
+        {
+          "name": "Barito Timur",
+          "code": "62.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Barito Timur",
+            "Kabupaten Barito Timur",
+            "Kab. Barito Timur"
+          ]
+        },
+        {
+          "name": "Barito Utara",
+          "code": "62.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Barito Utara",
+            "Kabupaten Barito Utara",
+            "Kab. Barito Utara"
+          ]
+        },
+        {
+          "name": "Gunung Mas",
+          "code": "62.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Gunung Mas",
+            "Kabupaten Gunung Mas",
+            "Kab. Gunung Mas"
+          ]
+        },
+        {
+          "name": "Kapuas",
+          "code": "62.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Kapuas",
+            "Kabupaten Kapuas",
+            "Kab. Kapuas"
+          ]
+        },
+        {
+          "name": "Katingan",
+          "code": "62.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Katingan",
+            "Kabupaten Katingan",
+            "Kab. Katingan"
+          ]
+        },
+        {
+          "name": "Kotawaringin Barat",
+          "code": "62.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Kotawaringin Barat",
+            "Kabupaten Kotawaringin Barat",
+            "Kab. Kotawaringin Barat"
+          ]
+        },
+        {
+          "name": "Kotawaringin Timur",
+          "code": "62.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Kotawaringin Timur",
+            "Kabupaten Kotawaringin Timur",
+            "Kab. Kotawaringin Timur"
+          ]
+        },
+        {
+          "name": "Lamandau",
+          "code": "62.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Lamandau",
+            "Kabupaten Lamandau",
+            "Kab. Lamandau"
+          ]
+        },
+        {
+          "name": "Murung Raya",
+          "code": "62.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Murung Raya",
+            "Kabupaten Murung Raya",
+            "Kab. Murung Raya"
+          ]
+        },
+        {
+          "name": "Pulang Pisau",
+          "code": "62.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Pulang Pisau",
+            "Kabupaten Pulang Pisau",
+            "Kab. Pulang Pisau"
+          ]
+        },
+        {
+          "name": "Seruyan",
+          "code": "62.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Seruyan",
+            "Kabupaten Seruyan",
+            "Kab. Seruyan"
+          ]
+        },
+        {
+          "name": "Sukamara",
+          "code": "62.13",
+          "type": "kabupaten",
+          "aliases": [
+            "Sukamara",
+            "Kabupaten Sukamara",
+            "Kab. Sukamara"
+          ]
+        },
+        {
+          "name": "Palangka Raya",
+          "code": "62.71",
+          "type": "kota",
+          "aliases": [
+            "Palangka Raya",
+            "Kota Palangka Raya"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Selatan",
+      "code": "63",
+      "aliases": [
+        "Kalimantan Selatan",
+        "Kalsel"
+      ],
+      "regencies": [
+        {
+          "name": "Balangan",
+          "code": "63.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Balangan",
+            "Kabupaten Balangan",
+            "Kab. Balangan"
+          ]
+        },
+        {
+          "name": "Banjar",
+          "code": "63.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Banjar",
+            "Kabupaten Banjar",
+            "Kab. Banjar"
+          ]
+        },
+        {
+          "name": "Barito Kuala",
+          "code": "63.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Barito Kuala",
+            "Kabupaten Barito Kuala",
+            "Kab. Barito Kuala"
+          ]
+        },
+        {
+          "name": "Hulu Sungai Selatan",
+          "code": "63.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Hulu Sungai Selatan",
+            "Kabupaten Hulu Sungai Selatan",
+            "Kab. Hulu Sungai Selatan"
+          ]
+        },
+        {
+          "name": "Hulu Sungai Tengah",
+          "code": "63.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Hulu Sungai Tengah",
+            "Kabupaten Hulu Sungai Tengah",
+            "Kab. Hulu Sungai Tengah"
+          ]
+        },
+        {
+          "name": "Hulu Sungai Utara",
+          "code": "63.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Hulu Sungai Utara",
+            "Kabupaten Hulu Sungai Utara",
+            "Kab. Hulu Sungai Utara"
+          ]
+        },
+        {
+          "name": "Kotabaru",
+          "code": "63.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Kotabaru",
+            "Kabupaten Kotabaru",
+            "Kab. Kotabaru"
+          ]
+        },
+        {
+          "name": "Tabalong",
+          "code": "63.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Tabalong",
+            "Kabupaten Tabalong",
+            "Kab. Tabalong"
+          ]
+        },
+        {
+          "name": "Tanah Bumbu",
+          "code": "63.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Tanah Bumbu",
+            "Kabupaten Tanah Bumbu",
+            "Kab. Tanah Bumbu"
+          ]
+        },
+        {
+          "name": "Tanah Laut",
+          "code": "63.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Tanah Laut",
+            "Kabupaten Tanah Laut",
+            "Kab. Tanah Laut"
+          ]
+        },
+        {
+          "name": "Tapin",
+          "code": "63.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Tapin",
+            "Kabupaten Tapin",
+            "Kab. Tapin"
+          ]
+        },
+        {
+          "name": "Banjarbaru",
+          "code": "63.71",
+          "type": "kota",
+          "aliases": [
+            "Banjarbaru",
+            "Kota Banjarbaru"
+          ]
+        },
+        {
+          "name": "Banjarmasin",
+          "code": "63.72",
+          "type": "kota",
+          "aliases": [
+            "Banjarmasin",
+            "Kota Banjarmasin"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Timur",
+      "code": "64",
+      "aliases": [
+        "Kalimantan Timur",
+        "Kaltim"
+      ],
+      "regencies": [
+        {
+          "name": "Berau",
+          "code": "64.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Berau",
+            "Kabupaten Berau",
+            "Kab. Berau"
+          ]
+        },
+        {
+          "name": "Kutai Barat",
+          "code": "64.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Kutai Barat",
+            "Kabupaten Kutai Barat",
+            "Kab. Kutai Barat"
+          ]
+        },
+        {
+          "name": "Kutai Kartanegara",
+          "code": "64.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Kutai Kartanegara",
+            "Kabupaten Kutai Kartanegara",
+            "Kab. Kutai Kartanegara"
+          ]
+        },
+        {
+          "name": "Kutai Timur",
+          "code": "64.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Kutai Timur",
+            "Kabupaten Kutai Timur",
+            "Kab. Kutai Timur"
+          ]
+        },
+        {
+          "name": "Mahakam Ulu",
+          "code": "64.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Mahakam Ulu",
+            "Kabupaten Mahakam Ulu",
+            "Kab. Mahakam Ulu"
+          ]
+        },
+        {
+          "name": "Paser",
+          "code": "64.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Paser",
+            "Kabupaten Paser",
+            "Kab. Paser"
+          ]
+        },
+        {
+          "name": "Penajam Paser Utara",
+          "code": "64.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Penajam Paser Utara",
+            "Kabupaten Penajam Paser Utara",
+            "Kab. Penajam Paser Utara"
+          ]
+        },
+        {
+          "name": "Balikpapan",
+          "code": "64.71",
+          "type": "kota",
+          "aliases": [
+            "Balikpapan",
+            "Kota Balikpapan"
+          ]
+        },
+        {
+          "name": "Bontang",
+          "code": "64.72",
+          "type": "kota",
+          "aliases": [
+            "Bontang",
+            "Kota Bontang"
+          ]
+        },
+        {
+          "name": "Samarinda",
+          "code": "64.73",
+          "type": "kota",
+          "aliases": [
+            "Samarinda",
+            "Kota Samarinda"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Utara",
+      "code": "65",
+      "aliases": [
+        "Kalimantan Utara",
+        "Kaltara"
+      ],
+      "regencies": [
+        {
+          "name": "Bulungan",
+          "code": "65.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bulungan",
+            "Kabupaten Bulungan",
+            "Kab. Bulungan"
+          ]
+        },
+        {
+          "name": "Malinau",
+          "code": "65.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Malinau",
+            "Kabupaten Malinau",
+            "Kab. Malinau"
+          ]
+        },
+        {
+          "name": "Nunukan",
+          "code": "65.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Nunukan",
+            "Kabupaten Nunukan",
+            "Kab. Nunukan"
+          ]
+        },
+        {
+          "name": "Tana Tidung",
+          "code": "65.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Tana Tidung",
+            "Kabupaten Tana Tidung",
+            "Kab. Tana Tidung"
+          ]
+        },
+        {
+          "name": "Tarakan",
+          "code": "65.71",
+          "type": "kota",
+          "aliases": [
+            "Tarakan",
+            "Kota Tarakan"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Utara",
+      "code": "71",
+      "aliases": [
+        "Sulawesi Utara",
+        "Sulut"
+      ],
+      "regencies": [
+        {
+          "name": "Bolaang Mongondow",
+          "code": "71.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bolaang Mongondow",
+            "Kabupaten Bolaang Mongondow",
+            "Kab. Bolaang Mongondow"
+          ]
+        },
+        {
+          "name": "Bolaang Mongondow Selatan",
+          "code": "71.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Bolaang Mongondow Selatan",
+            "Kabupaten Bolaang Mongondow Selatan",
+            "Kab. Bolaang Mongondow Selatan"
+          ]
+        },
+        {
+          "name": "Bolaang Mongondow Timur",
+          "code": "71.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Bolaang Mongondow Timur",
+            "Kabupaten Bolaang Mongondow Timur",
+            "Kab. Bolaang Mongondow Timur"
+          ]
+        },
+        {
+          "name": "Bolaang Mongondow Utara",
+          "code": "71.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Bolaang Mongondow Utara",
+            "Kabupaten Bolaang Mongondow Utara",
+            "Kab. Bolaang Mongondow Utara"
+          ]
+        },
+        {
+          "name": "Kepulauan Sangihe",
+          "code": "71.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Sangihe",
+            "Kabupaten Kepulauan Sangihe",
+            "Kab. Kepulauan Sangihe"
+          ]
+        },
+        {
+          "name": "Kepulauan Siau Tagulandang Biaro",
+          "code": "71.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Siau Tagulandang Biaro",
+            "Kabupaten Kepulauan Siau Tagulandang Biaro",
+            "Kab. Kepulauan Siau Tagulandang Biaro"
+          ]
+        },
+        {
+          "name": "Kepulauan Talaud",
+          "code": "71.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Talaud",
+            "Kabupaten Kepulauan Talaud",
+            "Kab. Kepulauan Talaud"
+          ]
+        },
+        {
+          "name": "Minahasa",
+          "code": "71.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Minahasa",
+            "Kabupaten Minahasa",
+            "Kab. Minahasa"
+          ]
+        },
+        {
+          "name": "Minahasa Selatan",
+          "code": "71.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Minahasa Selatan",
+            "Kabupaten Minahasa Selatan",
+            "Kab. Minahasa Selatan"
+          ]
+        },
+        {
+          "name": "Minahasa Tenggara",
+          "code": "71.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Minahasa Tenggara",
+            "Kabupaten Minahasa Tenggara",
+            "Kab. Minahasa Tenggara"
+          ]
+        },
+        {
+          "name": "Minahasa Utara",
+          "code": "71.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Minahasa Utara",
+            "Kabupaten Minahasa Utara",
+            "Kab. Minahasa Utara"
+          ]
+        },
+        {
+          "name": "Bitung",
+          "code": "71.71",
+          "type": "kota",
+          "aliases": [
+            "Bitung",
+            "Kota Bitung"
+          ]
+        },
+        {
+          "name": "Kotamobagu",
+          "code": "71.72",
+          "type": "kota",
+          "aliases": [
+            "Kotamobagu",
+            "Kota Kotamobagu"
+          ]
+        },
+        {
+          "name": "Manado",
+          "code": "71.73",
+          "type": "kota",
+          "aliases": [
+            "Manado",
+            "Kota Manado"
+          ]
+        },
+        {
+          "name": "Tomohon",
+          "code": "71.74",
+          "type": "kota",
+          "aliases": [
+            "Tomohon",
+            "Kota Tomohon"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Tengah",
+      "code": "72",
+      "aliases": [
+        "Sulawesi Tengah",
+        "Sulteng"
+      ],
+      "regencies": [
+        {
+          "name": "Banggai",
+          "code": "72.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Banggai",
+            "Kabupaten Banggai",
+            "Kab. Banggai"
+          ]
+        },
+        {
+          "name": "Banggai Kepulauan",
+          "code": "72.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Banggai Kepulauan",
+            "Kabupaten Banggai Kepulauan",
+            "Kab. Banggai Kepulauan"
+          ]
+        },
+        {
+          "name": "Banggai Laut",
+          "code": "72.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Banggai Laut",
+            "Kabupaten Banggai Laut",
+            "Kab. Banggai Laut"
+          ]
+        },
+        {
+          "name": "Buol",
+          "code": "72.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Buol",
+            "Kabupaten Buol",
+            "Kab. Buol"
+          ]
+        },
+        {
+          "name": "Donggala",
+          "code": "72.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Donggala",
+            "Kabupaten Donggala",
+            "Kab. Donggala"
+          ]
+        },
+        {
+          "name": "Morowali",
+          "code": "72.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Morowali",
+            "Kabupaten Morowali",
+            "Kab. Morowali"
+          ]
+        },
+        {
+          "name": "Morowali Utara",
+          "code": "72.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Morowali Utara",
+            "Kabupaten Morowali Utara",
+            "Kab. Morowali Utara"
+          ]
+        },
+        {
+          "name": "Parigi Moutong",
+          "code": "72.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Parigi Moutong",
+            "Kabupaten Parigi Moutong",
+            "Kab. Parigi Moutong"
+          ]
+        },
+        {
+          "name": "Poso",
+          "code": "72.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Poso",
+            "Kabupaten Poso",
+            "Kab. Poso"
+          ]
+        },
+        {
+          "name": "Sigi",
+          "code": "72.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Sigi",
+            "Kabupaten Sigi",
+            "Kab. Sigi"
+          ]
+        },
+        {
+          "name": "Tojo Una-Una",
+          "code": "72.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Tojo Una-Una",
+            "Kabupaten Tojo Una-Una",
+            "Kab. Tojo Una-Una"
+          ]
+        },
+        {
+          "name": "Toli-Toli",
+          "code": "72.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Toli-Toli",
+            "Kabupaten Toli-Toli",
+            "Kab. Toli-Toli"
+          ]
+        },
+        {
+          "name": "Palu",
+          "code": "72.71",
+          "type": "kota",
+          "aliases": [
+            "Palu",
+            "Kota Palu"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Selatan",
+      "code": "73",
+      "aliases": [
+        "Sulawesi Selatan",
+        "Sulsel"
+      ],
+      "regencies": [
+        {
+          "name": "Bantaeng",
+          "code": "73.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bantaeng",
+            "Kabupaten Bantaeng",
+            "Kab. Bantaeng"
+          ]
+        },
+        {
+          "name": "Barru",
+          "code": "73.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Barru",
+            "Kabupaten Barru",
+            "Kab. Barru"
+          ]
+        },
+        {
+          "name": "Bone",
+          "code": "73.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Bone",
+            "Kabupaten Bone",
+            "Kab. Bone"
+          ]
+        },
+        {
+          "name": "Bulukumba",
+          "code": "73.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Bulukumba",
+            "Kabupaten Bulukumba",
+            "Kab. Bulukumba"
+          ]
+        },
+        {
+          "name": "Enrekang",
+          "code": "73.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Enrekang",
+            "Kabupaten Enrekang",
+            "Kab. Enrekang"
+          ]
+        },
+        {
+          "name": "Gowa",
+          "code": "73.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Gowa",
+            "Kabupaten Gowa",
+            "Kab. Gowa"
+          ]
+        },
+        {
+          "name": "Jeneponto",
+          "code": "73.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Jeneponto",
+            "Kabupaten Jeneponto",
+            "Kab. Jeneponto"
+          ]
+        },
+        {
+          "name": "Kepulauan Selayar",
+          "code": "73.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Selayar",
+            "Kabupaten Kepulauan Selayar",
+            "Kab. Kepulauan Selayar"
+          ]
+        },
+        {
+          "name": "Luwu",
+          "code": "73.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Luwu",
+            "Kabupaten Luwu",
+            "Kab. Luwu"
+          ]
+        },
+        {
+          "name": "Luwu Timur",
+          "code": "73.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Luwu Timur",
+            "Kabupaten Luwu Timur",
+            "Kab. Luwu Timur"
+          ]
+        },
+        {
+          "name": "Luwu Utara",
+          "code": "73.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Luwu Utara",
+            "Kabupaten Luwu Utara",
+            "Kab. Luwu Utara"
+          ]
+        },
+        {
+          "name": "Maros",
+          "code": "73.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Maros",
+            "Kabupaten Maros",
+            "Kab. Maros"
+          ]
+        },
+        {
+          "name": "Pangkajene dan Kepulauan",
+          "code": "73.13",
+          "type": "kabupaten",
+          "aliases": [
+            "Pangkajene dan Kepulauan",
+            "Kabupaten Pangkajene dan Kepulauan",
+            "Kab. Pangkajene dan Kepulauan"
+          ]
+        },
+        {
+          "name": "Pinrang",
+          "code": "73.14",
+          "type": "kabupaten",
+          "aliases": [
+            "Pinrang",
+            "Kabupaten Pinrang",
+            "Kab. Pinrang"
+          ]
+        },
+        {
+          "name": "Sidenreng Rappang",
+          "code": "73.15",
+          "type": "kabupaten",
+          "aliases": [
+            "Sidenreng Rappang",
+            "Kabupaten Sidenreng Rappang",
+            "Kab. Sidenreng Rappang"
+          ]
+        },
+        {
+          "name": "Sinjai",
+          "code": "73.16",
+          "type": "kabupaten",
+          "aliases": [
+            "Sinjai",
+            "Kabupaten Sinjai",
+            "Kab. Sinjai"
+          ]
+        },
+        {
+          "name": "Soppeng",
+          "code": "73.17",
+          "type": "kabupaten",
+          "aliases": [
+            "Soppeng",
+            "Kabupaten Soppeng",
+            "Kab. Soppeng"
+          ]
+        },
+        {
+          "name": "Takalar",
+          "code": "73.18",
+          "type": "kabupaten",
+          "aliases": [
+            "Takalar",
+            "Kabupaten Takalar",
+            "Kab. Takalar"
+          ]
+        },
+        {
+          "name": "Tana Toraja",
+          "code": "73.19",
+          "type": "kabupaten",
+          "aliases": [
+            "Tana Toraja",
+            "Kabupaten Tana Toraja",
+            "Kab. Tana Toraja"
+          ]
+        },
+        {
+          "name": "Toraja Utara",
+          "code": "73.20",
+          "type": "kabupaten",
+          "aliases": [
+            "Toraja Utara",
+            "Kabupaten Toraja Utara",
+            "Kab. Toraja Utara"
+          ]
+        },
+        {
+          "name": "Wajo",
+          "code": "73.21",
+          "type": "kabupaten",
+          "aliases": [
+            "Wajo",
+            "Kabupaten Wajo",
+            "Kab. Wajo"
+          ]
+        },
+        {
+          "name": "Makassar",
+          "code": "73.71",
+          "type": "kota",
+          "aliases": [
+            "Makassar",
+            "Kota Makassar"
+          ]
+        },
+        {
+          "name": "Palopo",
+          "code": "73.72",
+          "type": "kota",
+          "aliases": [
+            "Palopo",
+            "Kota Palopo"
+          ]
+        },
+        {
+          "name": "Parepare",
+          "code": "73.73",
+          "type": "kota",
+          "aliases": [
+            "Parepare",
+            "Kota Parepare"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Tenggara",
+      "code": "74",
+      "aliases": [
+        "Sulawesi Tenggara",
+        "Sultra"
+      ],
+      "regencies": [
+        {
+          "name": "Bombana",
+          "code": "74.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Bombana",
+            "Kabupaten Bombana",
+            "Kab. Bombana"
+          ]
+        },
+        {
+          "name": "Buton",
+          "code": "74.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Buton",
+            "Kabupaten Buton",
+            "Kab. Buton"
+          ]
+        },
+        {
+          "name": "Buton Selatan",
+          "code": "74.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Buton Selatan",
+            "Kabupaten Buton Selatan",
+            "Kab. Buton Selatan"
+          ]
+        },
+        {
+          "name": "Buton Tengah",
+          "code": "74.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Buton Tengah",
+            "Kabupaten Buton Tengah",
+            "Kab. Buton Tengah"
+          ]
+        },
+        {
+          "name": "Buton Utara",
+          "code": "74.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Buton Utara",
+            "Kabupaten Buton Utara",
+            "Kab. Buton Utara"
+          ]
+        },
+        {
+          "name": "Kolaka",
+          "code": "74.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Kolaka",
+            "Kabupaten Kolaka",
+            "Kab. Kolaka"
+          ]
+        },
+        {
+          "name": "Kolaka Timur",
+          "code": "74.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Kolaka Timur",
+            "Kabupaten Kolaka Timur",
+            "Kab. Kolaka Timur"
+          ]
+        },
+        {
+          "name": "Kolaka Utara",
+          "code": "74.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Kolaka Utara",
+            "Kabupaten Kolaka Utara",
+            "Kab. Kolaka Utara"
+          ]
+        },
+        {
+          "name": "Konawe",
+          "code": "74.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Konawe",
+            "Kabupaten Konawe",
+            "Kab. Konawe"
+          ]
+        },
+        {
+          "name": "Konawe Kepulauan",
+          "code": "74.10",
+          "type": "kabupaten",
+          "aliases": [
+            "Konawe Kepulauan",
+            "Kabupaten Konawe Kepulauan",
+            "Kab. Konawe Kepulauan"
+          ]
+        },
+        {
+          "name": "Konawe Selatan",
+          "code": "74.11",
+          "type": "kabupaten",
+          "aliases": [
+            "Konawe Selatan",
+            "Kabupaten Konawe Selatan",
+            "Kab. Konawe Selatan"
+          ]
+        },
+        {
+          "name": "Konawe Utara",
+          "code": "74.12",
+          "type": "kabupaten",
+          "aliases": [
+            "Konawe Utara",
+            "Kabupaten Konawe Utara",
+            "Kab. Konawe Utara"
+          ]
+        },
+        {
+          "name": "Muna",
+          "code": "74.13",
+          "type": "kabupaten",
+          "aliases": [
+            "Muna",
+            "Kabupaten Muna",
+            "Kab. Muna"
+          ]
+        },
+        {
+          "name": "Muna Barat",
+          "code": "74.14",
+          "type": "kabupaten",
+          "aliases": [
+            "Muna Barat",
+            "Kabupaten Muna Barat",
+            "Kab. Muna Barat"
+          ]
+        },
+        {
+          "name": "Wakatobi",
+          "code": "74.15",
+          "type": "kabupaten",
+          "aliases": [
+            "Wakatobi",
+            "Kabupaten Wakatobi",
+            "Kab. Wakatobi"
+          ]
+        },
+        {
+          "name": "Baubau",
+          "code": "74.71",
+          "type": "kota",
+          "aliases": [
+            "Baubau",
+            "Kota Baubau"
+          ]
+        },
+        {
+          "name": "Kendari",
+          "code": "74.72",
+          "type": "kota",
+          "aliases": [
+            "Kendari",
+            "Kota Kendari"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gorontalo",
+      "code": "75",
+      "aliases": [
+        "Gorontalo"
+      ],
+      "regencies": [
+        {
+          "name": "Boalemo",
+          "code": "75.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Boalemo",
+            "Kabupaten Boalemo",
+            "Kab. Boalemo"
+          ]
+        },
+        {
+          "name": "Bone Bolango",
+          "code": "75.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Bone Bolango",
+            "Kabupaten Bone Bolango",
+            "Kab. Bone Bolango"
+          ]
+        },
+        {
+          "name": "Gorontalo",
+          "code": "75.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Gorontalo",
+            "Kabupaten Gorontalo",
+            "Kab. Gorontalo"
+          ]
+        },
+        {
+          "name": "Gorontalo Utara",
+          "code": "75.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Gorontalo Utara",
+            "Kabupaten Gorontalo Utara",
+            "Kab. Gorontalo Utara"
+          ]
+        },
+        {
+          "name": "Pohuwato",
+          "code": "75.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Pohuwato",
+            "Kabupaten Pohuwato",
+            "Kab. Pohuwato"
+          ]
+        },
+        {
+          "name": "Gorontalo",
+          "code": "75.71",
+          "type": "kota",
+          "aliases": [
+            "Gorontalo",
+            "Kota Gorontalo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Barat",
+      "code": "76",
+      "aliases": [
+        "Sulawesi Barat",
+        "Sulbar"
+      ],
+      "regencies": [
+        {
+          "name": "Majene",
+          "code": "76.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Majene",
+            "Kabupaten Majene",
+            "Kab. Majene"
+          ]
+        },
+        {
+          "name": "Mamasa",
+          "code": "76.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Mamasa",
+            "Kabupaten Mamasa",
+            "Kab. Mamasa"
+          ]
+        },
+        {
+          "name": "Mamuju",
+          "code": "76.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Mamuju",
+            "Kabupaten Mamuju",
+            "Kab. Mamuju"
+          ]
+        },
+        {
+          "name": "Mamuju Tengah",
+          "code": "76.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Mamuju Tengah",
+            "Kabupaten Mamuju Tengah",
+            "Kab. Mamuju Tengah"
+          ]
+        },
+        {
+          "name": "Pasangkayu",
+          "code": "76.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Pasangkayu",
+            "Kabupaten Pasangkayu",
+            "Kab. Pasangkayu"
+          ]
+        },
+        {
+          "name": "Polewali Mandar",
+          "code": "76.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Polewali Mandar",
+            "Kabupaten Polewali Mandar",
+            "Kab. Polewali Mandar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maluku",
+      "code": "81",
+      "aliases": [
+        "Maluku"
+      ],
+      "regencies": [
+        {
+          "name": "Buru",
+          "code": "81.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Buru",
+            "Kabupaten Buru",
+            "Kab. Buru"
+          ]
+        },
+        {
+          "name": "Buru Selatan",
+          "code": "81.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Buru Selatan",
+            "Kabupaten Buru Selatan",
+            "Kab. Buru Selatan"
+          ]
+        },
+        {
+          "name": "Kepulauan Aru",
+          "code": "81.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Aru",
+            "Kabupaten Kepulauan Aru",
+            "Kab. Kepulauan Aru"
+          ]
+        },
+        {
+          "name": "Kepulauan Tanimbar",
+          "code": "81.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Tanimbar",
+            "Kabupaten Kepulauan Tanimbar",
+            "Kab. Kepulauan Tanimbar"
+          ]
+        },
+        {
+          "name": "Maluku Barat Daya",
+          "code": "81.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Maluku Barat Daya",
+            "Kabupaten Maluku Barat Daya",
+            "Kab. Maluku Barat Daya"
+          ]
+        },
+        {
+          "name": "Maluku Tengah",
+          "code": "81.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Maluku Tengah",
+            "Kabupaten Maluku Tengah",
+            "Kab. Maluku Tengah"
+          ]
+        },
+        {
+          "name": "Maluku Tenggara",
+          "code": "81.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Maluku Tenggara",
+            "Kabupaten Maluku Tenggara",
+            "Kab. Maluku Tenggara"
+          ]
+        },
+        {
+          "name": "Seram Bagian Barat",
+          "code": "81.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Seram Bagian Barat",
+            "Kabupaten Seram Bagian Barat",
+            "Kab. Seram Bagian Barat"
+          ]
+        },
+        {
+          "name": "Seram Bagian Timur",
+          "code": "81.09",
+          "type": "kabupaten",
+          "aliases": [
+            "Seram Bagian Timur",
+            "Kabupaten Seram Bagian Timur",
+            "Kab. Seram Bagian Timur"
+          ]
+        },
+        {
+          "name": "Ambon",
+          "code": "81.71",
+          "type": "kota",
+          "aliases": [
+            "Ambon",
+            "Kota Ambon"
+          ]
+        },
+        {
+          "name": "Tual",
+          "code": "81.72",
+          "type": "kota",
+          "aliases": [
+            "Tual",
+            "Kota Tual"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maluku Utara",
+      "code": "82",
+      "aliases": [
+        "Maluku Utara",
+        "Malut"
+      ],
+      "regencies": [
+        {
+          "name": "Halmahera Barat",
+          "code": "82.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Halmahera Barat",
+            "Kabupaten Halmahera Barat",
+            "Kab. Halmahera Barat"
+          ]
+        },
+        {
+          "name": "Halmahera Selatan",
+          "code": "82.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Halmahera Selatan",
+            "Kabupaten Halmahera Selatan",
+            "Kab. Halmahera Selatan"
+          ]
+        },
+        {
+          "name": "Halmahera Tengah",
+          "code": "82.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Halmahera Tengah",
+            "Kabupaten Halmahera Tengah",
+            "Kab. Halmahera Tengah"
+          ]
+        },
+        {
+          "name": "Halmahera Timur",
+          "code": "82.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Halmahera Timur",
+            "Kabupaten Halmahera Timur",
+            "Kab. Halmahera Timur"
+          ]
+        },
+        {
+          "name": "Halmahera Utara",
+          "code": "82.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Halmahera Utara",
+            "Kabupaten Halmahera Utara",
+            "Kab. Halmahera Utara"
+          ]
+        },
+        {
+          "name": "Kepulauan Sula",
+          "code": "82.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Sula",
+            "Kabupaten Kepulauan Sula",
+            "Kab. Kepulauan Sula"
+          ]
+        },
+        {
+          "name": "Pulau Morotai",
+          "code": "82.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Pulau Morotai",
+            "Kabupaten Pulau Morotai",
+            "Kab. Pulau Morotai"
+          ]
+        },
+        {
+          "name": "Pulau Taliabu",
+          "code": "82.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Pulau Taliabu",
+            "Kabupaten Pulau Taliabu",
+            "Kab. Pulau Taliabu"
+          ]
+        },
+        {
+          "name": "Ternate",
+          "code": "82.71",
+          "type": "kota",
+          "aliases": [
+            "Ternate",
+            "Kota Ternate"
+          ]
+        },
+        {
+          "name": "Tidore Kepulauan",
+          "code": "82.72",
+          "type": "kota",
+          "aliases": [
+            "Tidore Kepulauan",
+            "Kota Tidore Kepulauan"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua",
+      "code": "91",
+      "aliases": [
+        "Papua"
+      ],
+      "regencies": [
+        {
+          "name": "Biak Numfor",
+          "code": "91.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Biak Numfor",
+            "Kabupaten Biak Numfor",
+            "Kab. Biak Numfor"
+          ]
+        },
+        {
+          "name": "Jayapura",
+          "code": "91.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Jayapura",
+            "Kabupaten Jayapura",
+            "Kab. Jayapura"
+          ]
+        },
+        {
+          "name": "Keerom",
+          "code": "91.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Keerom",
+            "Kabupaten Keerom",
+            "Kab. Keerom"
+          ]
+        },
+        {
+          "name": "Kepulauan Yapen",
+          "code": "91.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Kepulauan Yapen",
+            "Kabupaten Kepulauan Yapen",
+            "Kab. Kepulauan Yapen"
+          ]
+        },
+        {
+          "name": "Mamberamo Raya",
+          "code": "91.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Mamberamo Raya",
+            "Kabupaten Mamberamo Raya",
+            "Kab. Mamberamo Raya"
+          ]
+        },
+        {
+          "name": "Sarmi",
+          "code": "91.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Sarmi",
+            "Kabupaten Sarmi",
+            "Kab. Sarmi"
+          ]
+        },
+        {
+          "name": "Supiori",
+          "code": "91.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Supiori",
+            "Kabupaten Supiori",
+            "Kab. Supiori"
+          ]
+        },
+        {
+          "name": "Waropen",
+          "code": "91.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Waropen",
+            "Kabupaten Waropen",
+            "Kab. Waropen"
+          ]
+        },
+        {
+          "name": "Jayapura",
+          "code": "91.71",
+          "type": "kota",
+          "aliases": [
+            "Jayapura",
+            "Kota Jayapura"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Barat",
+      "code": "92",
+      "aliases": [
+        "Papua Barat"
+      ],
+      "regencies": [
+        {
+          "name": "Fakfak",
+          "code": "92.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Fakfak",
+            "Kabupaten Fakfak",
+            "Kab. Fakfak"
+          ]
+        },
+        {
+          "name": "Kaimana",
+          "code": "92.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Kaimana",
+            "Kabupaten Kaimana",
+            "Kab. Kaimana"
+          ]
+        },
+        {
+          "name": "Manokwari",
+          "code": "92.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Manokwari",
+            "Kabupaten Manokwari",
+            "Kab. Manokwari"
+          ]
+        },
+        {
+          "name": "Manokwari Selatan",
+          "code": "92.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Manokwari Selatan",
+            "Kabupaten Manokwari Selatan",
+            "Kab. Manokwari Selatan"
+          ]
+        },
+        {
+          "name": "Pegunungan Arfak",
+          "code": "92.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Pegunungan Arfak",
+            "Kabupaten Pegunungan Arfak",
+            "Kab. Pegunungan Arfak"
+          ]
+        },
+        {
+          "name": "Teluk Bintuni",
+          "code": "92.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Teluk Bintuni",
+            "Kabupaten Teluk Bintuni",
+            "Kab. Teluk Bintuni"
+          ]
+        },
+        {
+          "name": "Teluk Wondama",
+          "code": "92.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Teluk Wondama",
+            "Kabupaten Teluk Wondama",
+            "Kab. Teluk Wondama"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Selatan",
+      "code": "93",
+      "aliases": [
+        "Papua Selatan"
+      ],
+      "regencies": [
+        {
+          "name": "Asmat",
+          "code": "93.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Asmat",
+            "Kabupaten Asmat",
+            "Kab. Asmat"
+          ]
+        },
+        {
+          "name": "Boven Digoel",
+          "code": "93.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Boven Digoel",
+            "Kabupaten Boven Digoel",
+            "Kab. Boven Digoel"
+          ]
+        },
+        {
+          "name": "Mappi",
+          "code": "93.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Mappi",
+            "Kabupaten Mappi",
+            "Kab. Mappi"
+          ]
+        },
+        {
+          "name": "Merauke",
+          "code": "93.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Merauke",
+            "Kabupaten Merauke",
+            "Kab. Merauke"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Tengah",
+      "code": "94",
+      "aliases": [
+        "Papua Tengah"
+      ],
+      "regencies": [
+        {
+          "name": "Deiyai",
+          "code": "94.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Deiyai",
+            "Kabupaten Deiyai",
+            "Kab. Deiyai"
+          ]
+        },
+        {
+          "name": "Dogiyai",
+          "code": "94.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Dogiyai",
+            "Kabupaten Dogiyai",
+            "Kab. Dogiyai"
+          ]
+        },
+        {
+          "name": "Intan Jaya",
+          "code": "94.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Intan Jaya",
+            "Kabupaten Intan Jaya",
+            "Kab. Intan Jaya"
+          ]
+        },
+        {
+          "name": "Mimika",
+          "code": "94.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Mimika",
+            "Kabupaten Mimika",
+            "Kab. Mimika"
+          ]
+        },
+        {
+          "name": "Nabire",
+          "code": "94.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Nabire",
+            "Kabupaten Nabire",
+            "Kab. Nabire"
+          ]
+        },
+        {
+          "name": "Paniai",
+          "code": "94.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Paniai",
+            "Kabupaten Paniai",
+            "Kab. Paniai"
+          ]
+        },
+        {
+          "name": "Puncak",
+          "code": "94.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Puncak",
+            "Kabupaten Puncak",
+            "Kab. Puncak"
+          ]
+        },
+        {
+          "name": "Puncak Jaya",
+          "code": "94.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Puncak Jaya",
+            "Kabupaten Puncak Jaya",
+            "Kab. Puncak Jaya"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Pegunungan",
+      "code": "95",
+      "aliases": [
+        "Papua Pegunungan"
+      ],
+      "regencies": [
+        {
+          "name": "Jayawijaya",
+          "code": "95.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Jayawijaya",
+            "Kabupaten Jayawijaya",
+            "Kab. Jayawijaya"
+          ]
+        },
+        {
+          "name": "Lanny Jaya",
+          "code": "95.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Lanny Jaya",
+            "Kabupaten Lanny Jaya",
+            "Kab. Lanny Jaya"
+          ]
+        },
+        {
+          "name": "Mamberamo Tengah",
+          "code": "95.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Mamberamo Tengah",
+            "Kabupaten Mamberamo Tengah",
+            "Kab. Mamberamo Tengah"
+          ]
+        },
+        {
+          "name": "Nduga",
+          "code": "95.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Nduga",
+            "Kabupaten Nduga",
+            "Kab. Nduga"
+          ]
+        },
+        {
+          "name": "Pegunungan Bintang",
+          "code": "95.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Pegunungan Bintang",
+            "Kabupaten Pegunungan Bintang",
+            "Kab. Pegunungan Bintang"
+          ]
+        },
+        {
+          "name": "Tolikara",
+          "code": "95.06",
+          "type": "kabupaten",
+          "aliases": [
+            "Tolikara",
+            "Kabupaten Tolikara",
+            "Kab. Tolikara"
+          ]
+        },
+        {
+          "name": "Yahukimo",
+          "code": "95.07",
+          "type": "kabupaten",
+          "aliases": [
+            "Yahukimo",
+            "Kabupaten Yahukimo",
+            "Kab. Yahukimo"
+          ]
+        },
+        {
+          "name": "Yalimo",
+          "code": "95.08",
+          "type": "kabupaten",
+          "aliases": [
+            "Yalimo",
+            "Kabupaten Yalimo",
+            "Kab. Yalimo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Barat Daya",
+      "code": "96",
+      "aliases": [
+        "Papua Barat Daya"
+      ],
+      "regencies": [
+        {
+          "name": "Maybrat",
+          "code": "96.01",
+          "type": "kabupaten",
+          "aliases": [
+            "Maybrat",
+            "Kabupaten Maybrat",
+            "Kab. Maybrat"
+          ]
+        },
+        {
+          "name": "Raja Ampat",
+          "code": "96.02",
+          "type": "kabupaten",
+          "aliases": [
+            "Raja Ampat",
+            "Kabupaten Raja Ampat",
+            "Kab. Raja Ampat"
+          ]
+        },
+        {
+          "name": "Sorong",
+          "code": "96.03",
+          "type": "kabupaten",
+          "aliases": [
+            "Sorong",
+            "Kabupaten Sorong",
+            "Kab. Sorong"
+          ]
+        },
+        {
+          "name": "Sorong Selatan",
+          "code": "96.04",
+          "type": "kabupaten",
+          "aliases": [
+            "Sorong Selatan",
+            "Kabupaten Sorong Selatan",
+            "Kab. Sorong Selatan"
+          ]
+        },
+        {
+          "name": "Tambrauw",
+          "code": "96.05",
+          "type": "kabupaten",
+          "aliases": [
+            "Tambrauw",
+            "Kabupaten Tambrauw",
+            "Kab. Tambrauw"
+          ]
+        },
+        {
+          "name": "Sorong",
+          "code": "96.71",
+          "type": "kota",
+          "aliases": [
+            "Sorong",
+            "Kota Sorong"
+          ]
+        }
+      ]
+    }
+  ]
+}

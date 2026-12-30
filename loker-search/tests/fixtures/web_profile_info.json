@@ -1,0 +1,629 @@
+{
+ "data": {
+  "user": {
+   "id": "3014247243",
+   "username": "infolokerbandung",
+   "full_name": "Info Loker Bandung #ILB 💙",
+   "biography": "#1 Media Informasi & Publikasi\nLowongan Kerja Terupdate\nBandung - Jawa Barat\nContact Us:\n☎️  081200000042\n📧  halo@example.com\nVisit:",
+   "is_private": false,
+   "is_verified": true,
+   "external_url": "http://wa.me/6281200000042",
+   "category_name": null,
+   "edge_followed_by": {
+    "count": 539755
+   },
+   "edge_owner_to_timeline_media": {
+    "count": 17688,
+    "page_info": {
+     "has_next_page": true,
+     "end_cursor": "QVFCYmoxOEtCWWFjblJSSU1yS1AxV0dGaUhjYnA2YmVIdHEyZE4xU3lWTk9VMGN6TURrX1YxNFdBSXY5WU5nRlFOajFjTzBwcDJWV1lJSF9qc2dlMjNucQ=="
+    },
+    "edges": [
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 45
+       },
+       "is_video": false,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/770005289_18488375062103244_4439138938814968417_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=-jDRKQeDaBIQ7kNvwENxLYe&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQHhmpGsFqpgaw80520jseP3vGxDGpBkQHPiED0Nw30uNg&oe=6A7FD3D1&_nc_sid=8b3546",
+       "__typename": "GraphImage",
+       "taken_at_timestamp": 1786368755,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "WE ARE HIRING — CREATIVE\n\nDenim Goods Dept. membuka kesempatan untuk bergabung sebagai Creative.\n\n📍 Melong, Cimahi Selatan\n⏰ Full-time\n💼 Benefit: Gaji Pokok\n\nBagi kandidat yang memenuhi kualifikasi, silakan kirim CV & Portofolio melalui:\n\n📩 tokocontohjaya@gmail.com\n📱 0822-8850-5756\n\nWe look forward to welcoming you to our team.\n\n#WeAreHiring #infolokerbandung  #LokerCimahi #CreativeJob #ContentCreator LokerCreative DenimGoodsDept"
+          }
+         }
+        ]
+       },
+       "shortcode": "Db3IPIDvNsg",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1350,
+        "width": 1080
+       },
+       "edge_media_to_comment": {
+        "count": 1
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3960670621112523552"
+      }
+     },
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 97
+       },
+       "is_video": false,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/771844002_18488366971103244_804320392116577448_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=OrHkFqK3AqUQ7kNvwH4zG2u&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQFsQ_Rs3DkTKaEl9BVWtJGdAQUhiCDFtnGzerKqXJA9ZQ&oe=6A7FD88C&_nc_sid=8b3546",
+       "__typename": "GraphImage",
+       "taken_at_timestamp": 1786365513,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "WE ARE HIRING — ADMIN MARKETPLACE\n\nDenim Goods Dept. membuka kesempatan untuk bergabung sebagai Admin Marketplace.\n\n📍 Melong, Cimahi Selatan\n⏰ Full-time\n🎓 Minimal SMA/SMK\n💼 Pengalaman marketplace menjadi nilai tambah\n\nBagi yang memenuhi kualifikasi, silakan kirim CV & Portofolio melalui:\n\n📩 tokocontohjaya@gmail.com\n📱 0822-8850-5756\n\nJoin our team and grow with us.\n\n#WeAreHiring #infolokerbandung #LokerCimahi #AdminMarketplace #DenimGoodsDept"
+          }
+         }
+        ]
+       },
+       "shortcode": "Db3CDZbvoDJ",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1350,
+        "width": 1080
+       },
+       "edge_media_to_comment": {
+        "count": 1
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3960643426856108233"
+      }
+     },
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 57
+       },
+       "is_video": false,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/772036220_18488356090103244_528287521818432699_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=vODUSCNyNz0Q7kNvwELeG5N&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQG-LufwhmTbDfDLw-e7PJhOtg8kNPD80k4flBYDhmV0oA&oe=6A7FE5D8&_nc_sid=8b3546",
+       "__typename": "GraphSidecar",
+       "edge_sidecar_to_children": {
+        "edges": [
+         {
+          "node": {
+           "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/772036220_18488356090103244_528287521818432699_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=vODUSCNyNz0Q7kNvwELeG5N&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQG-LufwhmTbDfDLw-e7PJhOtg8kNPD80k4flBYDhmV0oA&oe=6A7FE5D8&_nc_sid=8b3546",
+           "id": "3960606638959648482"
+          }
+         },
+         {
+          "node": {
+           "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/772218810_18488356075103244_3924311255748244716_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=no6V8M0uXlgQ7kNvwFSysYK&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQH_8l_vg11dOTHUXW31P7iDuOLjO4Lwy6ppYB8M0ZkwzQ&oe=6A800605&_nc_sid=8b3546",
+           "id": "3960606625252512889"
+          }
+         },
+         {
+          "node": {
+           "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/770801820_18488356108103244_9016594805879084780_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=YSjkBytbcBUQ7kNvwGxxySt&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQHJ1-M-TkngLUfvmFWHK8Do-3eFSPPNchJ1CHAHO2bLWA&oe=6A8006F5&_nc_sid=8b3546",
+           "id": "3960606646576523589"
+          }
+         },
+         {
+          "node": {
+           "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/770700841_18488356099103244_8057545140821578297_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=0-YjjutDSgEQ7kNvwG2eK7m&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQEJ28Xcwc6XbOjBkDGF4rd42GpS8EnYVf9FMwBWuPVAzA&oe=6A80073B&_nc_sid=8b3546",
+           "id": "3960606642390551360"
+          }
+         }
+        ]
+       },
+       "taken_at_timestamp": 1786361164,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "GESER GAMBARNYA 👈🏻\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+          }
+         }
+        ]
+       },
+       "shortcode": "Db25w0Aj16W",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1352,
+        "width": 1080
+       },
+       "edge_media_to_comment": {
+        "count": 0
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3960606965348916886"
+      }
+     },
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 64
+       },
+       "is_video": false,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/770678232_18488344060103244_213061709760615983_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=yzIrYsvJ3IcQ7kNvwFcqeUK&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQGkyBudU35sEYe5LKDq4TIoqkgE3OJQCaScDioOG9cxzg&oe=6A7FEC6B&_nc_sid=8b3546",
+       "__typename": "GraphImage",
+       "taken_at_timestamp": 1786356969,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Nama Perusahaan/Usaha : Catering Masakan Emak\nJenis Usaha : Catering\nAlamat : Jalan M. Asih No 2, Mekarwangi, Bandung\nPosisi Yang dibutuhkan : Asisten Kitchen & Delivery\n\nKirimkan Lamaran lengkap mu ke:\nWA: 081118576229\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+          }
+         }
+        ]
+       },
+       "shortcode": "Db2xwd7vNnR",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1440,
+        "width": 1080
+       },
+       "edge_media_to_comment": {
+        "count": 2
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3960571757273602513"
+      }
+     },
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 36
+       },
+       "is_video": false,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/769741752_18488327977103244_4214992673691497503_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=jWWwypWd_7UQ7kNvwEx1eYN&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQH-rcUS3SO_QI51dYq2rkuKhVDbpCptC1yl7FVGPUiLwA&oe=6A7FE7F7&_nc_sid=8b3546",
+       "__typename": "GraphImage",
+       "taken_at_timestamp": 1786347815,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "WE ARE HIRING ! \n\nCLIENT RELATION OFFICER ONLINE (TELEMARKETING)\nLihat persyaratan lengkap pada poster \n\nSend CV to:\nrekrutmen@tim.contoh.co.id\nCc:\nrekrutmen.contoh@gmail.com\n\nWA: 08119206487\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n.\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #LokerJawaBarat #infolokerjawabarat  #carikerjabandung"
+          }
+         }
+        ]
+       },
+       "shortcode": "Db2gTC0P14N",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1350,
+        "width": 1080
+       },
+       "edge_media_to_comment": {
+        "count": 0
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3960494968501394957"
+      }
+     },
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 62
+       },
+       "is_video": false,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/768667668_18488306371103244_986663235222776924_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=uuOn_YoeVsgQ7kNvwGeX7SF&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQFcHvaYt429OCafavLU3EGaDi0DxAHJOjB0J_XXBa6hDg&oe=6A7FEC66&_nc_sid=8b3546",
+       "__typename": "GraphSidecar",
+       "edge_sidecar_to_children": {
+        "edges": [
+         {
+          "node": {
+           "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/768667668_18488306371103244_986663235222776924_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=uuOn_YoeVsgQ7kNvwGeX7SF&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQFcHvaYt429OCafavLU3EGaDi0DxAHJOjB0J_XXBa6hDg&oe=6A7FEC66&_nc_sid=8b3546",
+           "id": "3960380366476256360"
+          }
+         },
+         {
+          "node": {
+           "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/768172768_18488306380103244_4208710101490479221_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=pqSRpGzu6kIQ7kNvwEDpsHR&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQEt6v4tx2bvQpPoh3yh5bgV0W04lLg2XErzEPvMEunYpw&oe=6A7FD14C&_nc_sid=8b3546",
+           "id": "3960380387573611658"
+          }
+         },
+         {
+          "node": {
+           "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/770276631_18488306389103244_1476159844490531983_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=EUhxmUFflhQQ7kNvwErzsJv&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQG_va6vVABVcaxvjhwRX1XzcImcHqTF8kKWViYF8yQqlA&oe=6A7FEA4F&_nc_sid=8b3546",
+           "id": "3960380393722379928"
+          }
+         }
+        ]
+       },
+       "taken_at_timestamp": 1786334230,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "🚨 OPEN RECRUITMENT — GAMER HOST LIVE STREAMING 🚨\n\n✨  KAMU  SUKA MAIN GAME? PERCAYA DIRI? AKTIF DI DEPAN KAMERA? YUK GABUNG!✨\n\n📢 CV.Abyss Agency membuka kesempatan untuk kamu yang ingin berkembang di dunia Live Streaming.\n\n💼 POSISI:\nGamer Host Live Streaming\n\n📍 PENEMPATAN:\nKOTA BANDUNG\n\n💰 BENEFIT:\n✅ Gaji / Fee Kompetitif\n✅ Bonus & Insentif\n✅ Training & Coaching\n✅ Lingkungan kerja yang nyaman\n✅ Kesempatan berkembang bersama tim\n✅ Jenjang karier\n\n🎯 KUALIFIKASI:\n✔️ Pria, usia min 18 Tahun - max 28 tahun\n✔️ Percaya diri dan komunikatif\n✔️ Aktif dan nyaman berbicara di depan kamera\n✔️ Bisa berbicara bahasa inggris\n✔️ Mampu bekerja secara tim maupun individu\n✔️ Fresh graduate dipersilakan melamar\n\n📩 CARA DAFTAR:\nKirim CV & portofoliomu ke:\n🔗 Form pendaftaran: https://bit.ly/AbyssCareerAugust2026\nAtau Scan di slide no 3 !\n\n🔥 Jangan lewatkan kesempatan untuk bergabung dan berkembang bersama kami!\n\n📌 OPEN RECRUITMENT — APPLY NOW!\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+          }
+         }
+        ]
+       },
+       "shortcode": "Db2GY91D3ua",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1350,
+        "width": 1080
+       },
+       "edge_media_to_comment": {
+        "count": 0
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3960381026253896602"
+      }
+     },
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 88
+       },
+       "is_video": false,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/771708489_18488169844103244_1343864855619206179_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=-hBGzmpUCRwQ7kNvwFDtj5i&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQGVE62U-12QOGkmlRg7BQKW0Dje15ga0Gx6D0sdeWX7xQ&oe=6A7FE607&_nc_sid=8b3546",
+       "__typename": "GraphImage",
+       "taken_at_timestamp": 1786277762,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Lowongan Kerja !\n\nAsisten Rumah Tangga\nLokasi: Cisaranten Kulon, Kota Bandung\n\nKirim CV Lamaran  via WA: 082200822787\n( Tidak Menerima Telfon )\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+          }
+         }
+        ]
+       },
+       "shortcode": "Db0ariPPmM-",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1350,
+        "width": 1080
+       },
+       "edge_media_to_comment": {
+        "count": 0
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3959907313275265854"
+      }
+     },
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 44
+       },
+       "is_video": false,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/770751068_18488151319103244_204758350429820288_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=5uTPGhc6broQ7kNvwFv8h3G&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQHsx4YI6Gvaw8Gc9ZJueeDwtQ4ttbCGvjfc7AvlEVSqGQ&oe=6A800877&_nc_sid=8b3546",
+       "__typename": "GraphImage",
+       "taken_at_timestamp": 1786271240,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "🚨 DIBUTUHKAN SEGERA: MEDIA MANAGER 🚨\nNational Modificator & Aftermarket Association (NMAA) sedang mencari sosok Media Manager yang siap memimpin tim media dan membawa konten kami ke level berikutnya! 🔥\n\nApakah kamu orangnya?\n✅ Berpengalaman memimpin tim media\n✅ Menguasai Instagram, YouTube & Website\n✅ Berorientasi pada KPI & target\n✅ Mampu menyusun strategi konten yang solid\n✅ Punya networking luas & jago cari peluang advertising\n✅ Leadership & komunikasi yang baik\n✅ Passion di dunia otomotif jadi nilai tambah 🏎️\n✅ Siap WFO Bandung (Full Time)\n\nKalau kamu merasa punya semua skill di atas dan siap gabung bersama tim NMAA, yuk langsung kirim CV terbaikmu! 📩\n📧 Kirim CV ke: jointeam@contoh.co.id\n📌 Subject: Media Manager\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+          }
+         }
+        ]
+       },
+       "shortcode": "Db0OPcTPUTl",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1350,
+        "width": 1080
+       },
+       "edge_media_to_comment": {
+        "count": 0
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3959852606196368613"
+      }
+     },
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 29
+       },
+       "is_video": false,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/771802198_18488142517103244_6080108741846445057_n.webp?stp=dst-jpg_e15_fr_s1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=8-Q323bsLXgQ7kNvwFixTD1&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQErG6hGngZi2R758d7cKufKZimEfnnqcMyJwha_pK7TCA&oe=6A7FEDDF&_nc_sid=8b3546",
+       "__typename": "GraphImage",
+       "taken_at_timestamp": 1786266372,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "WE’RE HIRING! CONTENT CREATOR & LIVE STREAMING (WANITA) \n\nIndojaya Computer sedang membuka kesempatan untuk kamu yang kreatif, percaya diri, dan aktif di depan kamera untuk bergabung bersama tim kami! \n\nPosisi: Content Creator & Live Streaming (Wanita)\n\nKualifikasi:\n• Wanita\n• Tidak sedang dalam masa kuliah\n• Percaya diri di depan kamera\n• Komunikatif dan berpenampilan rapi\n• Aktif menggunakan Instagram & TikTok\n• Mampu membuat konten video (Reels/TikTok)\n• Bersedia menjadi host live streaming\n• Disiplin, jujur, dan bertanggung jawab\n\nBenefit:\n✨ Gaji menarik\n✨ Bonus performa\n✨ Uang makan\n✨ Lingkungan kerja nyaman\n✨ Kesempatan berkembang dan belajar\n\n📩 Kirim CV & portofolio ke WhatsApp: 082174762173\n\n📍 Lokasi:\nJalan Ibrahim Adji (Bandung TradeMall)\nLantai 2 Blok GG No. 2\nCicadas, Bandung\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+          }
+         }
+        ]
+       },
+       "shortcode": "Db0E9NlPjxa",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1080,
+        "width": 1080
+       },
+       "edge_media_to_comment": {
+        "count": 2
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3959811771023113306"
+      }
+     },
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 270
+       },
+       "is_video": false,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/767455816_18488134402103244_6357894964614837773_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=sytlRDyB3JgQ7kNvwHn78rM&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQH-FxBDQawYZgQmT47NMYL-ZXmYdY9G6AMl7aH96w0kxQ&oe=6A7FFC8C&_nc_sid=8b3546",
+       "__typename": "GraphImage",
+       "taken_at_timestamp": 1786262727,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "DIBUTUHKAN SEGERA!!\n\nOperator jahit garment (Harian)\n- Pria / Wanita, berpengalaman\n- Mampu mengoperasikan mesin Obras, atau Overdeck atau Kansai \n- Mampu bekerjasama dengan tim sesuai target\n\nLokasi pabrik : Kopo Cirangrang - Kota Bandung\n\nKirimkan CV lamaran ke alamat,\n: Jl. Kopo Jaya III No. 3\n (Cirangrang, jalan masuk dari sebrang RS Santosa Kopo)\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+          }
+         }
+        ]
+       },
+       "shortcode": "Dbz-ASKvF0z",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1439,
+        "width": 1080
+       },
+       "edge_media_to_comment": {
+        "count": 6
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3959781195779956019"
+      }
+     },
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 31
+       },
+       "is_video": true,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.71878-15/767389975_1205676955079486_8281035635299729109_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=102&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=EyIuu5NL9LMQ7kNvwHIQb3N&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQGTsw8We-m8OJPub5xVgU7432HK3TT-VEivqWgmiGNwqg&oe=6A7FE1FA&_nc_sid=8b3546",
+       "__typename": "GraphVideo",
+       "taken_at_timestamp": 1786251966,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "WE ARE HIRING !\n\nPT.Green Scooter Indonesia ( Dealer Resmi Vinfast ) Saat ini sednag membuka lowongan kerja untuk posisi sbb: \n\n-SALES COUNTER \n-SALES LAPANGAN\nlihat persyaaratan lengkap apda poster\n\nBenefit: \nPenghasilan Menarik! \nPotensi penghasilan 6-15 Juta + / Bulan\n\nKirim Lamaran Anda Ke: \nKarir.vinfast-scooter.com\n\nSilahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+          }
+         }
+        ]
+       },
+       "shortcode": "DbzpU4IvM61",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1136,
+        "width": 640
+       },
+       "edge_media_to_comment": {
+        "count": 4
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3959690251961421493"
+      }
+     },
+     {
+      "node": {
+       "edge_media_preview_like": {
+        "count": 451
+       },
+       "is_video": false,
+       "display_url": "https://instagram.fcgk15-1.fna.fbcdn.net/v/t51.82787-15/766183615_18487936291103244_7239677559878238665_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=instagram.fcgk15-1.fna.fbcdn.net&_nc_cat=100&_nc_oc=Q6cZ2gEjjPXTJ9JhZYUmp_QWphtAmpMDFtcWyK1JXrjmGVleePPOSRXS3NjojAgsmZ4RV3o&_nc_ohc=UPn8UOflc94Q7kNvwHMM7ON&_nc_gid=d2gk6izHvk0t7BPjH-ArCg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AQFg-LRSBwIC2gQF9cgiHufSm4hv3uzeF4XwRuf5cPZ80A&oe=6A7FE2B7&_nc_sid=8b3546",
+       "__typename": "GraphImage",
+       "taken_at_timestamp": 1786179006,
+       "edge_media_to_caption": {
+        "edges": [
+         {
+          "node": {
+           "text": "Silahkan dicoba apply jika berminat dan sesuai kualifikasi diposter\n\nTag dan mention kawan kalian untuk berbagi informasi lowongan ini\n\n➖➖➖➖➖ \n⛔ Waspada Terhadap Penipuan! Jangan pernah mau apabila anda diminta pungutan uang dlm bentuk apapun, deposit atau biaya travel pd lowongan kerja.\n\njika ada yg meminta dana atas dasar diatas, patut dicurigai dan laporkan ⚠️ \n➖➖➖➖➖ \n#infolokerbandung #lokerbandung #lokerjawabarat #infojawabarat #carikerjabandung"
+          }
+         }
+        ]
+       },
+       "shortcode": "DbxeUYoPnzM",
+       "owner": {
+        "id": "3014247243",
+        "username": "infolokerbandung"
+       },
+       "dimensions": {
+        "height": 1440,
+        "width": 1080
+       },
+       "edge_media_to_comment": {
+        "count": 17
+       },
+       "location": {
+        "id": "187362758798869",
+        "has_public_page": true,
+        "name": "Kota Bandung Jawa Barat Indonesia",
+        "slug": "kota-bandung-jawa-barat-indonesia"
+       },
+       "id": "3959078889665232076"
+      }
+     }
+    ]
+   },
+   "edge_related_profiles": {
+    "edges": [
+     {
+      "node": {
+       "username": "lokerkudotnet",
+       "full_name": "Loker Karawang Jabodetabek",
+       "is_private": false,
+       "is_verified": true,
+       "id": "2360606997"
+      }
+     },
+     {
+      "node": {
+       "username": "lokerbdg.id",
+       "full_name": "Info Lowongan Kerja Bandung",
+       "is_private": false,
+       "is_verified": true,
+       "id": "3658673187"
+      }
+     },
+     {
+      "node": {
+       "username": "lokerbogorkota",
+       "full_name": "LOKER BOGOR TERBARU",
+       "is_private": false,
+       "is_verified": false,
+       "id": "6297894769"
+      }
+     },
+     {
+      "node": {
+       "username": "endikat_loker",
+       "full_name": "Endikat Loker",
+       "is_private": false,
+       "is_verified": false,
+       "id": "21029784633"
+      }
+     },
+     {
+      "node": {
+       "username": "infobandungkota",
+       "full_name": "INFO BANDUNG KOTA",
+       "is_private": false,
+       "is_verified": true,
+       "id": "531345724"
+      }
+     },
+     {
+      "node": {
+       "username": "infocimahi.co",
+       "full_name": "INFOCIMAHI",
+       "is_private": false,
+       "is_verified": false,
+       "id": "3117846895"
+      }
+     },
+     {
+      "node": {
+       "username": "lokerbandung.js",
+       "full_name": "Ribuan loker Bandung dan sekitar",
+       "is_private": false,
+       "is_verified": false,
+       "id": "60915491071"
+      }
+     },
+     {
+      "node": {
+       "username": "endikat_parttime",
+       "full_name": "ENDIKAT PART TIME",
+       "is_private": false,
+       "is_verified": false,
+       "id": "44964196419"
+      }
+     },
+     {
+      "node": {
+       "username": "lokertasikmalayaid",
+       "full_name": "𝙇𝙊𝙒𝙊𝙉𝙂𝘼𝙉 𝙆𝙀𝙍𝙅𝘼 𝙏𝘼𝙎𝙄𝙆𝙈𝘼𝙇𝘼𝙔𝘼",
+       "is_private": false,
+       "is_verified": false,
+       "id": "7217599919"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

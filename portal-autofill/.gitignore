@@ -1,0 +1,22 @@
+# ---- Secrets -----------------------------------------------------------------
+# The marketer login lives here. Never commit it.
+.env
+
+# ---- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# ---- Generated output --------------------------------------------------------
+out/
+logs/
+
+# ---- Editor / OS -------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+
+# WhatsApp Web login for --channel playwright (a live session: never commit)
+wa-profile/

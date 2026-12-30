@@ -1,0 +1,89 @@
+{
+ "data": {
+  "xig_user_by_username": {
+   "pk": "3014247243",
+   "polaris_ordered_timeline_connection": {
+    "edges": [
+     {
+      "node": {
+       "__typename": "XIGPolarisCarouselMedia",
+       "__isXIGPolarisMedia": "XIGPolarisCarouselMedia",
+       "pk": "3979362777722469006",
+       "code": "Dc5iVzejzqO",
+       "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 05, 2026. Mungkin gambar teks.",
+       "caption": {
+        "text": "🚀 @circolo.id  membuka lowongan CASHIER/GREETER, BARISTA, PASTRY, dan PUBLIC AREA! 🚀 \n\nKami mencari individu yang bersemangat, memiliki keahlian dan berpengalam"
+       },
+       "seo_canonical_url": null,
+       "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/797973099_18493892995103244_949421545281591805_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DBMMblx8sD8Q7kNvwEsOnN_&_nc_oc=AdqLuYpXTKUglOD7ih4gr3rsBDw3vEzF8lVHste3_dhpm0Bbv0LOrsOaYyVBBgx43Ws&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f2GNStyGo0t4_zVLDw-zew&_nc_ss=7aa8c&oh=00_AQKRBJKx29pi0qlxe3wNucuDWx8Oci6orFeywDXTxGT1kw&oe=6AA1B763",
+       "media_type": 8,
+       "product_type": "carousel_container",
+       "user": {
+        "pk": "3014247243",
+        "username": "infolokerbandung",
+        "id": "17841403097306780"
+       },
+       "carousel_media_count": 4,
+       "id": "POLARIS_3979362777722469006"
+      },
+      "cursor": "AQHTgqq1kGilacZWk9TYxd8Qn4T2PflAb0YZaxhYSA8gnFshxl0EYT-XwzkDOqFVP0Je_Utipqa1xuM9hTwKgJJluw"
+     },
+     {
+      "node": {
+       "__typename": "XIGPolarisImageMedia",
+       "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+       "pk": "3979290087492887208",
+       "code": "Dc5R0BbPyKo",
+       "accessibility_caption": "Photo by Info Loker Bandung #ILB 💙 on September 04, 2026. Mungkin gambar babka, turnover, baguette, roti rye, kue chiffon, roti jagung, pai dan teks yang menyatakan 'LOWONGAN KERJA HEAD HEADBAKER BAKER KUALIFIKASI •PENDIDIKAN MINIMAL D3 /S1 DI HOSPITALITY HOSPITALITY/MANAJEMEN /MANAJEMEN ATAU PENGALAMAN MINIMAL 5 TAHUN DIF&B •MAXIMAL BERUMUR 35 TAHUN LEADERSHIP KUAT & PROBLEM SOLVING PAHAM INVENTORY, COSTING, DAN LAPORAN KEUANGAN SEDERHANA KOMUNIKATIF & CUSTOMER- CUSTOMER-ORIENTED ORIENTED BERSEDIA KERJA SHIFT & WEEKEND \" café 0.0 CV, foto paling update dan posisi kirim ke: Email: :bakerycontoh@gmail.com gmail arutobakery WA (no call): +6282140353559'.",
+       "caption": {
+        "text": "📢 WE’RE HIRING! 🍞☕\n\nPunya passion di dunia cafe & bakery? Ini kesempatan kamu buat gabung bareng tim kami!\n\nKami sedang mencari:\n✨ HEAD BAKER\n\nKalau kamu:\n✔️ Su"
+       },
+       "seo_canonical_url": null,
+       "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/795581652_18493883524103244_8054276117185648267_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=bwEkVhiJr5gQ7kNvwE1xjkK&_nc_oc=AdpHxD23VvUD3U_eFxB_M9ZxfC9L8PO0vXggX3KmN7e_DIXKQQn2Yf72rrF0IaSIXYA&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f2GNStyGo0t4_zVLDw-zew&_nc_ss=7aa8c&oh=00_AQKXt898kkQGWQ-2nPGY2aoAyjAESeOm-FJxgrnsn_NqTQ&oe=6AA1D171",
+       "media_type": 1,
+       "product_type": "feed",
+       "user": {
+        "pk": "3014247243",
+        "username": "infolokerbandung",
+        "id": "17841403097306780"
+       },
+       "id": "POLARIS_3979290087492887208"
+      },
+      "cursor": "AQHTvWz97kr4N1h9kyF1cwdRbGh-VR-lozC3C5AYy92c0PzkA1kzEJaIMdN2TOUioy6WrywAlCjdn7aDgl0gw8iSqw"
+     },
+     {
+      "node": {
+       "__typename": "XIGPolarisVideoMedia",
+       "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+       "pk": "3978723301504320881",
+       "code": "Dc3Q8M1vAVx",
+       "accessibility_caption": "Video by Info Loker Bandung #ILB 💙 on September 04, 2026. Mungkin grafik spanduk, poster, majalah dan teks.",
+       "caption": {
+        "text": "🚨 WE’RE HIRING! — CUSTOMER SERVICE\n\nALFURI SISTEM SOLUSI sedang membuka kesempatan untuk kamu yang komunikatif, ramah, dan siap berkembang bersama tim kami! 🚀\n\n"
+       },
+       "seo_canonical_url": null,
+       "display_uri": "https://scontent.cdninstagram.com/v/t51.71878-15/793351905_2550341542147940_3656193304668882039_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ibw4i_lI4PcQ7kNvwFCFTDs&_nc_oc=AdqSj8B2FFVuWPwvhWMHofeKv93P504T9wZ8ex2EH_5-U6K17RN36ui0sphzyReozY4&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f2GNStyGo0t4_zVLDw-zew&_nc_ss=7aa8c&oh=00_AQJ1751DVfhTKiROtNwMW862bfDIFMZUO47wt-MxXS3wpw&oe=6AA1BA3F",
+       "media_type": 2,
+       "product_type": "clips",
+       "user": {
+        "pk": "3014247243",
+        "username": "infolokerbandung",
+        "id": "17841403097306780"
+       },
+       "id": "POLARIS_3978723301504320881"
+      },
+      "cursor": "AQHTO1zsyGnaUklD7Ipy9vPMWppZo8_U6vX4jGpb59bDIdmWJ3XneC_IyUoqU6111tckC0d4_JmmimKRDj4AF6ZfXw"
+     }
+    ],
+    "page_info": {
+     "end_cursor": "AQHT4vrcWcRuHZmMMJflE4IHLSAXni2QLuaZbmHnFdGeS-OxQNukI-vqEp_stad4plawZra9VLzMr4o4vqX5HkIWHg",
+     "has_next_page": true
+    }
+   },
+   "id": "17841403097306780"
+  }
+ },
+ "extensions": {
+  "is_final": true
+ }
+}

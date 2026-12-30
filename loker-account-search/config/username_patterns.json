@@ -1,0 +1,31 @@
+{
+  "_comment": "PHASE 2 search-strategy generation. {slug} = a place name or alias, lowercased, spaces/dots removed. Patterns are probed against Instagram's public web_profile_info endpoint (existence check only -- no keyword/hashtag search exists on IG, see project README). Every candidate is verified live before being treated as real; nothing here is assumed to exist.",
+  "patterns": [
+    "loker{slug}",
+    "loker{slug}id",
+    "loker_{slug}",
+    "loker.{slug}",
+    "info_loker_{slug}",
+    "infoloker{slug}",
+    "infoloker_{slug}",
+    "infoloker.{slug}",
+    "loker.info.{slug}",
+    "lokerkerja{slug}",
+    "lowongankerja{slug}",
+    "lowongan{slug}",
+    "lowongan.{slug}",
+    "karir{slug}",
+    "karir_{slug}",
+    "{slug}loker",
+    "{slug}kerja",
+    "{slug}job",
+    "{slug}jobs",
+    "info{slug}loker",
+    "infokerja{slug}",
+    "loker{slug}update",
+    "loker{slug}terkini",
+    "loker{slug}terbaru",
+    "lokerkota{slug}",
+    "loker.kota{slug}"
+  ]
+}
